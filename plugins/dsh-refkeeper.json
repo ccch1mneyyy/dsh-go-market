@@ -1,6 +1,6 @@
 {
   "name": "dsh-refkeeper",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "title": {
     "zh": "引用管理器",
     "en": "Reference Keeper"
