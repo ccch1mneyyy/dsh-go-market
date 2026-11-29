@@ -1,0 +1,12 @@
+{
+  "name": "dshgo-daily-brief",
+  "version": "1.0.0",
+  "title": { "zh": "今日简报", "en": "Daily brief" },
+  "summary": {
+    "zh": "点输入框胶囊填一张小表单，在当前会话生成今日简报，卡片回显并可语音播报。",
+    "en": "Fill a short form from the composer strip, generate a daily brief in the current chat, render it as cards and read it aloud."
+  },
+  "category": "productivity",
+  "screenshots": [],
+  "homepage": "https://www.npmjs.com/package/dshgo-daily-brief"
+}
