@@ -1,19 +1,19 @@
 {
   "name": "dsh-plugin-token-war",
-  "version": "0.8.0",
+  "version": "1.0.0",
   "title": {
     "zh": "Token War",
     "en": "Token War"
   },
   "summary": {
-    "zh": "DSH 侧栏自动经营小游戏：任务生产、模型军团、厂商事件、蒸馏与离线成长，单屏纯本地。",
-    "en": "A lightweight idle war game for the DSH sidebar: task economy, model army, vendor events, distillation and offline growth; single-screen and local-only."
+    "zh": "DSH 侧栏自动经营小游戏：10厂60模型、70热梗事件、30跨厂连携、20名场面Boss、毕业里程碑与一键战报卡，纯本地零打扰。",
+    "en": "Local-only DSH sidebar idle game: 60 models across 10 vendors, 70 meme events, 30 combos, 20 meme Bosses, graduation milestones & 2x share report cards."
   },
   "category": "other",
   "screenshots": [
     "https://raw.githubusercontent.com/JJJACKsong/dsh-plugin-token-war/main/docs/screenshots/06-mobile-390x700.png",
     "https://raw.githubusercontent.com/JJJACKsong/dsh-plugin-token-war/main/docs/screenshots/01-main-1000x672.png",
-    "https://raw.githubusercontent.com/JJJACKsong/dsh-plugin-token-war/main/docs/screenshots/03-agent-reminder.png",
+    "https://raw.githubusercontent.com/JJJACKsong/dsh-plugin-token-war/main/docs/screenshots/12-share-card.png",
     "https://raw.githubusercontent.com/JJJACKsong/dsh-plugin-token-war/main/docs/screenshots/04-vendor-event.png"
   ],
   "homepage": "https://github.com/JJJACKsong/dsh-plugin-token-war"
