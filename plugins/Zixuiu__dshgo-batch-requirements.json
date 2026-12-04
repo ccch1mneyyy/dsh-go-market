@@ -1,0 +1,15 @@
+{
+    "name": "Zixuiu/dshgo-batch-requirements",
+    "version": "1.0.0",
+    "title": {
+        "en": "Batch Requirements",
+        "zh": "批量需求"
+    },
+    "summary": {
+        "en": "Batch requirements processing plugin for DSH-Go",
+        "zh": "DSH-Go 批量需求处理插件"
+    },
+    "category": "tools",
+    "screenshots": [],
+    "homepage": "https://github.com/Zixuiu/dshgo-batch-requirements"
+}
