@@ -1,6 +1,6 @@
 {
   "name": "dshgo-session-admin",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "title": {
     "zh": "会话管理（列出/删除）",
     "en": "Session Admin (list / delete)"
