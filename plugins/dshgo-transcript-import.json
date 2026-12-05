@@ -1,6 +1,6 @@
 {
   "name": "dshgo-transcript-import",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "title": {
     "zh": "聊天记录导入（修复版）",
     "en": "Transcript Import (fixed)"
