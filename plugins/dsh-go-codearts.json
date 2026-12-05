@@ -1,0 +1,15 @@
+{
+  "name": "dsh-go-codearts",
+  "version": "1.0.7",
+  "title": {
+    "zh": "码道",
+    "en": "CodeArts"
+  },
+  "summary": {
+    "zh": "华为云 CodeArts 积分与每日签到，原生胶囊和面板，安装即带 provider",
+    "en": "Huawei Cloud CodeArts credits and daily check-in as native pills and panels, provider bundled on install"
+  },
+  "category": "productivity",
+  "screenshots": [],
+  "homepage": "https://www.npmjs.com/package/dsh-go-codearts"
+}
