@@ -1,0 +1,15 @@
+{
+  "name": "dsh-plugin-jetbrains-mono",
+  "version": "1.0.0",
+  "title": {
+    "zh": "JetBrains Mono 预览",
+    "en": "JetBrains Mono Preview"
+  },
+  "summary": {
+    "zh": "在对话输入框上方显示 JetBrains Mono 字体预览卡片，字体文件已打包，不依赖系统安装。",
+    "en": "JetBrains Mono font preview card above the conversation composer, with the woff2 font bundled in the package."
+  },
+  "category": "other",
+  "screenshots": [],
+  "homepage": "https://www.npmjs.com/package/dsh-plugin-jetbrains-mono"
+}
