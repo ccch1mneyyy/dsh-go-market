@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-plugin-alias",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "title": {
     "zh": "插件别名管理",
     "en": "Plugin alias manager"
