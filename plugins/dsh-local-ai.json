@@ -1,6 +1,6 @@
 {
   "name": "dsh-local-ai",
-  "version": "0.2.33",
+  "version": "0.2.35",
   "title": {
     "zh": "本地模型（Ollama）",
     "en": "Local models (Ollama)"
