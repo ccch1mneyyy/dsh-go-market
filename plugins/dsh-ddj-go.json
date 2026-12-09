@@ -10,6 +10,16 @@
     "en": "DingDongJi research workbench for DSH Go: native dashboard/files panels plus web-view manuscript and figure browsing, download and WPS sharing."
   },
   "category": "productivity",
+  "tags": [
+    "android",
+    "research"
+  ],
+  "keywords": [
+    "叮咚鸡",
+    "手稿",
+    "图稿",
+    "WPS"
+  ],
   "screenshots": [
     "https://raw.githubusercontent.com/pddrwang/dsh-ddj-go/main/docs/mobile-dashboard.png",
     "https://raw.githubusercontent.com/pddrwang/dsh-ddj-go/main/docs/mobile-files.png",

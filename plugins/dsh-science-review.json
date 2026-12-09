@@ -10,6 +10,15 @@
     "en": "Checks answers against instructions, tool results and delivered files. The review interface is available only in DSH Web and shows findings beneath each reviewed answer."
   },
   "category": "productivity",
+  "tags": [
+    "research",
+    "desktop"
+  ],
+  "keywords": [
+    "回答审查",
+    "科研审查",
+    "质量核验"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/SPYfighting/dsh-science-review"
 }

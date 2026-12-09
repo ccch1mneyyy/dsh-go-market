@@ -10,6 +10,15 @@
     "en": "A chat-only preset for DSH. Cuts tools from dozens to three and the tool schema from about 9458 to 376 tokens, keeping web search, page fetch and attachment reading, with a Chinese reasoning chain and a chat-like feel."
   },
   "category": "productivity",
+  "tags": [
+    "preset",
+    "context"
+  ],
+  "keywords": [
+    "聊天模式",
+    "预设",
+    "省 token"
+  ],
   "screenshots": [
     "https://raw.githubusercontent.com/wssdll/dsh-chat-preset/main/screenshot-1.png",
     "https://raw.githubusercontent.com/wssdll/dsh-chat-preset/main/screenshot-2.png"

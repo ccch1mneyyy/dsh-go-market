@@ -9,7 +9,16 @@
     "zh": "按会话开启小鱼，依据实际模型 ID 应用已授权的云端系统提示词。",
     "en": "Enable Xiaoyu per conversation to apply authorized cloud system prompts matching the current model."
   },
-  "category": "tools",
+  "category": "productivity",
+  "tags": [
+    "preset",
+    "android"
+  ],
+  "keywords": [
+    "小鱼",
+    "系统提示词",
+    "云端提示词"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/MHTG001/dsh-xiaoyu-go"
 }

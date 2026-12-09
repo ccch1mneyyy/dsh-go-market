@@ -10,5 +10,16 @@
     "en": "Generate images inside the conversation: a generate_image tool, a composer action and native panels. Built in for Volcengine Ark Seedream and Alibaba Qwen/Wanx, plus any OpenAI-compatible /images/generations gateway or local SD/ComfyUI, with keyless Pollinations as fallback. Supports text-to-image, image-to-image from a URL, local path or data URI, several candidates per call with partial failures preserved, and watermark-free output by default. Images are written to outDir (defaulting to generated-images under the user home) before being attached, with per-provider probes and one-click connection tests."
   },
   "category": "media",
+  "tags": [
+    "image",
+    "android"
+  ],
+  "keywords": [
+    "AI 画图",
+    "Seedream",
+    "通义万相",
+    "ComfyUI",
+    "SD"
+  ],
   "screenshots": []
 }

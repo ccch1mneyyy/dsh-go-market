@@ -10,6 +10,16 @@
     "en": "Static image generation router: one image_generate tool with config-driven routing to OpenAI Images, Zhipu CogView or any compatible endpoint, health-aware fallback and per-session quota."
   },
   "category": "media",
+  "tags": [
+    "image",
+    "provider"
+  ],
+  "keywords": [
+    "文生图",
+    "OpenAI Images",
+    "CogView",
+    "AI 绘画"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/PerryLink/dsh-draw"
 }

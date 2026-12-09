@@ -10,6 +10,14 @@
     "en": "Connect to Shenhuo AI designers with your personal account, upload materials, review proposals, and generate and download images after confirming the credit quote."
   },
   "category": "media",
+  "tags": [
+    "image"
+  ],
+  "keywords": [
+    "神火",
+    "AI 设计师",
+    "生图"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/chenyth/dsh-image-designer"
 }

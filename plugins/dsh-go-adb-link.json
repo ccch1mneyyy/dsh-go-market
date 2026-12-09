@@ -10,6 +10,16 @@
     "en": "Requires classic TCP ADB enabled on the phone (Stellar/Shizuku TCP or adb tcpip) before installing. Finds the ADB port and keeps it connected, and lets the AI run system-level adb commands proactively, which may run without another prompt when auto-approval is on."
   },
   "category": "tools",
+  "tags": [
+    "android",
+    "dev"
+  ],
+  "keywords": [
+    "ADB",
+    "TCP ADB",
+    "Shizuku",
+    "控机"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/edgy7493/dsh-go-adb-link"
 }

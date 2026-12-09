@@ -10,6 +10,15 @@
     "en": "Bridge the Craft Anything reverse-engineering engine into DSH: mcp__craft__* tools to study websites, apps and games, plus status page, CLI runner, installer and clean-room/deep mode switch"
   },
   "category": "tools",
+  "tags": [
+    "dev",
+    "mcp"
+  ],
+  "keywords": [
+    "逆向",
+    "Craft Anything",
+    "reverse engineering"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/Fanqi89/dsh-craft-anything"
 }

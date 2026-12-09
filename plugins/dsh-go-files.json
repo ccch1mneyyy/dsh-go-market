@@ -10,6 +10,15 @@
     "en": "Browse the host workspace from the sidebar: preview text, images and videos, upload from the phone, move and delete files, all confined to the workspace"
   },
   "category": "tools",
+  "tags": [
+    "android"
+  ],
+  "keywords": [
+    "工作区",
+    "文件管理",
+    "上传",
+    "预览"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/boyexquisite/dsh-go-files"
 }

@@ -10,5 +10,16 @@
     "en": "Connects DSH Go and DSH L2D on the same phone for calls and on-device speech recognition."
   },
   "category": "communication",
+  "tags": [
+    "voice",
+    "remote",
+    "android"
+  ],
+  "keywords": [
+    "Live2D",
+    "L2D",
+    "语音通话",
+    "语音识别"
+  ],
   "homepage": "https://github.com/Franka-official/DSH-L2D-Public"
 }
