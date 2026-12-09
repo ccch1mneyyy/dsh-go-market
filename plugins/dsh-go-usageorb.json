@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-usageorb",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "title": {
     "zh": "Mistral 用量浮标",
     "en": "Usage orb"
