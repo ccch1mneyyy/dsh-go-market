@@ -9,7 +9,15 @@
     "zh": "接入 AnySearch 的联网搜索与网页抓取，并附带一组高级搜索工具，适合需要实时网页结果的对话。",
     "en": "AnySearch web search provider and advanced search tools for DeepSeek Harness (DSH)"
   },
-  "category": "tools",
+  "category": "search",
+  "tags": [
+    "web-search"
+  ],
+  "keywords": [
+    "AnySearch",
+    "网页抓取",
+    "web fetch"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/anysearch-team/anysearch-dsh"
 }

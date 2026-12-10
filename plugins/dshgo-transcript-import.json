@@ -10,6 +10,14 @@
     "en": "Import an existing chat transcript (JSON/JSONL export) into a brand-new DSH session as real session events. Pure JS, no install scripts, works on any DSH host."
   },
   "category": "tools",
+  "tags": [
+    "import"
+  ],
+  "keywords": [
+    "聊天记录导入",
+    "JSON",
+    "JSONL"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/xuduanfeng/dshgo-transcript-import"
 }

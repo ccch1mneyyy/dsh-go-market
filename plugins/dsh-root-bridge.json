@@ -10,6 +10,15 @@
     "en": "Run commands as real root on the Android side, outside the proot container. Requires the companion KernelSU module."
   },
   "category": "tools",
+  "tags": [
+    "android",
+    "dev"
+  ],
+  "keywords": [
+    "Root",
+    "KernelSU",
+    "系统命令"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/4344734/dsh-root-bridge"
 }

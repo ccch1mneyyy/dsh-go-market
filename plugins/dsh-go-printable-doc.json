@@ -10,6 +10,17 @@
     "en": "Turn an article into a print-ready A4 Word document with page previews"
   },
   "category": "productivity",
+  "tags": [
+    "research",
+    "android"
+  ],
+  "keywords": [
+    "打印文档",
+    "Word",
+    "A4",
+    "排版",
+    "docx"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/aishenkiki/dsh-go-printable-doc"
 }

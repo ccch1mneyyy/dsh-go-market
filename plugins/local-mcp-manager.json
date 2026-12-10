@@ -10,6 +10,16 @@
     "en": "MCP workbench for DSH desktop (DSH Web): manage this host’s MCP connections, run tools, review definition changes and troubleshoot failures. The Web workbench and the dsh-go native panel share the same servers."
   },
   "category": "tools",
+  "tags": [
+    "mcp",
+    "dev",
+    "android"
+  ],
+  "keywords": [
+    "MCP 管理器",
+    "试运行",
+    "排障"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/Aouky7/dsh-mcp-manager"
 }

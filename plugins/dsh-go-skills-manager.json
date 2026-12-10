@@ -10,6 +10,15 @@
     "en": "Manage dsh-go skills: panel toggles, per-workspace pinning, install, update and doctor"
   },
   "category": "tools",
+  "tags": [
+    "android",
+    "dev"
+  ],
+  "keywords": [
+    "技能管理",
+    "skills",
+    "工作区"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/xiroic-x/dsh-go-skills-manager"
 }

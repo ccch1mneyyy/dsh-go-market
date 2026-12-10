@@ -10,6 +10,16 @@
     "en": "Migration wizard for Claude Code, Codex, OpenCode and Hermes: move sessions, memories, skills, instructions and slash commands into DSH with a resumable /move wizard."
   },
   "category": "tools",
+  "tags": [
+    "import",
+    "long-memory"
+  ],
+  "keywords": [
+    "Claude Code",
+    "Codex",
+    "OpenCode",
+    "会话迁移"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/PerryLink/dsh-claude-move"
 }

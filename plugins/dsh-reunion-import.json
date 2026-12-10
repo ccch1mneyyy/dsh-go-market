@@ -9,7 +9,16 @@
     "zh": "粘贴 DeepSeek 分享或 zip，一句话轻量续聊（约 3.5k 字，少灌全文）。",
     "en": "Paste a DeepSeek share link or ZIP and continue lightly (~3.5k chars, not the full thread)."
   },
-  "category": "productivity",
+  "category": "tools",
+  "tags": [
+    "import",
+    "context"
+  ],
+  "keywords": [
+    "DeepSeek",
+    "续聊",
+    "聊天导入"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/liuwenji007/dsh-reunion-import"
 }

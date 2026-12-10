@@ -10,5 +10,15 @@
     "en": "Connect messaging channels to DSH"
   },
   "category": "communication",
+  "tags": [
+    "im"
+  ],
+  "keywords": [
+    "飞书",
+    "微信",
+    "QQ",
+    "机器人",
+    "bot"
+  ],
   "screenshots": []
 }

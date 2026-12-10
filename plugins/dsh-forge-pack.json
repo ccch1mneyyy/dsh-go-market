@@ -10,6 +10,16 @@
     "en": "Packages the MetaForge meta-methodology toolkit and the zero-dependency GameForge canvas game kit as one DSH plugin: both skills, Lab OS, engine, assets and production line in a single install."
   },
   "category": "tools",
+  "tags": [
+    "dev",
+    "game"
+  ],
+  "keywords": [
+    "MetaForge",
+    "GameForge",
+    "Canvas",
+    "游戏开发"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/TheTouYu/dsh-forge-pack"
 }
