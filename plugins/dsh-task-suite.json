@@ -10,6 +10,14 @@
     "en": "Turn one DSH agent into a small engineering team: a Markdown task pool, a lead agent that dispatches isolated background workers, machine-verified acceptance (test rerun, baseline diff, test-weakening audit), async intake, and a read-only Web dashboard. Git optional."
   },
   "category": "productivity",
+  "tags": [
+    "dev"
+  ],
+  "keywords": [
+    "任务流水线",
+    "多 Agent",
+    "自动化验收"
+  ],
   "screenshots": [
     "https://raw.githubusercontent.com/qiqll/dsh-task-suite/v1.2.0/docs/screenshots/dashboard-running.png",
     "https://raw.githubusercontent.com/qiqll/dsh-task-suite/v1.2.0/docs/screenshots/dashboard-overview.png",

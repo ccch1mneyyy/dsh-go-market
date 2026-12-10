@@ -10,6 +10,15 @@
     "en": "Claude Code-style declarative permission rules: ordered allow/deny/ask YAML rules matching tool names, arguments and workspace paths, with session-log audit and hot reload."
   },
   "category": "tools",
+  "tags": [
+    "dev"
+  ],
+  "keywords": [
+    "权限规则",
+    "YAML",
+    "审计",
+    "安全"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/PerryLink/dsh-permission-rules"
 }

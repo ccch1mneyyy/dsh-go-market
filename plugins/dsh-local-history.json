@@ -10,5 +10,14 @@
     "en": "Import selected chats from a DeepSeek export ZIP into regular local conversations on Android. Scroll through the original messages and continue chatting. Import runs on the device."
   },
   "category": "tools",
+  "tags": [
+    "import",
+    "android"
+  ],
+  "keywords": [
+    "DeepSeek",
+    "聊天导入",
+    "历史记录"
+  ],
   "homepage": "https://github.com/DIONG39/dsh-local-history"
 }

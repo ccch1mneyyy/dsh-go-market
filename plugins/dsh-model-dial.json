@@ -9,7 +9,17 @@
     "zh": "两个滑块调节当前模型的上下文窗口与思考强度，并可一键压缩上下文",
     "en": "Sliders for the model's context window and reasoning effort, plus one-tap compaction"
   },
-  "category": "tools",
+  "category": "memory",
+  "tags": [
+    "context",
+    "android"
+  ],
+  "keywords": [
+    "上下文窗口",
+    "思考强度",
+    "滑块",
+    "压缩"
+  ],
   "screenshots": [
     "https://cdn.jsdelivr.net/gh/FROZZEENN/dsh-model-dial@main/assets/panel.jpg"
   ],

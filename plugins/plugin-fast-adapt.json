@@ -10,6 +10,15 @@
     "en": "Fast adapt DSH plugins for breaking changes, scaffolding, and startup diagnostics"
   },
   "category": "tools",
+  "tags": [
+    "dev"
+  ],
+  "keywords": [
+    "插件适配",
+    "脚手架",
+    "启动诊断",
+    "开发工具"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/taxueseek/plugin-fast-adapt"
 }

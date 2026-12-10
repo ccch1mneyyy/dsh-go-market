@@ -10,6 +10,16 @@
     "en": "Requires classic TCP ADB on the phone (Stellar/Shizuku TCP or adb tcpip), or one-time pairing for Android 11+ wireless debugging. Finds the port and keeps it connected; the panel can pin adbd to a fixed port. The AI explains its purpose first; read-only queries run directly, while system-level or write commands need your one-time approval in the panel. Data-destroying commands are always blocked."
   },
   "category": "tools",
+  "tags": [
+    "android",
+    "dev"
+  ],
+  "keywords": [
+    "ADB",
+    "无线调试",
+    "Shizuku",
+    "控机"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/chen114514st/dsh-go-adb-link"
 }

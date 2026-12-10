@@ -9,7 +9,16 @@
     "en": "Long-term memory blocks injected into every conversation, consolidated in the background",
     "zh": "把值得留下的内容整理成记忆块，之后的对话自动带上；聊完在后台整理"
   },
+  "category": "memory",
+  "tags": [
+    "long-memory",
+    "android"
+  ],
+  "keywords": [
+    "后台记忆",
+    "记忆块",
+    "自动整理"
+  ],
   "screenshots": [],
-  "category": "productivity",
   "homepage": "https://github.com/thousandsson/local-dream"
 }

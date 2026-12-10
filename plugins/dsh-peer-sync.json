@@ -10,6 +10,17 @@
     "en": "Manually sync selected chats, attachments, shared files, and configured plugins over Wi-Fi between Windows DSH and Android DSH Go."
   },
   "category": "communication",
+  "tags": [
+    "remote",
+    "android",
+    "desktop"
+  ],
+  "keywords": [
+    "局域网同步",
+    "Wi-Fi",
+    "跨端同步",
+    "备份"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/yuguanghang516/dsh-peer-sync"
 }
