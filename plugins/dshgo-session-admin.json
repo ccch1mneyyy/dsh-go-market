@@ -10,6 +10,13 @@
     "en": "List and permanently delete DSH sessions on the device (session records only, workspace files untouched). Requires the dsh-Go engine dshGoDeletion seam."
   },
   "category": "tools",
+  "tags": [
+    "android"
+  ],
+  "keywords": [
+    "会话管理",
+    "删除会话"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/xuduanfeng/dshgo-session-admin"
 }

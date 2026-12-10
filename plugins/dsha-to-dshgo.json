@@ -10,6 +10,15 @@
     "en": "Migrate DSHA one-click backup sessions into dsh-Go."
   },
   "category": "tools",
+  "tags": [
+    "import",
+    "android"
+  ],
+  "keywords": [
+    "DSHA",
+    "迁移",
+    "会话备份"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/384615666/dsha-to-dshgo"
 }

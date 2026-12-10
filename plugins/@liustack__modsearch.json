@@ -9,6 +9,14 @@
     "zh": "免费的联网搜索",
     "en": "Free web search"
   },
-  "category": "tools",
+  "category": "search",
+  "tags": [
+    "web-search"
+  ],
+  "keywords": [
+    "联网搜索",
+    "免费搜索",
+    "web search"
+  ],
   "screenshots": []
 }

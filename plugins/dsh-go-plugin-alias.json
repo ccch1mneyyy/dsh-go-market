@@ -10,6 +10,14 @@
     "en": "List plugins, toggle them, give them Chinese aliases, and protect plugins that must not be disabled"
   },
   "category": "tools",
+  "tags": [
+    "android"
+  ],
+  "keywords": [
+    "插件管理",
+    "别名",
+    "开关"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/NIKHELLTNT/dsh-go-plugin-alias"
 }

@@ -10,6 +10,14 @@
     "en": "Clickable suggestion chips under every reply: suggest_actions tool, Level 0 deterministic fallback, high-risk draft gate, and adoption indicator"
   },
   "category": "productivity",
+  "tags": [
+    "preset"
+  ],
+  "keywords": [
+    "回复建议",
+    "快捷按钮",
+    "追问"
+  ],
   "screenshots": [
     "https://raw.githubusercontent.com/taxueseek/dsh-suggestion-chips/main/assets/turn.en.png",
     "https://raw.githubusercontent.com/taxueseek/dsh-suggestion-chips/main/assets/turn.zh.png"

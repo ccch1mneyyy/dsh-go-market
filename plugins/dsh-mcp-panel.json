@@ -10,6 +10,15 @@
     "en": "Management console for the official DSH MCP client: /mcp command with health diagnostics and pipeline trial calls, plus a Settings MCP tab; configuration writes are approval-gated and backed up."
   },
   "category": "tools",
+  "tags": [
+    "mcp",
+    "dev"
+  ],
+  "keywords": [
+    "MCP",
+    "健康诊断",
+    "服务器管理"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/PerryLink/dsh-mcp-panel"
 }

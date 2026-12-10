@@ -10,6 +10,16 @@
     "en": "Turns textbook PDFs into a teaching blueprint an AI tutor can teach from, or a readable textbook: a six-stage pipeline whose checkpoints wait for the user."
   },
   "category": "productivity",
+  "tags": [
+    "research"
+  ],
+  "keywords": [
+    "教材",
+    "PDF",
+    "造书",
+    "教学",
+    "学习"
+  ],
   "screenshots": [
     "https://raw.githubusercontent.com/xx-hub/dsh-craft-your-textbook/main/assets/shot-demo-phase-1.png",
     "https://raw.githubusercontent.com/xx-hub/dsh-craft-your-textbook/main/assets/shot-demo-phase-2.png",

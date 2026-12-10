@@ -10,6 +10,16 @@
     "en": "A native preset board above the composer with groups, #tags, pinning, share codes and file import/export."
   },
   "category": "productivity",
+  "tags": [
+    "preset",
+    "android"
+  ],
+  "keywords": [
+    "预设板",
+    "提示词",
+    "分组",
+    "分享码"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/moriro/dsh-go-PresetBoard"
 }
