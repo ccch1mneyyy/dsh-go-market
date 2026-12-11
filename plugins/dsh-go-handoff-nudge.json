@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-handoff-nudge",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "title": {
     "zh": "知识沉淀提示",
     "en": "Handoff Nudge"
