@@ -1,0 +1,24 @@
+{
+  "name": "dsh-go-cost-banner",
+  "version": "0.1.9",
+  "title": {
+    "zh": "费用提示",
+    "en": "Cost Hint"
+  },
+  "summary": {
+    "zh": "在输入框上方显示两行缓存未命中费用提示，按查看时刻的北京时间峰谷价估算；纯 JS、无安装脚本。",
+    "en": "A two-line cache-miss cost hint above the composer, priced at the moment you look using Beijing-time peak/off-peak rates. Pure JS, no install scripts."
+  },
+  "category": "usage",
+  "tags": [
+    "quota",
+    "android"
+  ],
+  "keywords": [
+    "费用提示",
+    "缓存未命中",
+    "峰谷价"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/xuduanfeng/dsh-go-cost-banner"
+}
