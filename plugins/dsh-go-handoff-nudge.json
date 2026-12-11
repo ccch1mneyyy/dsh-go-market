@@ -1,0 +1,24 @@
+{
+  "name": "dsh-go-handoff-nudge",
+  "version": "0.2.2",
+  "title": {
+    "zh": "知识沉淀提示",
+    "en": "Handoff Nudge"
+  },
+  "summary": {
+    "zh": "回合收尾时若做了较多工具调用却没有落档，提醒模型按工作区规则沉淀可复用知识；随包附带话题续接技能。",
+    "en": "At turn end, nudges the model to archive reusable knowledge when a busy turn wrote nothing to the workspace's knowledge files; ships a topic-resume skill."
+  },
+  "category": "memory",
+  "tags": [
+    "context",
+    "long-memory"
+  ],
+  "keywords": [
+    "知识沉淀",
+    "交接提示",
+    "回合收尾"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/xuduanfeng/dsh-go-handoff-nudge"
+}
