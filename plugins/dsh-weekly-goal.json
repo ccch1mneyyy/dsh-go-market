@@ -1,0 +1,28 @@
+{
+  "name": "dsh-weekly-goal",
+  "version": "0.7.0",
+  "title": {
+    "en": "Work Journal & Reports",
+    "zh": "工作日志与周报"
+  },
+  "summary": {
+    "en": "Keep a daily work journal, chat with AI to organize notes and images, search past tasks, and review goals with weekly and monthly reports. Includes a native DSH Go panel.",
+    "zh": "记录每日日志，用 AI 整理笔记和图片，查找历史任务并独立复盘，生成周报、月报并评估月度目标。提供 DSH Go 原生面板。"
+  },
+  "category": "productivity",
+  "tags": [
+    "android",
+    "desktop"
+  ],
+  "keywords": [
+    "周报",
+    "月报",
+    "工作日志",
+    "目标复盘",
+    "查任务",
+    "journal",
+    "weekly report",
+    "goals"
+  ],
+  "homepage": "https://github.com/higreter/dsh-weekly-goal"
+}
