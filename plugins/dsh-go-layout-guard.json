@@ -1,0 +1,23 @@
+{
+  "name": "dsh-go-layout-guard",
+  "version": "0.1.2",
+  "title": {
+    "zh": "目录守卫",
+    "en": "Layout Guard"
+  },
+  "summary": {
+    "zh": "按工作区布局规则检查本回合写入的路径，写错位置时在回合收尾前提醒；规则可用 tools/layout-rules.json 覆盖。",
+    "en": "Checks paths written during a turn against the workspace layout rules and nudges before the turn ends; rules are overridable via tools/layout-rules.json."
+  },
+  "category": "tools",
+  "tags": [
+    "dev"
+  ],
+  "keywords": [
+    "目录守卫",
+    "文件落点",
+    "工作区布局"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/xuduanfeng/dsh-go-layout-guard"
+}
