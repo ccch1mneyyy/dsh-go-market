@@ -1,0 +1,29 @@
+{
+  "name": "@song860/dshgo-backup",
+  "version": "0.2.9",
+  "title": {
+    "zh": "备份与恢复",
+    "en": "Backup & restore"
+  },
+  "summary": {
+    "zh": "把 DSH Go 主机上的会话、设置、工作区文件、插件与预设、插件数据打包进同一个归档，重装或换机后按需恢复；备份默认写入共享存储，卸载 App 也不会丢。面板可按范围备份、预览、恢复与回滚，也能只导出单个对话。",
+    "en": "Pack sessions, host settings, workspace files, plugins/presets and plugin data from a DSH Go host into one archive, then restore selectively after a reinstall or device change. Backups go to shared storage by default so they survive uninstalling the app; the panel offers range selection, preview, restore and rollback, plus single-session export."
+  },
+  "category": "tools",
+  "tags": [
+    "import",
+    "android"
+  ],
+  "keywords": [
+    "备份",
+    "恢复",
+    "会话",
+    "迁移",
+    "backup",
+    "restore",
+    "session",
+    "archive"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/song860/dshgo-backup"
+}
