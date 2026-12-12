@@ -25,6 +25,11 @@
     "feedback-driven",
     "AGENTS.md"
   ],
-  "screenshots": [],
+  "screenshots": [
+    "https://raw.githubusercontent.com/ChongCyrus/agent-team-playbook/main/docs/assets/market/architecture.jpg",
+    "https://raw.githubusercontent.com/ChongCyrus/agent-team-playbook/main/docs/assets/market/dsh-go-panel.jpg",
+    "https://raw.githubusercontent.com/ChongCyrus/agent-team-playbook/main/docs/assets/market/dsh-go-settings.jpg",
+    "https://raw.githubusercontent.com/ChongCyrus/agent-team-playbook/main/docs/assets/market/dsh-go-conflict.jpg"
+  ],
   "homepage": "https://github.com/ChongCyrus/agent-team-playbook"
 }
