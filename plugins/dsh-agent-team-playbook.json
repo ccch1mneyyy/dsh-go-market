@@ -1,0 +1,30 @@
+{
+  "name": "dsh-agent-team-playbook",
+  "version": "1.52.2",
+  "title": {
+    "zh": "智能体团队协作规程",
+    "en": "Agent Team Playbook"
+  },
+  "summary": {
+    "zh": "自反馈进化的多智能体协作工作流：总纲把每轮反馈变成障碍消除与改进，落成档位/流水线/审计/经验库的可执行规程；适合 Lead+队友/子代理的多步骤任务，含任务板、调度器与 Web/DSH Go 面板。",
+    "en": "A self-evolving multi-agent collaboration workflow: its charter turns every round of feedback into obstacle removal and improvement, codified into an executable protocol of effort tiers, pipeline, audits and a lessons library; suited to multi-step tasks with a Lead + teammates/subagents, with a task board, scheduler and Web / DSH Go panels."
+  },
+  "category": "productivity",
+  "tags": [
+    "preset",
+    "dev",
+    "android"
+  ],
+  "keywords": [
+    "多智能体协作",
+    "反馈驱动",
+    "任务调度",
+    "审计复盘",
+    "Agent Teams",
+    "multi-agent",
+    "feedback-driven",
+    "AGENTS.md"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/ChongCyrus/agent-team-playbook"
+}
