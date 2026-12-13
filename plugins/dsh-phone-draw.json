@@ -1,0 +1,28 @@
+{
+  "name": "dsh-phone-draw",
+  "version": "0.2.0",
+  "title": {
+    "zh": "手机本地生图",
+    "en": "On-device image generation"
+  },
+  "summary": {
+    "zh": "在手机 CPU 上跑稳定扩散模型出图，智能体可直接调用 draw_image；引擎随包附送，免 root、离线可用，带尺寸/模型/提示词面板与模型管理。",
+    "en": "Run Stable Diffusion on the phone CPU so the agent can call draw_image directly. The engine ships in the package: no root, fully offline, with a size/model/prompt panel and a model manager."
+  },
+  "category": "media",
+  "tags": [
+    "image",
+    "android"
+  ],
+  "keywords": [
+    "手机生图",
+    "本地生图",
+    "离线生图",
+    "stable-diffusion",
+    "sd-turbo",
+    "on-device",
+    "draw_image"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/liy575596/dsh-phone-draw"
+}
