@@ -1,6 +1,6 @@
 {
   "name": "@song860/dshgo-backup",
-  "version": "0.2.9",
+  "version": "0.2.11",
   "title": {
     "zh": "备份与恢复",
     "en": "Backup & restore"
