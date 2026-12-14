@@ -1,0 +1,13 @@
+{
+  "name": "dsh-go-github-token",
+  "version": "0.3.1",
+  "title": { "en": "GitHub token", "zh": "GitHub 令牌" },
+  "summary": {
+    "en": "Store a GitHub personal access token once and let every model in every conversation call the GitHub REST API through one github_api tool.",
+    "zh": "在手机上存一次 GitHub 令牌，之后任何模型、任何对话都能通过 github_api 调用 GitHub REST API。"
+  },
+  "category": "tools",
+  "tags": ["dev", "android"],
+  "keywords": ["github", "token", "pat", "rest", "api", "git"],
+  "homepage": "https://github.com/zane-oc/dsh-go-github-token"
+}
