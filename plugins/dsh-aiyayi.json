@@ -1,0 +1,30 @@
+{
+  "name": "dsh-aiyayi",
+  "version": "1.32.1",
+  "title": {
+    "zh": "阿依娅伊",
+    "en": "Aiyayi"
+  },
+  "summary": {
+    "zh": "有独立人格和长期记忆的对话伙伴 preset：持久记忆、重逢感知与主动问候，动手的活交给小伙伴（子智能体）和检索员。",
+    "en": "A companion persona preset with long-term memory, presence awareness and proactive greetings; hands-on work is delegated to subagents."
+  },
+  "category": "tools",
+  "tags": [
+    "long-memory",
+    "preset",
+    "voice"
+  ],
+  "keywords": [
+    "阿依娅伊",
+    "陪伴",
+    "长期记忆",
+    "语音朗读",
+    "人格预设",
+    "companion",
+    "memory",
+    "subagent"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/BayiHY/dsh-aiyayi"
+}
