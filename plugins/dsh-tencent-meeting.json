@@ -1,0 +1,29 @@
+{
+  "name": "dsh-tencent-meeting",
+  "version": "1.6.1",
+  "title": {
+    "zh": "腾讯会议",
+    "en": "Tencent Meeting"
+  },
+  "summary": {
+    "zh": "在 DeepSeek Harness 里看会、读逐字稿与智能纪要、建会改会；开完会由自己的模型生成六份排版好的会后文档。",
+    "en": "Manage Tencent Meeting in DeepSeek Harness: meetings, transcripts and smart minutes; turn a finished meeting into six laid-out documents with your own model."
+  },
+  "category": "productivity",
+  "tags": [
+    "desktop"
+  ],
+  "keywords": [
+    "腾讯会议",
+    "会议纪要",
+    "会议复盘",
+    "tencent-meeting",
+    "meeting-minutes",
+    "meeting-assistant"
+  ],
+  "screenshots": [
+    "https://raw.githubusercontent.com/ikevss/dsh-tencent-meeting/main/docs/screenshots/outputs.png",
+    "https://raw.githubusercontent.com/ikevss/dsh-tencent-meeting/main/docs/screenshots/output-insight.png"
+  ],
+  "homepage": "https://github.com/ikevss/dsh-tencent-meeting"
+}
