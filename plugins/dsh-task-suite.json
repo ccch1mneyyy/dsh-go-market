@@ -1,6 +1,6 @@
 {
   "name": "dsh-task-suite",
-  "version": "1.2.5",
+  "version": "1.9.0",
   "title": {
     "zh": "任务流水线",
     "en": "Task Pipeline"
@@ -16,12 +16,14 @@
   "keywords": [
     "任务流水线",
     "多 Agent",
-    "自动化验收"
+    "自动化验收",
+    "子代理",
+    "任务队列"
   ],
   "screenshots": [
-    "https://raw.githubusercontent.com/qiqll/dsh-task-suite/v1.2.0/docs/screenshots/dashboard-running.png",
-    "https://raw.githubusercontent.com/qiqll/dsh-task-suite/v1.2.0/docs/screenshots/dashboard-overview.png",
-    "https://raw.githubusercontent.com/qiqll/dsh-task-suite/v1.2.0/docs/screenshots/dashboard-verify.png"
+    "https://raw.githubusercontent.com/qiqll/dsh-task-suite/v1.9.0/docs/screenshots/dashboard-overview.png",
+    "https://raw.githubusercontent.com/qiqll/dsh-task-suite/v1.9.0/docs/screenshots/dashboard-running.png",
+    "https://raw.githubusercontent.com/qiqll/dsh-task-suite/v1.9.0/docs/screenshots/dashboard-verify.png"
   ],
   "homepage": "https://qiqll.github.io/dsh-task-suite/"
 }
