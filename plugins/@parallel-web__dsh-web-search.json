@@ -1,0 +1,26 @@
+{
+  "name": "@parallel-web/dsh-web-search",
+  "version": "0.1.0",
+  "title": {
+    "zh": "Parallel 联网搜索",
+    "en": "Parallel Web Search"
+  },
+  "summary": {
+    "zh": "用 Parallel 搜索网页、读取网页和 PDF，免费额度内无需 API 密钥。搜索和网页抓取可分别启用，安装时保留原有设置。",
+    "en": "Search the web and read pages and PDFs with Parallel. Limited free access requires no API key. Installation keeps your current settings. Choose Parallel for search, fetch or both."
+  },
+  "category": "search",
+  "tags": [
+    "web-search",
+    "mcp"
+  ],
+  "keywords": [
+    "Parallel",
+    "web_search",
+    "web_fetch",
+    "网页抓取",
+    "PDF"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/parallel-web/parallel-npm-packages/tree/main/packages/dsh-web-search"
+}
