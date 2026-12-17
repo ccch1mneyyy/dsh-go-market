@@ -1,0 +1,34 @@
+{
+  "name": "dsh-prompt-rewriter",
+  "version": "1.12.0",
+  "title": {
+    "zh": "提示词增强",
+    "en": "Prompt Enhance"
+  },
+  "summary": {
+    "zh": "在输入框里一键把草稿原地增强为可直接执行的提示词：补全目标、格式与边界，支持提示词预测、三套规则集、上下文与附件开关及一键撤回；只改写不发送，适配 DSH 桌面与 Web，并提供 DSH Go 原生入口。",
+    "en": "One-click in-place prompt enhancement beside the composer: fills in goal, format and constraints, with prompt prediction, three rule sets, context and attachment toggles, and undo. Rewrites only, never sends; works on DSH desktop and web with a native DSH Go entry."
+  },
+  "category": "productivity",
+  "tags": [
+    "preset",
+    "desktop",
+    "android"
+  ],
+  "keywords": [
+    "提示词增强",
+    "提示词改写",
+    "提示词预测",
+    "一键改写",
+    "prompt enhance",
+    "prompt rewrite",
+    "prompt prediction"
+  ],
+  "screenshots": [
+    "https://raw.githubusercontent.com/huaguoxingkong/dsh-prompt-rewriter/v1.12.0/docs/images/02-button-states.png",
+    "https://raw.githubusercontent.com/huaguoxingkong/dsh-prompt-rewriter/v1.12.0/docs/images/03-context-modes.png",
+    "https://raw.githubusercontent.com/huaguoxingkong/dsh-prompt-rewriter/v1.12.0/docs/images/04-settings.png",
+    "https://raw.githubusercontent.com/huaguoxingkong/dsh-prompt-rewriter/v1.12.0/docs/images/07-shortcut-row.png"
+  ],
+  "homepage": "https://github.com/huaguoxingkong/dsh-prompt-rewriter"
+}
