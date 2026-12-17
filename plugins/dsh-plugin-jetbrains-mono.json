@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-jetbrains-mono",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "title": {
     "zh": "JetBrains Mono 代码字体",
     "en": "JetBrains Mono for Code"
