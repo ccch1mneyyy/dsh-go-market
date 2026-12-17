@@ -1,0 +1,27 @@
+{
+  "name": "dsh-free-balance-display",
+  "version": "0.1.0",
+  "title": {
+    "zh": "渠道余额",
+    "en": "Channel balance"
+  },
+  "summary": {
+    "zh": "在 dsh-go 输入框上方加「余额」胶囊：一页看 Our Free Model 各渠道、DeepSeek 账号与 API Key 的余额，并支持一键签到领积分。",
+    "en": "A Balance capsule above the dsh-go composer: see Our Free Model channel balances, DeepSeek account and API key balances in one panel, with one-tap daily check-in."
+  },
+  "category": "usage",
+  "tags": [
+    "quota",
+    "android"
+  ],
+  "keywords": [
+    "余额",
+    "签到",
+    "积分",
+    "渠道余额",
+    "balance",
+    "checkin"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/ningqi24/dsh-free-balance-display"
+}
