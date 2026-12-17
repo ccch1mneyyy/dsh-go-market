@@ -6,11 +6,21 @@
     "en": "GitHub-prv"
   },
   "summary": {
-    "zh": "登录 GitHub 浏览并下载个人仓库，自动跟踪更新；打开 DSH Go 时并发下载最新更新包，校验 SHA-256 后留待手动安装。",
-    "en": "Browse and download your GitHub repositories with update tracking, and auto-download DSH Go updates over parallel connections with SHA-256 verification for manual install."
+    "zh": "GitHub提速，个人仓库，DSH Go自动更新",
+    "en": "GitHub acceleration, personal repositories, and automatic DSH Go updates."
   },
   "category": "tools",
-  "tags": ["dev", "android"],
-  "keywords": ["GitHub", "gh-prv", "仓库下载", "更新加速", "APK", "release"],
+  "tags": [
+    "dev",
+    "android"
+  ],
+  "keywords": [
+    "GitHub",
+    "gh-prv",
+    "仓库下载",
+    "更新加速",
+    "APK",
+    "release"
+  ],
   "homepage": "https://github.com/wang20181101/dsh-go-gh-prv"
 }
