@@ -1,6 +1,6 @@
 {
   "name": "dsh-tiaforge",
-  "version": "0.9.9",
+  "version": "0.9.11",
   "title": {
     "zh": "DSH 博途插件",
     "en": "DSH plugin for TIA Portal"
@@ -10,8 +10,21 @@
     "en": "DSH plugin for Siemens TIA Portal (V17-V21): 48 tools to read/write blocks, compile, download and read back on a live project. Read-only without a licence; no Openness server to install."
   },
   "category": "tools",
-  "tags": ["mcp", "desktop", "dev"],
-  "keywords": ["dsh博途插件", "dsh 博途插件", "dsh 博途", "博途插件", "TIA Portal MCP", "西门子 PLC", "SCL", "博图"],
+  "tags": [
+    "mcp",
+    "desktop",
+    "dev"
+  ],
+  "keywords": [
+    "dsh博途插件",
+    "dsh 博途插件",
+    "dsh 博途",
+    "博途插件",
+    "TIA Portal MCP",
+    "西门子 PLC",
+    "SCL",
+    "博图"
+  ],
   "screenshots": [],
   "homepage": "https://github.com/tia-forge/dsh-tiaforge"
 }
