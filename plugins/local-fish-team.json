@@ -1,0 +1,13 @@
+{
+  "name": "local-fish-team",
+  "version": "1.0.0",
+  "title": { "zh": "单人团队", "en": "Solo Team" },
+  "summary": {
+    "zh": "让一个智能体按架构师、开发者、UI 审查员和 QA 验收官四阶段完成同一项任务",
+    "en": "Run a four-role development workflow with one agent"
+  },
+  "category": "tools",
+  "tags": ["dev", "preset", "mcp"],
+  "keywords": ["单人团队", "四角色工作流", "开发团队", "solo team", "fish_team", "workflow", "agent"],
+  "screenshots": []
+}
