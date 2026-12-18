@@ -1,0 +1,17 @@
+{
+  "name": "dshgo-vmbridge",
+  "version": "1.0.0",
+  "title": {
+    "zh": "虚拟机桥接",
+    "en": "VM Bridge"
+  },
+  "summary": {
+    "zh": "通过 adb 驱动 AndVM 里的 Android 虚拟机，给 AI 提供读屏、点击输入、root shell、装 APK 和截图等工具。",
+    "en": "Drives an Android VM running inside AndVM over adb, giving the AI tools to read the screen, tap and type, run root shell commands, install APKs and capture screenshots."
+  },
+  "category": "tools",
+  "tags": ["dev", "android"],
+  "keywords": ["adb", "AndVM", "虚拟机", "Android"],
+  "screenshots": [],
+  "homepage": "https://github.com/xqe-bkflda/dshgo-vmbridge"
+}
