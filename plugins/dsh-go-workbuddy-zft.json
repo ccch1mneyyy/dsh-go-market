@@ -1,0 +1,17 @@
+{
+  "name": "dsh-go-workbuddy-zft",
+  "version": "1.9.23",
+  "title": {
+    "zh": "WorkBuddy（ZFT1145 改版）",
+    "en": "WorkBuddy (ZFT1145 fork)"
+  },
+  "summary": {
+    "zh": "WorkBuddy 手机原生插件改版（ZFT1145，基于 aploses/dsh-go-workbuddy）。去掉输入框上方的 WB 登录胶囊，登录/加账号改从积分面板进入；积分状态条轮播「WorkBuddy 剩余 N 积分」与「上次已用 N 积分」，并保留「积分」「自动任务」「模型」三个面板、国内/国际双区切换和账号池。与原版 dsh-go-workbuddy 二选一安装。",
+    "en": "ZFT1145 fork of aploses/dsh-go-workbuddy for the dsh-go native UI. Removes the WB sign-in capsule above the composer (sign-in/accounts move into the credits panel) and rotates the status strip between WorkBuddy credits left and credits used last time. Keeps the Credits, Automation and Models panels, CN/Global regions and account pools. Install instead of, not alongside, dsh-go-workbuddy."
+  },
+  "category": "models",
+  "tags": ["provider", "quota", "android"],
+  "keywords": ["WorkBuddy", "ZFT1145", "积分", "上次已用", "签到"],
+  "screenshots": [],
+  "homepage": "https://github.com/zft1145"
+}
