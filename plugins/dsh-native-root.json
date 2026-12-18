@@ -1,0 +1,30 @@
+{
+  "name": "dsh-native-root",
+  "version": "1.0.0",
+  "title": {
+    "zh": "DSH Native Root（真 Root 环境）",
+    "en": "DSH Native Root"
+  },
+  "summary": {
+    "zh": "配合同名 Magisk/KernelSU/APatch 模块，自检真 Root chroot Ubuntu vs PRoot 沙盒，提供 3 步配置向导与安全的宿主机 android-sh 桥接工具。",
+    "en": "Companion plugin for the dsh-native-root Magisk/KernelSU/APatch module: detects true-root Ubuntu chroot vs PRoot sandbox, offers a 3-step setup guide, and bridges Android host commands via android-sh."
+  },
+  "category": "tools",
+  "tags": [
+    "android",
+    "remote",
+    "dev"
+  ],
+  "keywords": [
+    "Root",
+    "KernelSU",
+    "Magisk",
+    "APatch",
+    "chroot",
+    "SSH",
+    "Dropbear",
+    "真Root"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/114514Qwe-hue/dsh-native-root"
+}
