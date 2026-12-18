@@ -1,0 +1,30 @@
+{
+  "name": "dsh-go-plugin-skymoni",
+  "version": "0.1.1",
+  "title": {
+    "zh": "Skymoni 小云",
+    "en": "Skymoni"
+  },
+  "summary": {
+    "zh": "授权登录小云，在 DSH Go 中选用账户可用模型，查看参考价格、余额、订阅和本机用量，支持每日签到。适配 Android 与 Windows 本机 DSH，模型调用按小云账户计费。",
+    "en": "Sign in to Skymoni to choose models, view prices, balance, subscriptions and local usage, and check in daily. Supports local DSH on Android and Windows. Model usage is billed to your Skymoni account."
+  },
+  "category": "models",
+  "tags": [
+    "provider",
+    "quota",
+    "android",
+    "desktop"
+  ],
+  "keywords": [
+    "Skymoni",
+    "小云",
+    "模型渠道",
+    "余额",
+    "签到",
+    "用量",
+    "DeepSeek",
+    "model provider"
+  ],
+  "homepage": "https://skymoni.com/"
+}
