@@ -1,16 +1,18 @@
 {
   "name": "dsh-go-auto-effort",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "title": {
     "zh": "自动思考",
     "en": "Auto Effort"
   },
   "summary": {
-    "zh": "为 dsh-go 的空闲顶层会话自动选择思考档位，不换模型、不额外消耗 token；支持不思考/低/高/最高四档，手动选档后暂停本会话自动。",
-    "en": "Automatically picks a reasoning effort level for idle top-level dsh-go sessions without switching models and without extra model calls; supports off/low/high/max and pauses after a manual choice."
+    "zh": "空闲顶层会话收到可判断任务时，先用当前模型做一次短判断，再按步骤自动选择思考档位；会多一次短请求，不换模型，支持不思考/低/高/最高，手动选档后暂停本会话自动。",
+    "en": "For eligible idle top-level dsh-go tasks, makes one short judge call with the current model, then picks a reasoning-effort tier from the steps; adds one short model request and never switches models; supports off/low/high/max and pauses auto for the chat after a manual choice."
   },
   "category": "models",
-  "tags": ["android"],
+  "tags": [
+    "android"
+  ],
   "keywords": [
     "自动思考",
     "思考档位",
