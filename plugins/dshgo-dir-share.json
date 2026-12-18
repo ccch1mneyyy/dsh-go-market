@@ -1,0 +1,17 @@
+{
+  "name": "dshgo-dir-share",
+  "version": "1.0.0",
+  "title": {
+    "zh": "目录共享",
+    "en": "Dir Share"
+  },
+  "summary": {
+    "zh": "内置面板一键开启 FTP 与 WebDAV，把 DSH Go 工作区目录转发出去，MT 管理器等客户端可直接挂载读写。",
+    "en": "Serves the DSH Go workspace folder over FTP and WebDAV from a built-in panel, so a phone file manager such as MT Manager can mount it read-write."
+  },
+  "category": "communication",
+  "tags": ["remote"],
+  "keywords": ["FTP", "WebDAV", "目录共享", "文件共享"],
+  "screenshots": [],
+  "homepage": "https://github.com/xqe-bkflda/dshgo-dir-share"
+}
