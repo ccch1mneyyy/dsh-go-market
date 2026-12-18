@@ -1,0 +1,27 @@
+{
+  "name": "dsh-ai-permission-gate",
+  "version": "0.1.1",
+  "title": {
+    "zh": "系统控制",
+    "en": "AI Permission Gate"
+  },
+  "summary": {
+    "zh": "给 dsh-go 的 AI 文件操作加一道权限门禁：AI 只提单，人点准，插件落地。",
+    "en": "A permission gate for AI file operations in dsh-go: AI files a request, you approve, the plugin applies it."
+  },
+  "category": "tools",
+  "tags": [
+    "dev",
+    "android",
+    "desktop"
+  ],
+  "keywords": [
+    "权限",
+    "门禁",
+    "permission",
+    "audit",
+    "shadow"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/hhhppzz/dsh-ai-permission-gate"
+}
