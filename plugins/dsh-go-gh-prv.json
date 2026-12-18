@@ -1,13 +1,13 @@
 {
   "name": "dsh-go-gh-prv",
-  "version": "0.3.12",
+  "version": "0.3.13",
   "title": {
     "zh": "GitHub-prv",
     "en": "GitHub-prv"
   },
   "summary": {
-    "zh": "GitHub提速、个人仓库，DSH Go自动更新、引擎重启",
-    "en": "GitHub acceleration, personal repositories, automatic DSH Go updates, and engine restart."
+    "zh": "GitHub提速、个人仓库，DSH Go自动更新、插件更新后等回复结束自动重启（支持本地插件 git pull）",
+    "en": "GitHub acceleration, personal repositories, automatic DSH Go updates, and auto-restart after replies finish when plugins update (including local git pull)."
   },
   "category": "tools",
   "tags": [
