@@ -1,0 +1,30 @@
+{
+  "name": "dsh-go-view",
+  "version": "0.3.0",
+  "title": {
+    "zh": "手机 DSH",
+    "en": "Phone DSH"
+  },
+  "summary": {
+    "zh": "把手机的 DSH 网页版通过局域网反向代理给电脑浏览器打开；在电脑端 DSH Go 里填写手机主机地址并一键复制打开，手机端和电脑端共用一个 go-view 按钮。",
+    "en": "Share the phone's DSH web app to a computer browser over the local network, and save or copy the phone host address in desktop DSH Go; one go-view button covers both phone and desktop."
+  },
+  "category": "communication",
+  "tags": [
+    "remote",
+    "android",
+    "desktop"
+  ],
+  "keywords": [
+    "手机主机",
+    "手机 DSH",
+    "局域网",
+    "反向代理",
+    "跨端",
+    "go-view",
+    "phone host",
+    "LAN proxy"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/wang20181101/dsh-go-view"
+}
