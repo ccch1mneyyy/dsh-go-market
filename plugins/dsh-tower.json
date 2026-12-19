@@ -1,6 +1,6 @@
 {
   "name": "dsh-tower",
-  "version": "2.12.0",
+  "version": "2.14.0",
   "title": {
     "zh": "Tower 多代理编排",
     "en": "Tower Multi-Agent Orchestration"
@@ -10,8 +10,20 @@
     "en": "Turn a DSH session into a control tower: plan missions, dispatch workers in isolated Git worktrees, merge through scope gates and independent review, and keep collaboration state in the repository."
   },
   "category": "productivity",
-  "tags": ["dev", "desktop"],
-  "keywords": ["多代理编排", "多智能体", "Tower", "worktree", "独立审查", "合并门禁", "mission", "agent orchestration"],
+  "tags": [
+    "dev",
+    "desktop"
+  ],
+  "keywords": [
+    "多代理编排",
+    "多智能体",
+    "Tower",
+    "worktree",
+    "独立审查",
+    "合并门禁",
+    "mission",
+    "agent orchestration"
+  ],
   "screenshots": [
     "https://raw.githubusercontent.com/louifinn/dsh-tower/main/assets/screenshots/plugins.png",
     "https://raw.githubusercontent.com/louifinn/dsh-tower/main/assets/screenshots/plugin-detail.png",
