@@ -1,0 +1,25 @@
+{
+  "name": "dsh-go-clipboard-toolbox",
+  "version": "1.0.0",
+  "title": {
+    "zh": "剪贴板工具箱",
+    "en": "Clipboard Toolbox"
+  },
+  "summary": {
+    "zh": "读取剪贴板并自动识别 JSON、网址、Base64、时间戳等，一键格式化、解码、提取链接并复制结果。",
+    "en": "Reads the clipboard, detects JSON / URLs / Base64 / timestamps, and formats, decodes, extracts links or copies with one tap."
+  },
+  "category": "productivity",
+  "tags": [
+    "android"
+  ],
+  "keywords": [
+    "剪贴板",
+    "clipboard",
+    "json",
+    "base64",
+    "时间戳",
+    "工具"
+  ],
+  "homepage": "https://www.npmjs.com/package/dsh-go-clipboard-toolbox"
+}
