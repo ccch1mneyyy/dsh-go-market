@@ -1,7 +1,10 @@
 {
   "name": "local-session-prompt",
-  "version": "0.7.8",
-  "title": { "zh": "本对话提示词", "en": "Conversation prompt" },
+  "version": "0.7.9",
+  "title": {
+    "zh": "本对话提示词",
+    "en": "Conversation prompt"
+  },
   "summary": {
     "zh": "现在可以为您的每个对话单独编写专属的系统提示词，UI风格跟随 App 主题风格。",
     "en": "Now you can write a dedicated system prompt for each of your conversations; the UI style follows the App theme."
