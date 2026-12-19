@@ -1,0 +1,24 @@
+{
+  "name": "dsh-go-qr-workbench",
+  "version": "1.0.0",
+  "title": {
+    "zh": "二维码工作台",
+    "en": "QR Workbench"
+  },
+  "summary": {
+    "zh": "把文字生成二维码并在面板展示；选择 PNG/JPG 图片识别二维码，结果自动复制到剪贴板。",
+    "en": "Generates QR codes from text and shows them in a panel; scans QR codes from PNG/JPG images and copies the decoded text."
+  },
+  "category": "tools",
+  "tags": [
+    "android"
+  ],
+  "keywords": [
+    "二维码",
+    "qrcode",
+    "qr",
+    "扫码",
+    "识别"
+  ],
+  "homepage": "https://www.npmjs.com/package/dsh-go-qr-workbench"
+}
