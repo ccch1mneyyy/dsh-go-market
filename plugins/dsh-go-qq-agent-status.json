@@ -1,0 +1,27 @@
+{
+  "name": "dsh-go-qq-agent-status",
+  "version": "1.0.0",
+  "title": {
+    "zh": "QQ机器人状态",
+    "en": "QQ Agent Status"
+  },
+  "summary": {
+    "zh": "在 dsh-go 里查看 QQ Agent 在线状态、当前模型、今日 Token、费用估算与缓存命中率。",
+    "en": "Shows QQ Agent online status, current model, today's tokens, estimated cost and cache hit rate inside dsh-go."
+  },
+  "category": "communication",
+  "tags": [
+    "im",
+    "quota",
+    "android"
+  ],
+  "keywords": [
+    "qq",
+    "qqagent",
+    "onebot",
+    "机器人状态",
+    "token",
+    "usage"
+  ],
+  "homepage": "https://www.npmjs.com/package/dsh-go-qq-agent-status"
+}
