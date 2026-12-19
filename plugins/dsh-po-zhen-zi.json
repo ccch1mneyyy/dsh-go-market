@@ -1,0 +1,11 @@
+{
+  "name": "dsh-po-zhen-zi",
+  "version": "0.2.0",
+  "title": { "zh": "破阵子", "en": "Po Zhen Zi" },
+  "summary": { "zh": "三态文风预设切换开关，群星/俳句/诗篇随切，写作润色即开即用", "en": "Three-mode writing style presets for dsh-go" },
+  "category": "productivity",
+  "tags": ["preset", "android"],
+  "keywords": ["破阵子", "文风", "写作", "提示词", "preset"],
+  "screenshots": [],
+  "homepage": "https://github.com/ganshikelier-jpg/dsh-po-zhen-zi"
+}
