@@ -1,0 +1,27 @@
+{
+  "name": "dsh-go-model-cost",
+  "version": "1.0.0",
+  "title": {
+    "zh": "模型費用",
+    "en": "Model Cost"
+  },
+  "summary": {
+    "zh": "在每輪助手回覆下顯示模型費用，並在對話詳情提供總計與最近各輪明細；優先採用供應商回報金額，帳本只存在本機。",
+    "en": "Shows model cost beneath each assistant turn and a conversation cost panel with the latest turn details; provider-reported amounts are preferred and the ledger stays local."
+  },
+  "category": "usage",
+  "tags": [
+    "quota",
+    "android"
+  ],
+  "keywords": [
+    "模型費用",
+    "費用統計",
+    "Token 用量",
+    "cost tracker",
+    "model cost",
+    "billing",
+    "usage ledger"
+  ],
+  "screenshots": []
+}
