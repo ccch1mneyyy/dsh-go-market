@@ -1,0 +1,24 @@
+{
+  "name": "dsh-go-pomodoro",
+  "version": "1.0.0",
+  "title": {
+    "zh": "番茄钟",
+    "en": "Pomodoro"
+  },
+  "summary": {
+    "zh": "输入框上方显示番茄钟倒计时，支持 25 分钟专注 / 5 分钟休息，面板统计今日完成数。",
+    "en": "A 25/5 Pomodoro timer in the composer strip with a panel showing today's completed sessions."
+  },
+  "category": "productivity",
+  "tags": [
+    "android"
+  ],
+  "keywords": [
+    "番茄钟",
+    "pomodoro",
+    "专注",
+    "计时器",
+    "timer"
+  ],
+  "homepage": "https://www.npmjs.com/package/dsh-go-pomodoro"
+}
