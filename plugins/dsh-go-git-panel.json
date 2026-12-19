@@ -1,0 +1,26 @@
+{
+  "name": "dsh-go-git-panel",
+  "version": "0.1.0",
+  "title": {
+    "zh": "git-panel",
+    "en": "git-panel"
+  },
+  "summary": {
+    "zh": "一款专门为dsh-go开发的git图形化工具面板插件。可以查看diff、操作分支、拉取推送，同步远端等git操作",
+    "en": "A git graphical tool panel plugin specifically developed for dsh-go. You can view diff, operate branches, pull push, synchronize remote and other git operations"
+  },
+  "category": "tools",
+  "tags": [
+    "web-search",
+    "android"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-go",
+    "git",
+    "git-panel",
+    "plugin"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/JalenChung/dsh-go-git-panel"
+}
