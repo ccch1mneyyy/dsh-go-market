@@ -1,0 +1,24 @@
+{
+  "name": "dsh-go-quick-notes",
+  "version": "1.0.0",
+  "title": {
+    "zh": "速记便签",
+    "en": "Quick Notes"
+  },
+  "summary": {
+    "zh": "把剪贴板/输入框文字或 AI 回复一键存成便签；面板里点选即可放回输入框，也支持复制、删除最新。",
+    "en": "Save clipboard/draft text or any AI reply as a quick note; tap a note to insert it into the composer, or copy/delete the latest."
+  },
+  "category": "productivity",
+  "tags": [
+    "android"
+  ],
+  "keywords": [
+    "便签",
+    "笔记",
+    "notes",
+    "速记",
+    "memo"
+  ],
+  "homepage": "https://www.npmjs.com/package/dsh-go-quick-notes"
+}
