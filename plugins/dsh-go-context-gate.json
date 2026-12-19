@@ -1,0 +1,27 @@
+{
+  "name": "dsh-go-context-gate",
+  "version": "1.0.0",
+  "title": {
+    "zh": "上下文守門員",
+    "en": "Context Gate"
+  },
+  "summary": {
+    "zh": "以模型回覆數、估算 Token 與上下文視窗比例自動觸發 DSH 內建壓縮，保留可設定的安全尾段與工具配對。",
+    "en": "Automatically triggers DSH's built-in compaction by model reply count, estimated tokens, or model-window share, with a configurable safe tail and balanced tool pairs."
+  },
+  "category": "memory",
+  "tags": [
+    "context",
+    "android"
+  ],
+  "keywords": [
+    "上下文壓縮",
+    "上下文管理",
+    "自動整理",
+    "compaction",
+    "context window",
+    "token budget",
+    "long conversation"
+  ],
+  "screenshots": []
+}
