@@ -1,0 +1,26 @@
+{
+  "name": "dsh-go-whale-balance-pro",
+  "version": "1.0.0",
+  "title": {
+    "zh": "小鲸鱼余额 Pro",
+    "en": "Whale Balance Pro"
+  },
+  "summary": {
+    "zh": "多个 DeepSeek API Key 余额汇总、低余额提醒与今日消耗估算；未配置时自动读取环境变量或 QQ Agent 的 Key。",
+    "en": "Aggregates multiple DeepSeek API keys' balances with low-balance warnings and an estimated daily spend; falls back to env or QQ Agent key."
+  },
+  "category": "usage",
+  "tags": [
+    "quota",
+    "android"
+  ],
+  "keywords": [
+    "deepseek",
+    "余额",
+    "balance",
+    "quota",
+    "low balance",
+    "api key"
+  ],
+  "homepage": "https://www.npmjs.com/package/dsh-go-whale-balance-pro"
+}
