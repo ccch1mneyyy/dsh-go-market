@@ -1,0 +1,25 @@
+{
+  "name": "dsh-go-whale-balance",
+  "version": "1.0.0",
+  "title": {
+    "zh": "小鲸鱼余额",
+    "en": "Whale Balance"
+  },
+  "summary": {
+    "zh": "在 dsh-go 输入框上方显示 DeepSeek 账户余额，点开可查看充值、赠送余额并刷新。",
+    "en": "Show your DeepSeek account balance above the DSH Go input bar, with a detail panel for topped-up and granted balance plus refresh."
+  },
+  "category": "usage",
+  "tags": [
+    "quota",
+    "android"
+  ],
+  "keywords": [
+    "deepseek",
+    "balance",
+    "余额",
+    "小鲸鱼",
+    "quota"
+  ],
+  "homepage": "https://www.npmjs.com/package/dsh-go-whale-balance"
+}
