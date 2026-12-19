@@ -1,13 +1,13 @@
 {
   "name": "dsh-go-workbuddy-optimize",
-  "version": "1.9.24",
+  "version": "1.9.25",
   "title": {
     "zh": "WorkBuddy 优化版",
     "en": "WorkBuddy Optimize"
   },
   "summary": {
-    "zh": "WorkBuddy 手机原生插件优化版（基于 aploses/dsh-go-workbuddy）：去掉输入框上方的 WB 登录胶囊，登录/加账号从积分面板进入；积分状态条轮播「WorkBuddy 剩余 N 积分」与「上次已用 N 积分」；保留「积分」「自动任务」「模型」三个面板、国内/国际双区切换与账号池。可与原版 dsh-go-workbuddy 同时安装（独立 provider、路由、工具、桥端口与状态文件），也可单独使用。",
-    "en": "Optimized fork of aploses/dsh-go-workbuddy for the dsh-go native UI. Removes the WB sign-in capsule above the composer (sign-in/accounts move into the credits panel) and rotates the status strip between WorkBuddy credits left and credits used last time. Keeps the Credits, Automation and Models panels, CN/Global regions and account pools. Can be installed alongside the original dsh-go-workbuddy (separate providers, routes, tools, bridge port and state files) or on its own."
+    "zh": "WorkBuddy 手机原生插件优化版（基于 aploses/dsh-go-workbuddy）：去掉输入框上方的 WB 登录胶囊，登录/加账号从积分面板进入；积分状态条轮播「WorkBuddy 剩余 N 积分」与「今日消耗 N 积分」，今日消耗合并本机账本、账号池开启时剩余与消耗按池内成员合并；保留「积分」「自动任务」「模型」三个面板、国内/国际双区切换与账号池。可与原版 dsh-go-workbuddy 同时安装（独立 provider、路由、工具、桥端口与状态文件），也可单独使用。",
+    "en": "Optimized fork of aploses/dsh-go-workbuddy for the dsh-go native UI. Removes the WB sign-in capsule above the composer (sign-in/accounts move into the credits panel) and rotates the status strip between WorkBuddy credits left and credits spent today. Today’s spend merges the local usage ledgers, and when the account pool is enabled both the remaining credits and today’s spend are summed across pool members. Keeps the Credits, Automation and Models panels, CN/Global regions and account pools. Can be installed alongside the original dsh-go-workbuddy (separate providers, routes, tools, bridge port and state files) or on its own."
   },
   "category": "models",
   "tags": [
@@ -18,7 +18,8 @@
   "keywords": [
     "WorkBuddy",
     "积分",
-    "上次已用",
+    "今日消耗",
+    "号池合并",
     "签到"
   ],
   "screenshots": []
