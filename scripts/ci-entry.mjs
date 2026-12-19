@@ -4,6 +4,15 @@ const SHA = /^[0-9a-f]{40}$/;
 const MAX_ENTRY_BYTES = 16384;
 const regular = (entry) => entry?.type === 'blob' && ['100644', '100755'].includes(entry.mode);
 
+// A change set that is not a single plugin JSON is a maintenance PR: it must
+// be reviewed by a maintainer, not reported as a failed automated submission.
+export class ManualReviewError extends Error {
+  constructor(message) {
+    super(message);
+    this.code = 'manual-review';
+  }
+}
+
 export async function submission(github, { repository, headRepository, base, head }) {
   if (!SHA.test(base) || !SHA.test(head)) throw new Error('Expected immutable base/head SHAs');
   // pulls.listFiles follows the live PR ref. Its blobs could come from another revision even
@@ -19,7 +28,7 @@ export async function submission(github, { repository, headRepository, base, hea
   if (
     !Array.isArray(files) || files.length !== 1 ||
     !ENTRY_PATH.test(files[0].filename) || !['added', 'modified'].includes(files[0].status)
-  ) throw new Error('Automatic submission accepts exactly one added/modified plugins/*.json; maintenance changes require maintainer review.');
+  ) throw new ManualReviewError('Automatic submission accepts exactly one added/modified plugins/*.json; maintenance changes require maintainer review.');
   const file = files[0];
   const { data: commit } = await github.rest.git.getCommit({ ...headRepository, commit_sha: head });
   if (commit.sha !== head) throw new Error('Unexpected head commit');

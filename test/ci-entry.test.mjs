@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { submission } from '../scripts/ci-entry.mjs';
+import { submission, ManualReviewError } from '../scripts/ci-entry.mjs';
 
 const BASE = 'a'.repeat(40), HEAD = 'b'.repeat(40), OTHER = 'c'.repeat(40);
 const ROOT = 'd'.repeat(40), DIRECTORY = 'e'.repeat(40), BLOB = 'f'.repeat(40);
@@ -90,7 +90,8 @@ test('only one added or modified plugin JSON is eligible', async () => {
   ]) {
     const f = fixture();
     f.data.comparison.files = files;
-    await assert.rejects(submission(f.github, input), /exactly one/);
+    await assert.rejects(submission(f.github, input), (error) =>
+      error instanceof ManualReviewError && error.code === 'manual-review' && /exactly one/.test(error.message));
     assert.deepEqual(f.calls.map((call) => call.name), ['compare']);
   }
 });
@@ -149,7 +150,7 @@ async function runStep(f, { head = HEAD, baseFile = null } = {}) {
     writeFile: async (path, bytes) => writes.push({ path, text: bytes.toString() }),
   };
   await new AsyncFunction('github', 'context', 'core', 'require', 'process', entryScript)(
-    f.github, { repo: input.repository }, { setOutput: (key, value) => { outputs[key] = value; } },
+    f.github, { repo: input.repository }, { setOutput: (key, value) => { outputs[key] = value; }, info: () => {} },
     (name) => { assert.equal(name, 'node:fs/promises'); return fs; },
     { cwd: () => fileURLToPath(new URL('../', import.meta.url)), env: { PR_NUMBER: '1', CHECKED_HEAD: HEAD, CHECKED_BASE: BASE } },
   );
@@ -170,4 +171,13 @@ test('workflow refuses changed heads and non-regular base or head files before w
   const f = fixture();
   f.data.directory.tree[0].mode = '120000';
   await assert.rejects(runStep(f), /regular JSON file at head/);
+});
+test('workflow leaves non-submission change sets for manual review instead of failing', async () => {
+  const f = fixture();
+  f.data.comparison.files = [{ filename: '.github/workflows/check.yml', status: 'modified', sha: BLOB }];
+  const result = await runStep(f);
+  assert.deepEqual(result.writes, []);
+  assert.equal(result.outputs.manual, 'true');
+  assert.equal(result.outputs.eligible, undefined);
+  assert.equal(result.statuses[0].context, 'market/catalog');
 });
