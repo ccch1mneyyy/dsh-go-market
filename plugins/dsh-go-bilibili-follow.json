@@ -1,0 +1,26 @@
+{
+  "name": "dsh-go-bilibili-follow",
+  "version": "1.0.0",
+  "title": {
+    "zh": "B站追更",
+    "en": "Bilibili Follow"
+  },
+  "summary": {
+    "zh": "关注 UP 主的新投稿，输入框上方提示；面板列出最新视频并可打开浏览器。公开接口，无需 API Key。",
+    "en": "Follows Bilibili creators: the composer strip shows new uploads and the panel lists latest videos to open in the browser. Public API, no key needed."
+  },
+  "category": "fun",
+  "tags": [
+    "android",
+    "video"
+  ],
+  "keywords": [
+    "bilibili",
+    "b站",
+    "追更",
+    "up主",
+    "关注",
+    "video"
+  ],
+  "homepage": "https://www.npmjs.com/package/dsh-go-bilibili-follow"
+}
