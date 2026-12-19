@@ -17,6 +17,8 @@
 2. **新增或修改单个清单文件**：Fork 本仓库，在 `plugins/` 下新增一个 JSON：
    - 非 scoped 包：`plugins/<包名>.json`（如 `plugins/dsh-context.json`）
    - scoped 包：`plugins/@scope__name.json`（`/` 替换为双下划线 `__`，如 `plugins/@someone__dsh-weather.json`）
+   - **仅 scoped 包**：scope 或包名本身含连续两个下划线时，先把该片段里的 `__` 写成 `%5F%5F`，再用 `__` 连接，如 `@foo__bar/baz` → `plugins/@foo%5F%5Fbar__baz.json`；否则不同包会落到同一个文件（非 scoped 包名原样使用，不做转义）
+   - 若转义后的文件名超过 255 字节，改用 `plugins/@sha256-<完整包名的 SHA-256 十六进制>.json`，如 `printf '%s' '@scope/name' | sha256sum`；哈希不匹配会在检查时报 `filename-mismatch`
 3. **本地单文件预检（推荐）**：安装依赖后只检自己修改的那一条，无需全量扫描整个目录：
    ```sh
    npm ci --ignore-scripts
@@ -140,7 +142,7 @@ npm run watch                               # 查询 dist-tags.latest 并检查�
 
 | 错误码 / 现象 | 常见原因 | 排查与修复 |
 |---|---|---|
-| `filename-mismatch` | 文件名与 `name` 不一致 | 非 scoped 用 `<name>.json`；scoped 把 `/` 换成 `__`（`@scope__name.json`） |
+| `filename-mismatch` | 文件名与 `name` 不一致 | 非 scoped 用 `<name>.json`；scoped 把 `/` 换成 `__`（`@scope__name.json`），片段内已有的 `__` 先改写为 `%5F%5F` |
 | `schema:*` | 缺必填字段、语言键非小写、分类/标签不在枚举中或超出数量上限 | 对照字段表与 10 分类 / 18 标签表；语言键用 `zh` / `en` 而非 `zh-CN` |
 | `version-not-exact` | `version` 写了 `^1.0.0`、`latest` 或非标准 SemVer | 改为 npm 上的精确版本号（如 `1.0.0`） |
 | `version-not-found` | npm 尚未同步或包为私有包 | 用 `npm view <name>@<version> dist.integrity` 确认已公开发布 |
