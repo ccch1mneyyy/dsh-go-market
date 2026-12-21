@@ -1,6 +1,6 @@
 {
   "name": "dsh-prompt-rewriter",
-  "version": "1.13.0",
+  "version": "1.14.0",
   "title": {
     "zh": "提示词增强",
     "en": "Prompt Enhance"
@@ -25,10 +25,10 @@
     "prompt prediction"
   ],
   "screenshots": [
-    "https://raw.githubusercontent.com/huaguoxingkong/dsh-prompt-rewriter/v1.13.0/docs/images/02-button-states.png",
-    "https://raw.githubusercontent.com/huaguoxingkong/dsh-prompt-rewriter/v1.13.0/docs/images/03-context-modes.png",
-    "https://raw.githubusercontent.com/huaguoxingkong/dsh-prompt-rewriter/v1.13.0/docs/images/04-settings.png",
-    "https://raw.githubusercontent.com/huaguoxingkong/dsh-prompt-rewriter/v1.13.0/docs/images/07-shortcut-row.png"
+    "https://raw.githubusercontent.com/huaguoxingkong/dsh-prompt-rewriter/v1.14.0/docs/images/02-button-states.png",
+    "https://raw.githubusercontent.com/huaguoxingkong/dsh-prompt-rewriter/v1.14.0/docs/images/03-context-modes.png",
+    "https://raw.githubusercontent.com/huaguoxingkong/dsh-prompt-rewriter/v1.14.0/docs/images/04-settings.png",
+    "https://raw.githubusercontent.com/huaguoxingkong/dsh-prompt-rewriter/v1.14.0/docs/images/07-shortcut-row.png"
   ],
   "homepage": "https://github.com/huaguoxingkong/dsh-prompt-rewriter"
 }
