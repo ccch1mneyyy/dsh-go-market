@@ -1,0 +1,27 @@
+{
+  "name": "dsh-qwen-websearch-fallback",
+  "version": "0.1.2",
+  "title": {
+    "zh": "Qwen Token Plan 联网搜索",
+    "en": "Qwen Token Plan Web Search"
+  },
+  "summary": {
+    "zh": "将 web_search 主路切到千问 Token Plan 原生联网搜索，额度类错误时自动回退 DeepSeek 官方搜索。",
+    "en": "Routes web_search to Qwen Token Plan native search and falls back to the official DeepSeek Search API on quota exhaustion."
+  },
+  "category": "search",
+  "tags": [
+    "web-search"
+  ],
+  "keywords": [
+    "千问",
+    "qwen",
+    "联网搜索",
+    "web search",
+    "token plan",
+    "fallback",
+    "deepseek"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/chb2060/dsh-qwen-websearch-fallback"
+}
