@@ -1,12 +1,12 @@
 {
   "name": "@yuhufe/dsh-health",
   "version": "0.1.4",
-  "title": { "zh": "健康管理", "en": "DSH Health" },
+  "title": { "zh": "医疗报告簿", "en": "Medical Report Binder" },
   "summary": {
-    "zh": "上传医疗报告（图片，PDF），AI 提取结构化数据，数据保存在个人 GitHub 私有仓库中。后续用于问答。",
-    "en": "Upload medical reports as images or PDFs. AI extracts structured data from your reports. The data is saved in your private GitHub repository so you can ask questions about it later."
+    "zh": "上传医疗资料（图片，PDF），用于问答参考。AI 从资料提取结构化数据，保存在个人 GitHub 私有仓库中。",
+    "en": "Upload images or PDFs of your medical records so AI can refer to them when answering your questions. AI extracts structured data from the files and saves it in your private GitHub repository."
   },
-  "category": "productivity",
+  "category": "search",
   "keywords": ["医疗报告", "体检", "病历", "健康档案", "medical records", "health"],
   "homepage": "https://github.com/defghy/dsh-health"
 }
