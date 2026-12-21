@@ -1,0 +1,15 @@
+{
+  "name": "dsh-ar-collection",
+  "version": "0.2.13",
+  "title": {
+    "zh": "应收催收计划",
+    "en": "AR Collection Plan"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 的纯本地应收催收：读应收账款 CSV，按 7/15/30 天提醒阶梯为每个客户排出该催哪几票、何时催，生成中文催收函草稿与催收清单 CSV——草稿只写在本机，不联网、不发送。",
+    "en": "Local-only AR collection for DeepSeek Harness: read the receivables CSV, apply a 7/15/30-day reminder ladder to work out which invoices each customer should be chased for and when, and draft Chinese collection letters plus a collection-list CSV — drafts stay on your machine, no network, nothing sent."
+  },
+  "category": "productivity",
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-ar-collection"
+}

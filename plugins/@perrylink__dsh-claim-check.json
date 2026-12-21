@@ -1,0 +1,15 @@
+{
+  "name": "@perrylink/dsh-claim-check",
+  "version": "0.1.20",
+  "title": {
+    "zh": "论断支撑核查",
+    "en": "Claim support check"
+  },
+  "summary": {
+    "zh": "DeepSeek Harness 的确定性论断支撑核查：逐字引文跨度、数字匹配、标注值矛盾、否定与语气极性核对，输出 REP v1 证据/论断/裁决记录与 SARIF 报告。",
+    "en": "Deterministic claim support checking for DeepSeek Harness: verbatim quote spans, number matching, labelled-value contradiction, negation and hedging polarity against the cited sentence, REP v1 evidence/claim/verdict records and SARIF output. A paraphrase"
+  },
+  "category": "search",
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-claim-check"
+}

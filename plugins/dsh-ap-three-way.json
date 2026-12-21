@@ -1,0 +1,15 @@
+{
+  "name": "dsh-ap-three-way",
+  "version": "0.2.13",
+  "title": {
+    "zh": "应付三单匹配",
+    "en": "AP Three-Way Match"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 的纯本地应付三单匹配插件：CSV/XML 导入发票、采购单与收货单，默认 1% 价格容差、可按 bps 调整容差策略并检测重复行，导出 Matches / Exceptions 底稿——4 个 `ap.*` 工具，全程不联网、不调用模型。",
+    "en": "Accounts-payable three-way match for DeepSeek Harness: import invoices, purchase orders and goods receipts from CSV/XML, apply a 1% default price tolerance that is adjustable in bps, detect duplicate rows and export the Matches / Exceptions workpaper — 4 `ap.*` tools, entirely local, no network and no model call."
+  },
+  "category": "productivity",
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-ap-three-way"
+}
