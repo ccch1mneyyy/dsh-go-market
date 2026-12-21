@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-usage-meter",
-  "version": "0.23.7",
+  "version": "0.23.9",
   "title": {
     "zh": "模型用量",
     "en": "Usage meter"

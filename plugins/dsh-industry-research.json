@@ -1,0 +1,23 @@
+{
+  "name": "dsh-industry-research",
+  "version": "0.3.41",
+  "title": {
+    "zh": "行业研究",
+    "en": "Industry research"
+  },
+  "summary": {
+    "zh": "行业/公司研究领域包：研究技能、产业链梳理、公开信息跟踪、公司研究卡片与可审计报告；仅研究，不构成投资建议。",
+    "en": "Industry and company research pack: methodology skills, industry-chain mapping, public-source tracking, research cards and auditable reports. Research only."
+  },
+  "category": "productivity",
+  "tags": [
+    "research"
+  ],
+  "keywords": [
+    "industry",
+    "research",
+    "report"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-industry-research"
+}

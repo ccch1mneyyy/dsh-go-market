@@ -1,0 +1,24 @@
+{
+  "name": "dsh-auto-review",
+  "version": "0.16.4",
+  "title": {
+    "zh": "AI 自动复核",
+    "en": "AI auto-review"
+  },
+  "summary": {
+    "zh": "审批请求的二次模型只读复核：结构化 allow/deny 裁决、默认 fail-closed，可从会话日志完整审计。",
+    "en": "Read-only second-model review for approval requests: structured allow/deny verdicts, fail-closed by default, fully auditable from the session log."
+  },
+  "category": "tools",
+  "tags": [
+    "dev"
+  ],
+  "keywords": [
+    "approval",
+    "auto-review",
+    "ai-safety",
+    "audit"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-auto-review"
+}

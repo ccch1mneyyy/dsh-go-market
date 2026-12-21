@@ -1,0 +1,24 @@
+{
+  "name": "dsh-research-report",
+  "version": "0.5.5",
+  "title": {
+    "zh": "可核验研究报告",
+    "en": "Verifiable research reports"
+  },
+  "summary": {
+    "zh": "可核验研究报告引擎：内容寻址证据账本、逐条声明核验与版本化封存报告。",
+    "en": "Verifiable research-report engine with a content-addressed evidence ledger, per-claim verification and versioned sealed reports."
+  },
+  "category": "productivity",
+  "tags": [
+    "research"
+  ],
+  "keywords": [
+    "research",
+    "evidence",
+    "verification",
+    "report"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-research-report"
+}

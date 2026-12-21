@@ -1,0 +1,24 @@
+{
+  "name": "dsh-data-quality",
+  "version": "0.3.40",
+  "title": {
+    "zh": "数据质量",
+    "en": "Data quality"
+  },
+  "summary": {
+    "zh": "DeepSeek Harness 的确定性数据画像、清洗与验证。",
+    "en": "Deterministic data profiling, cleaning and verification for DeepSeek Harness."
+  },
+  "category": "tools",
+  "tags": [
+    "dev"
+  ],
+  "keywords": [
+    "data-quality",
+    "profiling",
+    "cleaning",
+    "verification"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-data-quality"
+}

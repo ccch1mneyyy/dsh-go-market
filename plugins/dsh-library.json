@@ -1,0 +1,26 @@
+{
+  "name": "dsh-library",
+  "version": "0.4.10",
+  "title": {
+    "zh": "本地文档知识库",
+    "en": "Local document library"
+  },
+  "summary": {
+    "zh": "本地文档知识库：混合语义+关键词检索、多样性重排、引用注入、引用核验与存储域 SQLite 索引。",
+    "en": "Local document knowledge base: hybrid semantic and keyword search, diversity re-ranking, citation-aware injection and citation checking."
+  },
+  "category": "memory",
+  "tags": [
+    "context",
+    "long-memory"
+  ],
+  "keywords": [
+    "library",
+    "rag",
+    "retrieval",
+    "embedding",
+    "citation"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-library"
+}

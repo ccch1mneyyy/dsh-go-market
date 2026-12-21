@@ -1,0 +1,24 @@
+{
+  "name": "dsh-lsp-actions",
+  "version": "0.5.36",
+  "title": {
+    "zh": "LSP 动作",
+    "en": "LSP actions"
+  },
+  "summary": {
+    "zh": "基于语言服务器的诊断、格式化、补全、代码动作、符号、签名帮助、内联提示与重命名工具。",
+    "en": "Language Server Protocol actions: diagnostics, formatting, completion, code actions, symbols, signature help, inlay hints and rename."
+  },
+  "category": "tools",
+  "tags": [
+    "dev"
+  ],
+  "keywords": [
+    "lsp",
+    "language-server",
+    "diagnostics",
+    "completion"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-lsp-actions"
+}

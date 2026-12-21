@@ -1,0 +1,24 @@
+{
+  "name": "dsh-doublecheck",
+  "version": "0.9.46",
+  "title": {
+    "zh": "交付双重检查",
+    "en": "Delivery double-check"
+  },
+  "summary": {
+    "zh": "交付前双重检查：需求拷问、实现验证、交付证明的工程纪律套件。",
+    "en": "Double-check before you ship: requirements review, implementation testing and delivery proof in an engineering-discipline bundle."
+  },
+  "category": "tools",
+  "tags": [
+    "dev"
+  ],
+  "keywords": [
+    "requirements",
+    "quality",
+    "delivery",
+    "engineering"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-doublecheck"
+}

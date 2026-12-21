@@ -1,0 +1,25 @@
+{
+  "name": "dsh-plugin-guide",
+  "version": "0.6.6",
+  "title": {
+    "zh": "插件开发指南",
+    "en": "Plugin guide"
+  },
+  "summary": {
+    "zh": "DSH 插件质量实践指南：ENTRY 检查、FLOW 旅程与 BOOST 实践；社区指南，非认证或排名。",
+    "en": "A practical guide to DSH plugin quality: ENTRY checks, FLOW journeys and BOOST practices. Community guide, not certification or ranking."
+  },
+  "category": "tools",
+  "tags": [
+    "dev",
+    "research"
+  ],
+  "keywords": [
+    "guide",
+    "standards",
+    "checklist",
+    "plugin"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-plugin-guide"
+}
