@@ -1,0 +1,24 @@
+{
+  "name": "dsh-checkpoint-rewind",
+  "version": "0.6.48",
+  "title": {
+    "zh": "检查点回退",
+    "en": "Checkpoint rewind"
+  },
+  "summary": {
+    "zh": "git-first 工作区快照、轮次边界会话分叉与一次性 /rewind 恢复。",
+    "en": "Git-first workspace snapshots, turn-boundary session forks and one-shot /rewind restore."
+  },
+  "category": "productivity",
+  "tags": [
+    "context"
+  ],
+  "keywords": [
+    "checkpoint",
+    "snapshot",
+    "rewind",
+    "session"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-checkpoint-rewind"
+}

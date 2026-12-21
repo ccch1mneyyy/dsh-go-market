@@ -1,0 +1,24 @@
+{
+  "name": "dsh-fund-research",
+  "version": "0.6.2",
+  "title": {
+    "zh": "公募基金研究",
+    "en": "Fund research"
+  },
+  "summary": {
+    "zh": "中国公募基金确定性研究报告：业绩拆解、持仓穿透、风格归因与明确的数据缺口声明。",
+    "en": "Deterministic research reports for Chinese public mutual funds: performance decomposition, holdings penetration, style attribution and explicit data-gap declarations."
+  },
+  "category": "productivity",
+  "tags": [
+    "research"
+  ],
+  "keywords": [
+    "fund",
+    "research",
+    "finance",
+    "report"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-fund-research"
+}

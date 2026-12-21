@@ -1,0 +1,25 @@
+{
+  "name": "dsh-session-sync",
+  "version": "0.3.21",
+  "title": {
+    "zh": "会话同步",
+    "en": "Session sync"
+  },
+  "summary": {
+    "zh": "跨设备 DSH 会话同步：专用 Git 镜像、追加式保留冲突解决、/sync 命令与 sync_* 工具。",
+    "en": "Cross-device DSH session sync with a dedicated Git mirror, append-only keep-both conflict resolution, /sync command and sync_* tools."
+  },
+  "category": "productivity",
+  "tags": [
+    "context",
+    "remote"
+  ],
+  "keywords": [
+    "session",
+    "git",
+    "sync",
+    "cross-device"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-session-sync"
+}

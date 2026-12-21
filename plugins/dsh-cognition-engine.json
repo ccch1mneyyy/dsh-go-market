@@ -1,0 +1,29 @@
+{
+  "name": "dsh-cognition-engine",
+  "version": "0.16.68",
+  "title": {
+    "zh": "认知引擎",
+    "en": "Cognition Engine"
+  },
+  "summary": {
+    "zh": "给 AI 装一个会作废、会记账、会自我纠错的长期记忆：双时态记忆分清「现在为真」和「曾经为真」，准则本把纠错沉淀成每轮都摆到面前的规则，另有资料库、技能库、反思与长任务。零运行时依赖，数据纯本地 JSON/JSONL，不接外部数据库。",
+    "en": "Gives an AI long-term memory that can expire, keep accounts, and correct itself: bitemporal facts separate what is true now from what was true before, and a reviewed playbook turns corrections into rules placed in front of the model every turn. Also includes a source ledger, skill library, reflection, and long-horizon tasks. Zero runtime dependencies; everything is plain local JSON/JSONL with no external database."
+  },
+  "category": "memory",
+  "tags": [
+    "long-memory",
+    "context"
+  ],
+  "keywords": [
+    "记忆",
+    "长期记忆",
+    "准则本",
+    "双时态记忆",
+    "认知引擎",
+    "反思",
+    "memory",
+    "playbook"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/1720198650/dsh-cognition-engine"
+}
