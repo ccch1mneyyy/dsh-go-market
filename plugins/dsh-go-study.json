@@ -1,13 +1,13 @@
 {
   "name": "dsh-go-study",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "title": {
-    "zh": "学习搭子 · FSRS 闪卡背词与错因本",
-    "en": "Study Buddy · FSRS Flashcards & Error Log"
+    "zh": "学习搭子 · 背词防忘 · 错题本 · 长期记忆",
+    "en": "Study Buddy · Smart Vocab, Error Log & Long-Term Memory"
   },
   "summary": {
-    "zh": "装完即用的离线学习搭子：默认不后台自动调模型（省额度，可按单对话一键开关学习模式）。不装 Anki 也能独立跑通完整 FSRS v4.5 闭环：支持每日新词配额（10/20/30/50）与加练 10 词、目标保留率（85%/90%/95%）、忘了/模糊/认识/太简单 4 档评分与间隔预告、单步撤销、近 7 天趋势与连胜打卡。内置四六级、考研、雅思托福、日常职场 4 套共 2,000 精修记忆钩子词库，支持原地编辑钩子与收藏为 AI 风格参考（本地 few-shot，不联网）。兼容词库搜索分页删词、5,000 词多软件导入、一键导出 TSV 及可选 AnkiDroid 联动。",
-    "en": "Zero-config offline study buddy for DSH Go: background tasks default OFF with per-chat study mode toggles. Standalone FSRS v4.5 loop without Anki: daily new-card quota (10/20/30/50) with +10 bonus, target retention (85%/90%/95%), 4-grade ratings (Again/Hard/Good/Easy) with interval previews, single-step undo, 7-day trend & streak tracking. Ships with 4 packs (2,000 words) featuring upgraded spelling/root/sound memory hooks, inline hook editing, and local style-sample few-shot learning. Includes 5,000-word multi-app import, direct TSV export, and optional AnkiDroid sync."
+    "zh": "把手机里的 AI 变成真正懂你、陪你上岸的私人学习搭子。① 背单词总忘还怕复习雪崩？内置四六级、考研、雅思托福与职场 2000 高频词，每词自带好记的记忆钩子，背不住可让 AI 按你的脑洞换助记，并根据遗忘规律自动控量防崩溃。② 新开对话 AI 就失忆？它会持续记住你的学习进度与知识盲区，聊得越久越像跟了你半年的私教。③ 错题聊完就沉底？一键记入错题本，反复错的坑自动标重点，随时针对薄弱点出同类题练到彻底改掉。",
+    "en": "Turn your mobile AI into a personal study buddy that truly remembers you. (1) Tired of forgetting words or drowning in overdue reviews? Includes 2,000 high-frequency words with memorable hooks, AI-rewritten mnemonics in your own style, and smart daily pacing that prevents review avalanches. (2) Frustrated when a new chat forgets everything you studied? It builds durable learning memory so your AI tutor knows your weak spots across chats. (3) Keep repeating the same mistakes? Save error causes with one tap, track recurring traps automatically, and drill targeted follow-up questions until they stick."
   },
   "category": "memory",
   "tags": [
