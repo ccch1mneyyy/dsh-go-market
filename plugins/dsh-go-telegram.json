@@ -1,13 +1,13 @@
 {
   "name": "dsh-go-telegram",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "title": {
     "zh": "Telegram 多账号",
     "en": "Telegram Accounts"
   },
   "summary": {
-    "zh": "DSH Go 原生多账号插件，支持 Telegram 网页版、API 用户和机器人账号登录，提供账号管理、退出与停用功能。",
-    "en": "Native DSH Go plugin for Telegram Web, API user and bot account login, with account management, logout and pause controls."
+    "zh": "DSH Go 原生多账号插件，支持 Telegram 网页版、API 用户和机器人账号登录，提供账号列表、切换、退出和停用功能。",
+    "en": "Native DSH Go plugin for Telegram Web, API user and bot account login, with account list, switching, logout and pause controls."
   },
   "category": "communication",
   "tags": [
