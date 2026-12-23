@@ -1,5 +1,7 @@
 /** Read the one allowed submission from immutable Git objects, without checking out PR code. */
-const ENTRY_PATH = /^plugins\/(?:@[a-z0-9][a-z0-9._~-]*__)?[a-z0-9][a-z0-9._~-]*\.json$/;
+// The filename part allows the %5F escape used for "__" inside a scoped name.
+const PART = '[a-z0-9](?:[a-z0-9._~-]|%5F)*';
+const ENTRY_PATH = new RegExp(`^plugins\\/(?:(?:@${PART}__)?${PART}|@sha256-[0-9a-f]{64})\\.json$`);
 const SHA = /^[0-9a-f]{40}$/;
 const MAX_ENTRY_BYTES = 16384;
 const regular = (entry) => entry?.type === 'blob' && ['100644', '100755'].includes(entry.mode);

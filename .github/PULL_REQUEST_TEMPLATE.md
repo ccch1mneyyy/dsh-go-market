@@ -1,6 +1,6 @@
 简述这个插件的用途、适配的 DSH Go 主机模式（本机引擎 / 远程主机 / Web）以及本次变更内容（新上架 / 升级版本 / 补充分类标签）：
 
-- [ ] 本次 PR 只增加或修改**一个** `plugins/*.json`（非 scoped 用 `<包名>.json`，scoped 用 `@scope__name.json`）
+- [ ] 本次 PR 只增加或修改**一个** `plugins/*.json`（非 scoped 用 `<包名>.json`，scoped 用 `@scope__name.json`；仅 scoped 片段含 `__` 时按 README 转义为 `%5F%5F`，超过 255 字节则用 `@sha256-<hash>.json`）
 - [ ] `version` 为 npm 已公开发布的精确版本号（不含 `^` / `~` / `latest`），且包内含 OSI 开源许可证与有效 `dsh.bundle.patch`
 - [ ] `title` / `summary` 含英文 `en`（建议附中文 `zh`），语言键全小写（如 `zh`、`en`）
 - [ ] 已从 10 个一级分类中选择最贴切的 `category`，并建议补充 1–4 个受控 `tags`（及可选 `keywords`）

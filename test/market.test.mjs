@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
 import { parseMarketIndex } from '@deepseek-ai/dsh-plugin-market-index';
 import {
   inspect,
@@ -117,6 +118,19 @@ test('makeIndex orders categories/labels canonically and omits absent optional m
   assert.equal(noTagsIndex.metadata.labels, undefined);
   assert.equal(parseMarketIndex(noTagsIndex, INDEX_URL).plugins.length, 1);
 });
+test('scoped filenames escape embedded separators so different packages keep different files', () => {
+  assert.equal(filename('@scope/plugin'), '@scope__plugin.json');
+  assert.equal(filename('plain__name'), 'plain__name.json');
+  assert.equal(filename('@foo__bar/baz'), '@foo%5F%5Fbar__baz.json');
+  assert.equal(filename('@foo/bar__baz'), '@foo__bar%5F%5Fbaz.json');
+  assert.notEqual(filename('@foo__bar/baz'), filename('@foo/bar__baz'));
+  const longName = '@a' + '__'.repeat(50) + '/a';
+  const hashed = filename(longName);
+  assert.equal(hashed, '@sha256-' + createHash('sha256').update(longName).digest('hex') + '.json');
+  assert.ok(Buffer.byteLength(hashed) <= 255);
+  assert.equal(hashed, filename(longName));
+  assert.notEqual(hashed, filename('@b' + '__'.repeat(50) + '/a'));
+});
 test('deny missing versions, oversized package, integrity mismatch, high advisory and unavailable advisory', async () => {
   const { data, bytes } = await fixture('liustack-modsearch'),
     name = data.packument.name,
@@ -184,7 +198,9 @@ test('all checked-in plugins/*.json satisfy entry schema and filename contract',
   assert(files.length > 0);
   const names = new Set();
   for (const file of files) {
-    const data = JSON.parse(await readFile(new URL(file, pluginsDir), 'utf8'));
+    // Read by filesystem path: a file URL would percent-decode the %5F escape
+    // used in scoped filenames and open a different file.
+    const data = JSON.parse(await readFile(fileURLToPath(pluginsDir) + file, 'utf8'));
     assert.deepEqual(validateEntry(data), [], `${file} failed validation`);
     assert.equal(file, filename(data.name), `${file} filename mismatch`);
     assert(!names.has(data.name), `duplicate ${data.name}`);
