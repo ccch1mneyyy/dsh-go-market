@@ -1,6 +1,6 @@
 {
   "name": "dsh-dataset-card",
-  "version": "0.1.14",
+  "version": "0.1.16",
   "title": {
     "zh": "数据集卡片",
     "en": "Dataset Card"
