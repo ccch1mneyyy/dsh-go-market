@@ -1,6 +1,6 @@
 {
   "name": "@yuhufe/dsh-health",
-  "version": "0.1.4",
+  "version": "0.1.8",
   "title": { "zh": "医疗报告簿", "en": "Medical Report Binder" },
   "summary": {
     "zh": "上传医疗资料（图片，PDF），用于问答参考。AI 从资料提取结构化数据，保存在个人 GitHub 私有仓库中。",
