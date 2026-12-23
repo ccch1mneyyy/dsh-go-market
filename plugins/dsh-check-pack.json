@@ -1,6 +1,6 @@
 {
   "name": "dsh-check-pack",
-  "version": "0.2.18",
+  "version": "0.2.19",
   "title": {
     "zh": "合规校验包",
     "en": "Compliance check pack"
