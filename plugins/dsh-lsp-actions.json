@@ -1,6 +1,6 @@
 {
   "name": "dsh-lsp-actions",
-  "version": "0.5.36",
+  "version": "0.5.37",
   "title": {
     "zh": "LSP 动作",
     "en": "LSP actions"
