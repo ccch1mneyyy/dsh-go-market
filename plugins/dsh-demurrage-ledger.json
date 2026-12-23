@@ -1,6 +1,6 @@
 {
   "name": "dsh-demurrage-ledger",
-  "version": "0.2.23",
+  "version": "0.2.24",
   "title": {
     "zh": "滞期费台账核对",
     "en": "Demurrage Ledger"
