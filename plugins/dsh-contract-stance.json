@@ -1,6 +1,6 @@
 {
   "name": "dsh-contract-stance",
-  "version": "0.2.23",
+  "version": "0.2.24",
   "title": {
     "zh": "合同条款立场核对",
     "en": "Contract Clause Stance Check"
