@@ -1,0 +1,17 @@
+{
+  "name": "dsh-go-pick-goods",
+  "version": "0.3.2",
+  "title": {
+    "zh": "选品参谋",
+    "en": "Pick Advisor"
+  },
+  "summary": {
+    "zh": "在购物 App 里查参数、问客服、比同规格、算到手价，推荐有据可查",
+    "en": "Checks product specs, customer service, same-spec prices and final prices in shopping apps before recommending a purchase."
+  },
+  "category": "productivity",
+  "tags": ["preset", "android"],
+  "keywords": ["购物", "选品", "比价", "shopping", "product-research", "dsh-go"],
+  "screenshots": [],
+  "homepage": "https://github.com/melosic/dsh-go-pick-goods"
+}
