@@ -1,6 +1,6 @@
 {
   "name": "dshgo-session-admin",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "title": {
     "zh": "会话文件夹与会话清理",
     "en": "Session Folders & Cleanup"
