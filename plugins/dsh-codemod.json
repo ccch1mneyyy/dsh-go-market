@@ -1,6 +1,6 @@
 {
   "name": "dsh-codemod",
-  "version": "3.0.7",
+  "version": "3.0.8",
   "title": {
     "zh": "插件 API 迁移 codemod",
     "en": "Plugin API Codemods"
