@@ -6,8 +6,9 @@ import { inspect, filename } from './core.mjs';
 async function checkFile(filePath, options = {}) {
   const file = basename(filePath);
   const entry = JSON.parse(await readFile(resolve(filePath), 'utf8'));
+  const name = typeof entry?.name === 'string' ? entry.name : '';
   const report = await inspect(entry, options);
-  if (file !== filename(entry.name ?? '')) report.denials.push('filename-mismatch');
+  if (file !== filename(name)) report.denials.push('filename-mismatch');
   report.status = report.denials.length ? 'denied' : 'passed';
   return { entry, report };
 }
@@ -17,8 +18,11 @@ export async function checkDirectory(directory = 'plugins', options = {}) {
   const names = new Set();
   for (const file of (await readdir(directory)).filter((f) => f.endsWith('.json')).sort()) {
     const { entry, report } = await checkFile(resolve(directory, file), options);
-    if (names.has(entry.name)) report.denials.push('duplicate-package');
-    names.add(entry.name);
+    const name = typeof entry?.name === 'string' ? entry.name : null;
+    if (name !== null) {
+      if (names.has(name)) report.denials.push('duplicate-package');
+      names.add(name);
+    }
     report.status = report.denials.length ? 'denied' : 'passed';
     rows.push({ entry, report });
   }
