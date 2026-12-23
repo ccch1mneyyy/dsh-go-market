@@ -1,6 +1,6 @@
 {
   "name": "dsh-relay-pool",
-  "version": "0.9.73",
+  "version": "0.9.74",
   "title": {
     "zh": "反代池",
     "en": "Relay Pool"
