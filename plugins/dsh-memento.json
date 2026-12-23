@@ -1,6 +1,6 @@
 {
   "name": "dsh-memento",
-  "version": "0.5.35",
+  "version": "0.6.5",
   "title": {
     "zh": "跨会话记忆",
     "en": "Cross-session memory"
