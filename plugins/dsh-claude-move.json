@@ -1,6 +1,6 @@
 {
   "name": "dsh-claude-move",
-  "version": "0.4.30",
+  "version": "0.4.31",
   "title": {
     "zh": "会话迁移向导",
     "en": "Session migration wizard"
