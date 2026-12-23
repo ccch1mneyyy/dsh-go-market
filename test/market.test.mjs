@@ -20,7 +20,7 @@ import {
 } from '../scripts/core.mjs';
 import { build } from '../scripts/build.mjs';
 import { checkTarget } from '../scripts/check.mjs';
-import { newer } from '../scripts/watch.mjs';
+import { newer, collectUpdates } from '../scripts/watch.mjs';
 const policy = { officialPackages: [], blockedVersions: {} };
 const entry = (name, version, extra = {}) => ({
   name,
@@ -352,6 +352,29 @@ test('watch pins only newer valid latest versions', () => {
   const e = entry('example', '1.2.3');
   assert.equal(newer(e, { 'dist-tags': { latest: '1.3.0' } }).version, '1.3.0');
   for (const v of ['1.2.2', '1.2.3', '^2.0.0', undefined]) assert.equal(newer(e, { 'dist-tags': { latest: v } }), null);
+});
+test('watch keeps collecting updates when one package cannot be checked', async () => {
+  const errors = [];
+  const updates = await collectUpdates({
+    readdirImpl: async () => ['a.json', 'b.json', 'c.json'],
+    readFileImpl: async (path) => JSON.stringify({
+      name: path.includes('a.json') ? 'a' : path.includes('b.json') ? 'b' : 'c',
+      version: '1.0.0',
+    }),
+    metadataImpl: async (name) => {
+      if (name === 'a') throw new Error('http-502');
+      return { 'dist-tags': { latest: '1.1.0' } };
+    },
+    inspectImpl: async (checked) => checked.name === 'c'
+      ? { status: 'denied', denials: ['high-advisory'] }
+      : { status: 'passed', denials: [] },
+    onError: (message) => errors.push(message),
+  });
+  assert.equal(updates.length, 1);
+  assert.equal(updates[0].entry.name, 'b');
+  assert.equal(updates[0].path, 'plugins/b.json');
+  assert.ok(errors.some((message) => message.includes('a.json') && message.includes('http-502')));
+  assert.ok(errors.some((message) => message.includes('c@1.1.0') && message.includes('high-advisory')));
 });
 test('tar reader rejects invalid gzip', async () => {
   await assert.rejects(unpack(Buffer.from('not a tar archive')));
