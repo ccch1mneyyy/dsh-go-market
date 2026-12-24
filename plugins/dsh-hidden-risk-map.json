@@ -1,0 +1,16 @@
+{
+  "name": "dsh-hidden-risk-map",
+  "version": "0.2.25",
+  "title": {
+    "zh": "隐患风险图谱核对",
+    "en": "Hidden Risk Map"
+  },
+  "summary": {
+    "zh": "依据《工贸企业重大事故隐患判定标准》（应急管理部令第10号）核对隐患风险图谱，仅提示差异，不作出定性结论。",
+    "en": "Checks hidden-risk maps against the Work Safety Major Accident Hazard Identification Standard (Ministry of Emergency Management Order No. 10), reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-hidden-risk-map"
+}
