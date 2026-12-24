@@ -1,0 +1,16 @@
+{
+  "name": "dsh-hazplan-check",
+  "version": "0.2.26",
+  "title": {
+    "zh": "HAZOP 分析表核对",
+    "en": "HAZOP Worksheet Check"
+  },
+  "summary": {
+    "zh": "面向工艺安全与 HAZOP 主席：核对危险与可操作性分析表的节点、偏差、原因、后果与建议措施是否齐备一致，仅提示差异，不作出定性结论。",
+    "en": "Checks HAZOP worksheet nodes, deviations, causes, consequences and recommendations for completeness and consistency, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-hazplan-check"
+}
