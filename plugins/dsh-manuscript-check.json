@@ -1,0 +1,16 @@
+{
+  "name": "dsh-manuscript-check",
+  "version": "0.1.18",
+  "title": {
+    "zh": "文稿投稿前检查",
+    "en": "Manuscript Pre-submission Check"
+  },
+  "summary": {
+    "zh": "检查文稿结构与声明语句，并核对 CONSORT/STROBE/PRISMA 起步条目的关键词覆盖，给出定位与建议。",
+    "en": "Pre-submission checklist covering manuscript structure, declaration statements and keyword coverage of starter CONSORT/STROBE/PRISMA items, with locators and advice."
+  },
+  "category": "tools",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-manuscript-check"
+}
