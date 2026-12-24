@@ -1,0 +1,16 @@
+{
+  "name": "dsh-lc-doc-check",
+  "version": "0.2.25",
+  "title": {
+    "zh": "信用证单据核对",
+    "en": "LC Document Check"
+  },
+  "summary": {
+    "zh": "给外贸单证员/银行国际业务：按 UCP600 核对信用证单据的种类、份数、期限与不符点。",
+    "en": "Checks letter-of-credit documents for kind, quantity, deadlines and discrepancies under UCP600 for trade document processors and bank teams."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-lc-doc-check"
+}
