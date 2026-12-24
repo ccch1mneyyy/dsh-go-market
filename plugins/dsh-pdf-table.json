@@ -1,0 +1,16 @@
+{
+  "name": "dsh-pdf-table",
+  "version": "0.2.15",
+  "title": {
+    "zh": "PDF 表格提取",
+    "en": "PDF Table Extraction"
+  },
+  "summary": {
+    "zh": "从带文本层的 PDF 中提取表格并导出为 CSV，供 DeepSeek Harness 使用。",
+    "en": "Extracts tables from text-layer PDFs and exports them as CSV for DeepSeek Harness."
+  },
+  "category": "tools",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-pdf-table"
+}
