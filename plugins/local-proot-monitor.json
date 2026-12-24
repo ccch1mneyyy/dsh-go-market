@@ -1,16 +1,29 @@
 {
   "name": "local-proot-monitor",
-  "version": "0.1.0",
+  "version": "0.1.8",
   "title": {
     "zh": "终端环境",
     "en": "Terminal environments"
   },
   "summary": {
-    "zh": "在手机界面查看并控制多个终端/proot 环境（状态、进程、日志、历史、改名）。核心能力：异步执行——编译/构建/测试等耗时命令作为异步任务运行，AI 发起后立刻继续对话，可随时看进度、看输出或中途停止，不阻断对话；多终端操控——每个环境独立桥与端口，AI 可并行操作多个 proot/Termux。",
-    "en": "Inspect and control multiple terminal/proot environments from the phone UI (status, processes, logs, history, renaming). Core: async execution — long-running commands (builds, tests, packaging) run as async tasks so the AI keeps talking, can poll progress/output or stop them at any time without blocking the conversation; multi-terminal control — each environment has its own bridge and port, so the AI can operate several proots/Termux in parallel."
+    "zh": "在手机界面查看并控制多个终端/proot 环境（状态、进程、日志、历史、改名）。核心能力：异步执行——编译/构建/测试等耗时命令作为异步任务运行，AI 发起后立刻继续对话，可随时看进度、看输出或中途停止，不阻断对话；任务完成自动通知，同步命令超时自动转后台任务；多终端操控——每个环境独立桥与端口，AI 可并行操作多个 proot/Termux；文件工具支持分页读取、grep、递归 ls，输出可过滤。",
+    "en": "Inspect and control multiple terminal/proot environments from the phone UI (status, processes, logs, history, renaming). Core: async execution — long-running commands (builds, tests, packaging) run as async tasks so the AI keeps talking and can poll progress/output or stop them at any time without blocking the conversation; task completion is announced automatically and a timed-out sync command becomes a background task; multi-terminal control — each environment has its own bridge and port, so the AI can operate several proots/Termux in parallel; file tools support paged reads, grep, recursive ls, and output filtering."
   },
   "category": "tools",
-  "tags": ["dev", "remote", "android"],
-  "keywords": ["proot", "终端", "shell", "编译", "异步", "多终端", "桥", "terminal"],
+  "tags": [
+    "dev",
+    "remote",
+    "android"
+  ],
+  "keywords": [
+    "proot",
+    "终端",
+    "shell",
+    "编译",
+    "异步",
+    "多终端",
+    "桥",
+    "terminal"
+  ],
   "homepage": "https://www.npmjs.com/package/local-proot-monitor"
 }
