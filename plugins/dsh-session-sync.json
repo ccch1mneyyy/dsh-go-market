@@ -1,6 +1,6 @@
 {
   "name": "dsh-session-sync",
-  "version": "0.3.21",
+  "version": "0.3.22",
   "title": {
     "zh": "会话同步",
     "en": "Session sync"
