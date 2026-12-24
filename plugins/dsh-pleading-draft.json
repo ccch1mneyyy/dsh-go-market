@@ -1,0 +1,16 @@
+{
+  "name": "dsh-pleading-draft",
+  "version": "0.2.25",
+  "title": {
+    "zh": "起诉状核对",
+    "en": "Pleading Draft Check"
+  },
+  "summary": {
+    "zh": "依据《中华人民共和国民事诉讼法》核对起诉状要素，仅提示差异，不作出定性结论。",
+    "en": "Checks civil pleading elements against the Civil Procedure Law of the People's Republic of China, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-pleading-draft"
+}
