@@ -1,0 +1,16 @@
+{
+  "name": "dsh-nurse-record-check",
+  "version": "0.2.27",
+  "title": {
+    "zh": "护理记录核对",
+    "en": "Nursing Record Check"
+  },
+  "summary": {
+    "zh": "给护理部/护士长：核对护理记录的时限、签名与评估表完整性。",
+    "en": "Checks nursing records for timing, signatures and assessment-form completeness for nursing departments and head nurses."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-nurse-record-check"
+}
