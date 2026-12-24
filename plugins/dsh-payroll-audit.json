@@ -1,0 +1,16 @@
+{
+  "name": "dsh-payroll-audit",
+  "version": "0.1.17",
+  "title": {
+    "zh": "工资表核对",
+    "en": "Payroll Audit"
+  },
+  "summary": {
+    "zh": "按已核实的社保、公积金、个税参数核对工资表，逐条给出差异与依据，不代申报。",
+    "en": "Checks payroll tables against verified social-insurance, housing-fund and income-tax parameters, itemizing differences and bases without filing on the user's behalf."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-payroll-audit"
+}
