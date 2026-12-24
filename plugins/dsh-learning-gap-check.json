@@ -1,0 +1,16 @@
+{
+  "name": "dsh-learning-gap-check",
+  "version": "0.2.24",
+  "title": {
+    "zh": "学情差距核对",
+    "en": "Learning Gap Check"
+  },
+  "summary": {
+    "zh": "依据《质量管理 能力管理和人员发展指南》核对学情差距分析，仅提示差异，不作出定性结论。",
+    "en": "Checks learning-gap analyses against guidance on competence management and people development, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-learning-gap-check"
+}
