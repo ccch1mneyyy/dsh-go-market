@@ -1,0 +1,17 @@
+{
+  "name": "dsh-go-agent-purge",
+  "version": "0.3.5",
+  "title": {
+    "zh": "人设（agent-purge）",
+    "en": "Persona (agent-purge)"
+  },
+  "summary": {
+    "zh": "把 agent-purge 带到 dsh-go：一份可热切换的人设注入系统提示词，支持 strict / replace / append 三种模式；原生面板与「人设开关」胶囊切换，支持从 GitHub 仓库或本地目录拉取人设。",
+    "en": "agent-purge for dsh-go: one hot-switchable persona injected into the system prompt (strict / replace / append), switched from native panels and a composer toggle, with persona fetching from GitHub repos or local folders."
+  },
+  "category": "productivity",
+  "tags": ["preset", "android"],
+  "keywords": ["人设", "提示词", "系统提示词", "agent-purge", "persona"],
+  "screenshots": [],
+  "homepage": "https://github.com/XUW404/dsh-go-agent-purge"
+}
