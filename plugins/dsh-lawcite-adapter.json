@@ -1,0 +1,16 @@
+{
+  "name": "dsh-lawcite-adapter",
+  "version": "0.2.28",
+  "title": {
+    "zh": "法条引用核对",
+    "en": "Legal Citation Check"
+  },
+  "summary": {
+    "zh": "给律师/法务：核对法条引用的名称、条号、原文与效力状态，覆盖起诉状、代理词等文书。",
+    "en": "Checks statute citations for law name, article number, quoted text and validity status across pleadings and legal documents."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-lawcite-adapter"
+}
