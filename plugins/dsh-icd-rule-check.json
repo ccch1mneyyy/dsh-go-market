@@ -1,0 +1,16 @@
+{
+  "name": "dsh-icd-rule-check",
+  "version": "0.2.28",
+  "title": {
+    "zh": "ICD 编码规则核对",
+    "en": "ICD Rule Check"
+  },
+  "summary": {
+    "zh": "给病案编码员/质控科：核对 ICD-10 编码的合并编码、星剑号配对与主要诊断选择。",
+    "en": "Checks ICD-10 combination codes, dagger/asterisk pairing and principal diagnosis selection for medical coders and quality teams."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-icd-rule-check"
+}
