@@ -1,0 +1,16 @@
+{
+  "name": "dsh-import-customs-check",
+  "version": "0.2.15",
+  "title": {
+    "zh": "进口报关单证核对",
+    "en": "Import Customs Check"
+  },
+  "summary": {
+    "zh": "交叉核对进口发票、装箱单、提单与报关单等单证的字段一致性。",
+    "en": "Cross-checks import documents (invoice, packing list, bill of lading, customs declaration) for field consistency."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-import-customs-check"
+}
