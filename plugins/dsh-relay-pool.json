@@ -1,13 +1,13 @@
 {
   "name": "dsh-relay-pool",
-  "version": "0.9.76",
+  "version": "0.9.77",
   "title": {
     "zh": "反代池",
     "en": "Relay Pool"
   },
   "summary": {
-    "zh": "把 WorkBuddy、AutoClaw、ZCode、Trae、商汤小浣熊、MiniMax Code、CodeArts、Loomy 等账号转成本机可用的 OpenAI / Anthropic 兼容模型接口：多账号池轮换、失败自动换号与续期、统一入口网关、积分额度查询、每日自动签到和原生面板，数据只存在本机。",
-    "en": "Turn WorkBuddy, AutoClaw, ZCode, Trae, SenseTime Raccoon, MiniMax Code, CodeArts and Loomy accounts into local OpenAI / Anthropic-compatible model endpoints: multi-account pooling, automatic failover and token renewal, a unified gateway, credits lookup, daily auto check-in and native panels. Data stays on this device."
+    "zh": "把 WorkBuddy、AutoClaw、ZCode、Trae、商汤小浣熊、MiniMax Code、Loomy 等账号转成本机可用的 OpenAI / Anthropic 兼容模型接口：多账号池轮换、失败自动换号与续期、统一入口网关、积分额度查询、每日自动签到和原生面板，数据只存在本机。",
+    "en": "Turn WorkBuddy, AutoClaw, ZCode, Trae, SenseTime Raccoon, MiniMax Code and Loomy accounts into local OpenAI / Anthropic-compatible model endpoints: multi-account pooling, automatic failover and token renewal, a unified gateway, credits lookup, daily auto check-in and native panels. Data stays on this device."
   },
   "category": "models",
   "tags": [
