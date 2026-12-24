@@ -1,0 +1,16 @@
+{
+  "name": "dsh-phone-inbox",
+  "version": "0.1.20",
+  "title": {
+    "zh": "手机附件收件箱",
+    "en": "Phone Inbox Attachments"
+  },
+  "summary": {
+    "zh": "为手机（微信桥）入站附件提供受控清单与按需取用：让 Agent 知道本会话收到哪些附件，并把选中的一份搬进工作区；dsh-wechat 为可选项。",
+    "en": "Provides a controlled inventory and on-demand access for mobile (WeChat bridge) inbound attachments, letting the agent see session attachments and move a selected file into the workspace; dsh-wechat is optional."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-phone-inbox"
+}
