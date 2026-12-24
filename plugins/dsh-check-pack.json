@@ -1,0 +1,15 @@
+{
+  "name": "dsh-check-pack",
+  "version": "0.2.18",
+  "title": {
+    "zh": "合规校验包",
+    "en": "Compliance check pack"
+  },
+  "summary": {
+    "zh": "PerryLink 合规套件（53 项校验器）的一键安装器，面向 DeepSeek Harness。",
+    "en": "One-command installer for the 53-checker PerryLink compliance suite for DeepSeek Harness."
+  },
+  "category": "productivity",
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-check-pack"
+}

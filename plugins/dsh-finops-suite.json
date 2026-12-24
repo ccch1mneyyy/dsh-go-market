@@ -1,0 +1,16 @@
+{
+  "name": "dsh-finops-suite",
+  "version": "0.2.8",
+  "title": {
+    "zh": "财务套件一键安装",
+    "en": "FinOps Suite Bundle"
+  },
+  "summary": {
+    "zh": "一键安装 dsh-einvoice、dsh-bankrec、dsh-ap-three-way 与 dsh-travel-recon；可选 install-fin-close 脚本从固定 GitHub commit 添加 dsh-fin-statement。",
+    "en": "One-command install for dsh-einvoice, dsh-bankrec, dsh-ap-three-way and dsh-travel-recon; optional install-fin-close scripts add dsh-fin-statement from a pinned GitHub commit."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-finops-suite"
+}

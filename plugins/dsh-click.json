@@ -1,0 +1,15 @@
+{
+  "name": "dsh-click",
+  "version": "0.3.43",
+  "title": {
+    "zh": "桌面控制",
+    "en": "Desktop control"
+  },
+  "summary": {
+    "zh": "跨平台原生桌面控制（Windows 优先）：screen_shot、screen_read、click/type/scroll/key、app_list/app_launch，动作经审批，不抢占前台焦点。",
+    "en": "Cross-platform native desktop control for DeepSeek Harness (Windows first): screen_shot, screen_read, click/type/scroll/key, app_list/app_launch — approval-gated and never stealing foreground focus."
+  },
+  "category": "tools",
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-click"
+}

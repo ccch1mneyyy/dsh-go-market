@@ -1,0 +1,15 @@
+{
+  "name": "dsh-contract-renewal",
+  "version": "0.2.12",
+  "title": {
+    "zh": "合同到期登记",
+    "en": "Contract Renewal Register"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 的纯本地合同到期登记：一行七个字段登记合同，按指定日期分成已过期 / 续签窗口 / N 天内到期三组互斥清单并计算剩余天数，导出 CSV——只做日期与登记表计算，不解析合同正文、不发提醒、不联网。",
+    "en": "Local-only contract expiry register for DeepSeek Harness: register contracts with seven fields per row, then split them as of a date into expired / in-renewal-window / due-within-N-days groups with remaining days and export CSV — date and registry arithmetic only, no contract parsing, no reminders, no network."
+  },
+  "category": "productivity",
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-contract-renewal"
+}

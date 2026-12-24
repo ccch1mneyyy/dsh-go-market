@@ -1,0 +1,24 @@
+{
+  "name": "dsh-phocinae",
+  "version": "0.2.18",
+  "title": {
+    "zh": "本机决策层",
+    "en": "Local Decision Layer"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 的非生成式决策层：phocinae_ask / phocinae_gate 由本地 Phocinae-Largha-150M-v1 服务驱动，并在 tools/pre-execute 上提供故障关闭（fail-closed）审批门与校准置信度升级信号。",
+    "en": "Local non-generative decision layer for DeepSeek Harness: the phocinae_ask / phocinae_gate tools backed by a Phocinae-Largha-150M-v1 server, plus a fail-closed approval gate on tools/pre-execute with a calibrated-confidence escalation signal."
+  },
+  "category": "tools",
+  "tags": [
+    "dev"
+  ],
+  "keywords": [
+    "decision",
+    "approval-gate",
+    "local-inference",
+    "tool-routing"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-phocinae"
+}

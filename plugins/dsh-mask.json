@@ -1,0 +1,24 @@
+{
+  "name": "dsh-mask",
+  "version": "0.2.40",
+  "title": {
+    "zh": "PII 脱敏中间件",
+    "en": "PII Masking Middleware"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 的 PII 脱敏中间件：在模型调用前用正则遮蔽中国大陆手机号与证件号、邮箱、银行卡、密钥及可选 IP；还原表保留在宿主侧，提供 /mask 与 mask_test。",
+    "en": "PII masking middleware for DeepSeek Harness: regex-masks Mainland-China phones and IDs, emails, bank cards, keys, and opt-in IPs before model calls, keeping the restore table host-side with /mask and mask_test."
+  },
+  "category": "tools",
+  "tags": [
+    "dev"
+  ],
+  "keywords": [
+    "pii",
+    "privacy",
+    "redaction",
+    "mask"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-mask"
+}

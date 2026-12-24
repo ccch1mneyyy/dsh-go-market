@@ -1,0 +1,16 @@
+{
+  "name": "dsh-docx-redline",
+  "version": "0.2.13",
+  "title": {
+    "zh": "DOCX 结构检查与文本修订",
+    "en": "DOCX Structure & Redline"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 的 DOCX 结构检查、字节级往返一致性验证与有限范围的精确文本替换。",
+    "en": "DOCX structure inspection, byte-exact roundtrip validation and limited exact-run text replacements for DeepSeek Harness."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-docx-redline"
+}

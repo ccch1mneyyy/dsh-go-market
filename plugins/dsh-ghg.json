@@ -1,0 +1,16 @@
+{
+  "name": "dsh-ghg",
+  "version": "0.2.12",
+  "title": {
+    "zh": "电力活动与 GHG 核算",
+    "en": "Electricity & GHG Accounting"
+  },
+  "summary": {
+    "zh": "电力活动数据导入、基于位置的温室气体核算、逐行验证，以及工作底稿与部分 ESRS 包输出。",
+    "en": "Electricity activity ingest, location-based GHG calculation, row verification, workpaper and partial ESRS pack for DeepSeek Harness."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-ghg"
+}

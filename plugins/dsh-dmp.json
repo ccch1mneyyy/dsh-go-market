@@ -1,0 +1,18 @@
+{
+  "name": "dsh-dmp",
+  "version": "0.1.16",
+  "title": {
+    "zh": "数据管理计划检查",
+    "en": "Data Management Plan Tooling"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 的数据管理计划工具：10 节脚手架与提示、完整性与一致性检查（PII、共享冲突、保留、备份、许可/DOI）和 Markdown/JSON/SARIF 导出。",
+    "en": "Data-management-plan tooling for DeepSeek Harness: 10-section scaffold with prompts, completeness/consistency checks (PII, sharing conflicts, retention, backup, license/DOI), and Markdown/JSON/SARIF export."
+  },
+  "category": "productivity",
+  "tags": [
+    "research"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-dmp"
+}

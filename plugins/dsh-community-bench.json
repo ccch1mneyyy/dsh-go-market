@@ -1,0 +1,15 @@
+{
+  "name": "dsh-community-bench",
+  "version": "0.2.9",
+  "title": {
+    "zh": "社区基准标签页",
+    "en": "Community Bench Tab"
+  },
+  "summary": {
+    "zh": "增加社区基准标签页，读取公开的、按任务条件计算的 registry，展示所有人看到的同一分数；不在本地计算分数，不采集遥测。",
+    "en": "Adds a Community Bench tab that reads the public task-conditioned registry and shows the same score everyone sees; it does not compute a local score and collects no telemetry."
+  },
+  "category": "tools",
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-community-bench"
+}

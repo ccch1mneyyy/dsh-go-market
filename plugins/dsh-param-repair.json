@@ -1,0 +1,25 @@
+{
+  "name": "dsh-param-repair",
+  "version": "1.0.15",
+  "title": {
+    "zh": "参数映射与 JSON 修复",
+    "en": "Param Mapping & JSON Repair"
+  },
+  "summary": {
+    "zh": "/translate 支持 11 家厂商的 LLM 参数映射；tools/post-execute 层与 fix_json 工具在受限条件下确定性修复损坏的 JSON 输出，不编造数据。",
+    "en": "Vendor parameter mapping and deterministic JSON repair for DeepSeek Harness: /translate maps LLM params across 11 vendors, and the tools/post-execute layer plus fix_json repair broken JSON output without fabricating data."
+  },
+  "category": "models",
+  "tags": [
+    "provider",
+    "dev"
+  ],
+  "keywords": [
+    "json",
+    "repair",
+    "translate",
+    "mapping"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-param-repair"
+}

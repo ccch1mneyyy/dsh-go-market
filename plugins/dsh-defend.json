@@ -1,0 +1,15 @@
+{
+  "name": "dsh-defend",
+  "version": "0.5.3",
+  "title": {
+    "zh": "注入防御",
+    "en": "Injection Defense"
+  },
+  "summary": {
+    "zh": "在 agent/pre-step、tools/pre-execute、tools/post-execute 三个接缝检测提示词注入、越狱与密钥泄露，按 allow/ask/block 分层处置，附脱敏审计事件、defend_report 工具与危险删除命令门禁。",
+    "en": "Detects prompt-injection, jailbreak and secret-leak patterns on the agent/pre-step, tools/pre-execute and tools/post-execute seams with allow/ask/block tiers, sanitized audit events, a defend_report tool and a destructive-delete command guard."
+  },
+  "category": "tools",
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-defend"
+}

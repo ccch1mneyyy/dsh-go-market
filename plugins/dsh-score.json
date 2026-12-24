@@ -1,0 +1,24 @@
+{
+  "name": "dsh-score",
+  "version": "0.2.41",
+  "title": {
+    "zh": "插件质量评分",
+    "en": "Plugin Quality Score"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 插件的多维质量评分：从安装、维护、文档、安全与合规等维度为仓库或 npm 包打分，每项分数附真实 CLI 证据与时间戳，输出 JSON/Markdown 榜单。",
+    "en": "Multi-dimensional quality scoring for DeepSeek Harness plugins: scores repositories or npm packages across install success, maintenance, docs, security, and protocol compliance using timestamped real CLI evidence, outputting JSON/Markdown leaderboards."
+  },
+  "category": "tools",
+  "tags": [
+    "dev"
+  ],
+  "keywords": [
+    "score",
+    "quality",
+    "leaderboard",
+    "audit"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-score"
+}

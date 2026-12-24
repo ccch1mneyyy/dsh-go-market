@@ -1,0 +1,16 @@
+{
+  "name": "dsh-guard-plan-qc",
+  "version": "0.2.24",
+  "title": {
+    "zh": "劳保用品配置核对",
+    "en": "Guard Plan QC"
+  },
+  "summary": {
+    "zh": "按公开的配备标准核对劳动保护与安全防护用品配置表的品名、规格与数量，仅提示差异，不作出定性结论。",
+    "en": "Checks labor-protection and safety-equipment configuration tables against public allocation standards for item names, specifications and quantities, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-guard-plan-qc"
+}

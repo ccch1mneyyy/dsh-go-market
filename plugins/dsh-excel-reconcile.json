@@ -1,0 +1,16 @@
+{
+  "name": "dsh-excel-reconcile",
+  "version": "0.1.17",
+  "title": {
+    "zh": "Excel/CSV 对账",
+    "en": "Excel/CSV Reconciliation"
+  },
+  "summary": {
+    "zh": "按主键对齐两份 Excel/CSV 表，按容差逐字段比较，输出 Markdown 报告、JSON 结果与差异工作簿。",
+    "en": "Aligns two Excel/CSV tables by primary key, compares fields with tolerance, and outputs a Markdown report, JSON results and a difference workbook."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-excel-reconcile"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "dsh-eia-guide-check",
+  "version": "0.2.25",
+  "title": {
+    "zh": "环评导则适用性核对",
+    "en": "EIA Guideline Applicability Check"
+  },
+  "summary": {
+    "zh": "按要素、导则名称与执行标准核对环评导则适用性台账的自洽性，仅提示差异，不作出定性结论。",
+    "en": "Checks the self-consistency of environmental impact assessment guideline applicability ledgers by element, guideline name and implementing standard, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "keywords": [
+    "eia",
+    "environment",
+    "guideline",
+    "check"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-eia-guide-check"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "dsh-forecast-penalty",
+  "version": "0.2.24",
+  "title": {
+    "zh": "预测准确率考核核对",
+    "en": "Forecast Accuracy Penalty Check"
+  },
+  "summary": {
+    "zh": "预测准确率考核核对（按准确率、门槛与考核单价核对考核费用的算术自洽，仅提示差异，不作出定性结论）。",
+    "en": "Checks forecast-accuracy assessment arithmetic for consistency across accuracy, threshold and unit penalty, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-forecast-penalty"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "dsh-gongwen-flow-check",
+  "version": "0.2.25",
+  "title": {
+    "zh": "公文流转与时限核对",
+    "en": "Official Document Workflow Check"
+  },
+  "summary": {
+    "zh": "按公开的公文处理规范核对公文流转环节完整性与办理时限，仅提示差异，不作出定性结论。",
+    "en": "Checks official-document workflow steps and handling deadlines against public document-processing rules, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-gongwen-flow-check"
+}

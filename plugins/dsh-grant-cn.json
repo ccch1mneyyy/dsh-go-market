@@ -1,0 +1,24 @@
+{
+  "name": "dsh-grant-cn",
+  "version": "0.2.5",
+  "title": {
+    "zh": "中文基金申请书检查",
+    "en": "Chinese Grant Application Check"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 的中文基金申请书提交前检查：可配置清单包、章节/占位符/摘要长度检查、预算算术与文本解析、递归材料扫描与哈希、.doc/.docx 转换、合并自查报告与密封 REP 证据，另含 /grant 命令、skill 与工具结果卡片；给出关键词与结构清单，不是评审结论。",
+    "en": "Pre-submission checks for Chinese grant applications on DeepSeek Harness: configurable checklists, section/placeholder/abstract-length checks, budget arithmetic and text parsing, recursive material scanning and hashing, .doc/.docx conversion, merged self-check reports and sealed REP evidence, plus an optional /grant command, skill and tool-result cards. Produces keyword and structure checklists, not review decisions."
+  },
+  "category": "productivity",
+  "tags": [
+    "research"
+  ],
+  "keywords": [
+    "grant",
+    "funding",
+    "checklist",
+    "application"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-grant-cn"
+}

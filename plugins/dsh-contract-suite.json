@@ -1,0 +1,15 @@
+{
+  "name": "dsh-contract-suite",
+  "version": "0.1.13",
+  "title": {
+    "zh": "合同套件",
+    "en": "Contract suite"
+  },
+  "summary": {
+    "zh": "合同套件：一条命令安装 dsh-legal-intake 与 dsh-legal-clause。",
+    "en": "Contract suite: one-command install for dsh-legal-intake and dsh-legal-clause."
+  },
+  "category": "productivity",
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-contract-suite"
+}

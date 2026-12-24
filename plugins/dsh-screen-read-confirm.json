@@ -1,0 +1,17 @@
+{
+  "name": "dsh-screen-read-confirm",
+  "version": "0.1.2",
+  "title": {
+    "zh": "读屏授权确认",
+    "en": "Screen-read confirmation"
+  },
+  "summary": {
+    "zh": "DSH 发起手机读屏前先弹授权确认卡；读屏窗口内放行纯读屏与普通模拟操作，打开应用与删除/清空类操作每次确认。",
+    "en": "Shows an approval card before DSH reads the phone screen; permits read-only and normal simulated actions inside the read window, and requires confirmation each time an app is opened or data is deleted or cleared."
+  },
+  "category": "tools",
+  "tags": ["android", "dev"],
+  "keywords": ["读屏", "授权确认", "隐私", "手机操控", "读屏门禁", "screen read", "consent", "approval"],
+  "screenshots": [],
+  "homepage": "https://github.com/SofyNelly/dsh-screen-read-confirm"
+}

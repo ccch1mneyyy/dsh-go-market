@@ -1,0 +1,18 @@
+{
+  "name": "dsh-translate",
+  "version": "0.3.20",
+  "title": {
+    "zh": "全页界面翻译",
+    "en": "Full-Page UI Translation"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 的全页翻译：使用自己的模型路由把渲染后的 Web GUI 翻译成目标语言，保留代码、路径、命令、标识符、数字与产品名；只影响显示，不触碰会话日志。",
+    "en": "Full-page translation for DeepSeek Harness: translate the rendered web GUI into your language with your own model route, preserving code, paths, commands, identifiers, numbers and product names. Display-only; the session log is never touched."
+  },
+  "category": "tools",
+  "tags": [
+    "desktop"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-translate"
+}

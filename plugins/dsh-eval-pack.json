@@ -1,0 +1,18 @@
+{
+  "name": "dsh-eval-pack",
+  "version": "0.2.14",
+  "title": {
+    "zh": "评测包检查与确定性评分",
+    "en": "Eval Pack Lint & Grader"
+  },
+  "summary": {
+    "zh": "公开/合成评测包的 lint 与确定性 JSON 评分；不是经验证的基准。",
+    "en": "Public/synthetic eval-pack lint and deterministic JSON grader; not a validated benchmark."
+  },
+  "category": "tools",
+  "tags": [
+    "dev"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-eval-pack"
+}

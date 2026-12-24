@@ -1,0 +1,21 @@
+{
+  "name": "dsh-gongwen-word-check",
+  "version": "0.3.8",
+  "title": {
+    "zh": "公文格式要素核对",
+    "en": "Official Document Format Check"
+  },
+  "summary": {
+    "zh": "按公开的党政机关公文格式标准核对公文版头与主体要素，仅提示差异，不作出定性结论。",
+    "en": "Checks the header and body elements of Chinese official documents against the public formatting standard, reporting differences without making a definitive judgement."
+  },
+  "category": "productivity",
+  "tags": [],
+  "keywords": [
+    "gongwen",
+    "document",
+    "format"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-gongwen-word-check"
+}

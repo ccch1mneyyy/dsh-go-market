@@ -1,0 +1,24 @@
+{
+  "name": "dsh-observe",
+  "version": "0.2.43",
+  "title": {
+    "zh": "可观测性导出",
+    "en": "Observability Exporter"
+  },
+  "summary": {
+    "zh": "把 DeepSeek Harness 的 turn/step/tool/LLM span、token 与成本指标以及经脱敏的提示/补全导出到 OpenTelemetry（OTLP/HTTP）或 Langfuse；支持异步批处理、有界离线缓冲与退避重试。",
+    "en": "OpenTelemetry (OTLP/HTTP) and Langfuse observability exporter for DeepSeek Harness: turn/step/tool/LLM spans, token and cost metrics, sanitized prompt/completion capture, asynchronous batching, bounded offline buffering, and retry with backoff."
+  },
+  "category": "tools",
+  "tags": [
+    "dev"
+  ],
+  "keywords": [
+    "observability",
+    "opentelemetry",
+    "langfuse",
+    "tracing"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-observe"
+}

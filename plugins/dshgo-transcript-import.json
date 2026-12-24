@@ -1,9 +1,9 @@
 {
   "name": "dshgo-transcript-import",
-  "version": "0.1.9",
+  "version": "0.1.12",
   "title": {
-    "zh": "聊天记录导入（修复版）",
-    "en": "Transcript Import (fixed)"
+    "zh": "聊天记录导入（Chatbox / DeepSeek，含思考链、附件）",
+    "en": "Transcript Import (Chatbox / DeepSeek, with reasoning & attachments)"
   },
   "summary": {
     "zh": "把 Chatbox（sessions/*.jsonl）、DeepSeek 客户端导出等聊天记录导入成全新的 DSH 会话；支持思考链、附件与批量导入。",
@@ -16,7 +16,11 @@
   "keywords": [
     "聊天记录导入",
     "JSON",
-    "JSONL"
+    "JSONL",
+    "Chatbox",
+    "DeepSeek",
+    "思考链",
+    "附件"
   ],
   "screenshots": [],
   "homepage": "https://github.com/xuduanfeng/dshgo-transcript-import"

@@ -1,0 +1,21 @@
+{
+  "name": "dsh-ppap-check",
+  "version": "0.2.24",
+  "title": {
+    "zh": "PPAP 提交要素核对",
+    "en": "PPAP Submission Check"
+  },
+  "summary": {
+    "zh": "按公开的 PPAP 手册与提交等级核对 PPAP 提交要素齐备性与版本填写，仅提示差异，不作出定性结论。",
+    "en": "Checks PPAP submission elements against public PPAP manuals and submission levels, flagging completeness and version-filling differences without a definitive judgement."
+  },
+  "category": "productivity",
+  "tags": [],
+  "keywords": [
+    "ppap",
+    "quality",
+    "manufacturing"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-ppap-check"
+}

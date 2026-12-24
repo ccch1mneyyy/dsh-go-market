@@ -1,0 +1,24 @@
+{
+  "name": "dsh-doc-anchor",
+  "version": "0.2.28",
+  "title": {
+    "zh": "文档证据锚点",
+    "en": "Document Evidence Anchor"
+  },
+  "summary": {
+    "zh": "将 PDF/HTML/LaTeX/Markdown 转成可定位证据面：原始字节与文本的内容寻址快照、页/节/段/字符锚点、表格网格与 REP v1 记录；只产出可引用坐标，不做判断。",
+    "en": "Turns PDF/HTML/LaTeX/Markdown documents into locatable evidence surfaces for DeepSeek Harness: content-addressed snapshots of raw bytes and text, page/section/paragraph/character anchors, table grids and REP v1 records. Produces citable coordinates without judging text."
+  },
+  "category": "search",
+  "tags": [
+    "research"
+  ],
+  "keywords": [
+    "pdf",
+    "evidence",
+    "anchor",
+    "citation"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-doc-anchor"
+}

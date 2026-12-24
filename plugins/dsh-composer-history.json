@@ -1,0 +1,15 @@
+{
+  "name": "dsh-composer-history",
+  "version": "0.8.32",
+  "title": {
+    "zh": "输入历史",
+    "en": "Composer history"
+  },
+  "summary": {
+    "zh": "Web 输入框的终端风格输入历史：边缘优先的方向键召回、精确还原草稿与光标、浏览器本地持久化历史、Ctrl+R 反向搜索；含滑动上下文感知（压缩摘要参与召回、压缩提示一键 /compact 填充），以及跨会话片段库（/save、/load）、带变量的提示词模板与复用洞察。",
+    "en": "Terminal-style input history for the DeepSeek Harness web composer: edge-first arrow-key recall with exact draft/caret restore, browser-local persisted history, Ctrl+R reverse search, and sliding-context awareness; a smart input layer adds cross-session snippets (/save, /load), prompt templates with variables, reuse insights, and compaction-summary highlighting."
+  },
+  "category": "tools",
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-composer-history"
+}

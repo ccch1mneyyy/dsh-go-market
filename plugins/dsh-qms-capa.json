@@ -1,0 +1,16 @@
+{
+  "name": "dsh-qms-capa",
+  "version": "0.2.12",
+  "title": {
+    "zh": "QMS 不符合项与 CAPA",
+    "en": "QMS NCR & CAPA"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 的质量管理工具：导入 NCR、进行批次别名归并、影响评估，并管理 CAPA 与 8D 状态。",
+    "en": "Quality management tooling for DeepSeek Harness: NCR ingest, batch alias resolution, impact evaluation, and CAPA and 8D state tracking."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-qms-capa"
+}

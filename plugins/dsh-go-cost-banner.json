@@ -2,12 +2,12 @@
   "name": "dsh-go-cost-banner",
   "version": "0.1.9",
   "title": {
-    "zh": "费用提示",
-    "en": "Cost Hint"
+    "zh": "费用提示（已并入费用看板）",
+    "en": "Cost Hint (merged into Cost Board)"
   },
   "summary": {
-    "zh": "在输入框上方显示两行缓存未命中费用提示，按查看时刻的北京时间峰谷价估算；纯 JS、无安装脚本。",
-    "en": "A two-line cache-miss cost hint above the composer, priced at the moment you look using Beijing-time peak/off-peak rates. Pure JS, no install scripts."
+    "zh": "已弃用：本插件已并入 dsh-go-usage-hud 0.3.0 的「费用看板」，新装用户请改用 dsh-go-usage-hud。旧版本仅适用于旧版 dsh-Go 的 composer.banner 槽位（2.1 起不再提供），纯 JS、无安装脚本。",
+    "en": "Deprecated: merged into the Cost Board in dsh-go-usage-hud 0.3.0 — new users should install dsh-go-usage-hud instead. This legacy version only works with the composer.banner slot on older dsh-Go; that slot is no longer provided since 2.1. Pure JS, no install scripts."
   },
   "category": "usage",
   "tags": [
@@ -17,7 +17,8 @@
   "keywords": [
     "费用提示",
     "缓存未命中",
-    "峰谷价"
+    "峰谷价",
+    "已弃用"
   ],
   "screenshots": [],
   "homepage": "https://github.com/xuduanfeng/dsh-go-cost-banner"

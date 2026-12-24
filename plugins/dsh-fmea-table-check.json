@@ -1,0 +1,16 @@
+{
+  "name": "dsh-fmea-table-check",
+  "version": "0.2.23",
+  "title": {
+    "zh": "FMEA 分析表核对",
+    "en": "FMEA Table Check"
+  },
+  "summary": {
+    "zh": "FMEA 分析表要素齐备性与风险顺序数一致性核对（按公开的 FMEA 方法标准核对表内自洽，仅提示差异，不作出定性结论）。",
+    "en": "Checks FMEA table element completeness and risk-priority-number consistency against public FMEA method standards, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-fmea-table-check"
+}

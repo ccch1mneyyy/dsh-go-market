@@ -1,0 +1,16 @@
+{
+  "name": "dsh-drill-script-check",
+  "version": "0.2.23",
+  "title": {
+    "zh": "应急演练脚本核对",
+    "en": "Emergency Drill Script Check"
+  },
+  "summary": {
+    "zh": "按阶段、响应分级、指挥与资源要素核对应急演练脚本是否齐备，仅提示差异，不作出定性结论。",
+    "en": "Checks emergency drill scripts for completeness across phases, response levels, command and resource elements, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-drill-script-check"
+}

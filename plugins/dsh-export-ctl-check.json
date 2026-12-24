@@ -1,0 +1,16 @@
+{
+  "name": "dsh-export-ctl-check",
+  "version": "0.2.26",
+  "title": {
+    "zh": "出口管制物项核对",
+    "en": "Export Control Item Check"
+  },
+  "summary": {
+    "zh": "出口管制物项核对（按管制清单、最终用途与许可证核对台账齐备，仅提示差异，不作出定性结论）。",
+    "en": "Checks export-control item ledgers against control lists, end-use and license fields for completeness, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-export-ctl-check"
+}

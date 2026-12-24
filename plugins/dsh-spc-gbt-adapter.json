@@ -1,0 +1,16 @@
+{
+  "name": "dsh-spc-gbt-adapter",
+  "version": "0.2.23",
+  "title": {
+    "zh": "SPC 控制图与过程能力核对",
+    "en": "SPC Control Chart & Capability Check"
+  },
+  "summary": {
+    "zh": "控制图常数与过程能力指数核对：按 GB/T 17989.2—2020 的常规控制图常数表核对控制限与 Cp/Cpk 的自洽性，仅提示差异，不作出定性结论。",
+    "en": "Checks control-chart constants and process-capability indices for self-consistency against the GB/T 17989.2—2020 control-chart constants table, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-spc-gbt-adapter"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "dsh-better-github",
+  "version": "0.3.0",
+  "title": {
+    "zh": "DSH Better GitHub",
+    "en": "DSH Better GitHub"
+  },
+  "summary": {
+    "zh": "在 DSH 桌面及 Web 工作区导入 GitHub Issue、评审 PR、查看 CI 和 Release。主机需安装 Git 并登录 gh。",
+    "en": "Import GitHub issues, review pull requests and inspect CI and releases in DSH Desktop or Web. Requires Git and authenticated gh on the host."
+  },
+  "category": "tools",
+  "tags": [
+    "desktop"
+  ],
+  "keywords": [
+    "GitHub",
+    "PR",
+    "Issue",
+    "gh"
+  ],
+  "screenshots": [
+    "https://raw.githubusercontent.com/SamuelChung2010/dsh-better-github/v0.3.0/docs/screenshots/issues.png",
+    "https://raw.githubusercontent.com/SamuelChung2010/dsh-better-github/v0.3.0/docs/screenshots/issue-picker.png",
+    "https://raw.githubusercontent.com/SamuelChung2010/dsh-better-github/v0.3.0/docs/screenshots/dark-diff.png"
+  ],
+  "homepage": "https://github.com/SamuelChung2010/dsh-better-github"
+}

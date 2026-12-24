@@ -1,0 +1,16 @@
+{
+  "name": "dsh-hazchem-check",
+  "version": "0.2.27",
+  "title": {
+    "zh": "危化品临界量与重大危险源核对",
+    "en": "Hazardous Chemical Threshold Check"
+  },
+  "summary": {
+    "zh": "按储存量与临界量核对危险化学品临界量台账与重大危险源辨识结果的自洽性，仅提示差异，不作出定性结论。",
+    "en": "Checks hazardous-chemical threshold ledgers and major-hazard identification results for consistency between stored quantities and thresholds, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-hazchem-check"
+}

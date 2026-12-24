@@ -1,0 +1,24 @@
+{
+  "name": "dsh-lit-watch",
+  "version": "0.1.17",
+  "title": {
+    "zh": "文献订阅跟踪",
+    "en": "Literature Watch"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 的文献订阅：保存带时间窗口的 Crossref 命名查询，对一个已见 DOI 存储执行有界检查，使重复运行只返回新条目，并渲染 Markdown/SARIF 摘要；报告窗口内的新 DOI，不判断相关性或质量。",
+    "en": "Literature watch for DeepSeek Harness: save named Crossref queries with time windows, run bounded checks against a seen-DOI store so repeated runs return only new items, and render Markdown/SARIF digests. Reports new DOIs in a window, not relevance or quality."
+  },
+  "category": "search",
+  "tags": [
+    "research"
+  ],
+  "keywords": [
+    "literature",
+    "crossref",
+    "doi",
+    "watch"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-lit-watch"
+}

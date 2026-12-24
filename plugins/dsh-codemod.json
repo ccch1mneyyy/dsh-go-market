@@ -1,0 +1,15 @@
+{
+  "name": "dsh-codemod",
+  "version": "3.0.7",
+  "title": {
+    "zh": "插件 API 迁移 codemod",
+    "en": "Plugin API Codemods"
+  },
+  "summary": {
+    "zh": "DeepSeek Harness 插件 API 的迁移 codemod。",
+    "en": "Migration codemods for DeepSeek Harness plugin APIs."
+  },
+  "category": "tools",
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-codemod"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "dsh-nsfc-form-check",
+  "version": "0.2.25",
+  "title": {
+    "zh": "国自然申请书形式审查",
+    "en": "NSFC Application Form Check"
+  },
+  "summary": {
+    "zh": "国家自然科学基金申请书形式审查与匿名化提示：依据《国家自然科学基金条例》和申请人导入的当年指南，仅提示差异，不作出定性结论。",
+    "en": "Formal checking and anonymization hints for National Natural Science Foundation of China applications, based on the NSFC regulations and the applicant-supplied current-year guidelines; reports differences only."
+  },
+  "category": "productivity",
+  "tags": [
+    "research"
+  ],
+  "keywords": [
+    "nsfc",
+    "grant",
+    "form",
+    "check"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-nsfc-form-check"
+}

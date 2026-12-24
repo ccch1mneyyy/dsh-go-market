@@ -1,0 +1,15 @@
+{
+  "name": "dsh-clinic",
+  "version": "0.8.10",
+  "title": {
+    "zh": "插件诊断与就绪检查",
+    "en": "Plugin Diagnostics & Readiness"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 插件的诊断、恢复与就绪检查。",
+    "en": "Diagnostics, recovery and readiness checks for DeepSeek Harness plugins."
+  },
+  "category": "tools",
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-clinic"
+}

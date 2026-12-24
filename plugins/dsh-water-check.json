@@ -1,0 +1,29 @@
+{
+  "name": "dsh-water-check",
+  "version": "0.4.7",
+  "title": {
+    "zh": "水分检测",
+    "en": "Relay Water Check"
+  },
+  "summary": {
+    "zh": "实测中转站提示词缓存寿命（TTL）、审计 token 计费水分与等效倍率，并检测模型指纹是否与标称模型一致；支持 DSH 网页/Go 原生面板、CLI 与 MCP。",
+    "en": "Measure a relay's prompt-cache lifetime (TTL), audit token billing for inflated multipliers, and fingerprint whether the relay serves the claimed model; works in DSH web/Go native panels, CLI, and MCP."
+  },
+  "category": "models",
+  "tags": [
+    "provider",
+    "quota",
+    "mcp"
+  ],
+  "keywords": [
+    "中转站",
+    "缓存寿命",
+    "TTL",
+    "计费审计",
+    "模型指纹",
+    "relay",
+    "model fingerprint"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/SpongeXT/relay-water-check"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "dsh-github-bot",
+  "version": "0.10.6",
+  "title": {
+    "zh": "GitHub 协作机器人",
+    "en": "GitHub Bot"
+  },
+  "summary": {
+    "zh": "在 DeepSeek Harness 中操作 GitHub PR、review、issue 与 CI：写工具需审批，提供 CI 复合 action、轮询 review bot 与状态检查门禁。",
+    "en": "GitHub pull requests, reviews, issues and CI for DeepSeek Harness: approval-gated write tools, a CI composite action, a polling review bot, and a status-check gate."
+  },
+  "category": "tools",
+  "tags": [
+    "dev"
+  ],
+  "keywords": [
+    "github",
+    "pull-request",
+    "review",
+    "ci"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-github-bot"
+}

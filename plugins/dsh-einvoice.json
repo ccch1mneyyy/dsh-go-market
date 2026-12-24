@@ -1,0 +1,16 @@
+{
+  "name": "dsh-einvoice",
+  "version": "0.3.14",
+  "title": {
+    "zh": "电子发票本地归档",
+    "en": "Chinese E-Invoice Archive"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 的文件级中国电子发票（OFD/XML）入库、解析、查重与本地归档。",
+    "en": "File-level Chinese e-invoice (OFD/XML) ingest, parsing, deduplication and local archiving for DeepSeek Harness."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-einvoice"
+}

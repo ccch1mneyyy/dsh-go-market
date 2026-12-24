@@ -1,0 +1,29 @@
+{
+  "name": "dsh-go-telegram",
+  "version": "1.0.0",
+  "title": {
+    "zh": "Telegram 多账号",
+    "en": "Telegram Accounts"
+  },
+  "summary": {
+    "zh": "DSH Go 原生 Telegram 多账号插件，支持网页版、API 用户和机器人；含依赖按需安装、消息搜索与媒体、发送前确认、只读模式和操作记录。",
+    "en": "Native DSH Go Telegram multi-account plugin for Web, API users and bots, with on-demand dependencies, message search and media, send confirmation, read-only mode and audit controls."
+  },
+  "category": "communication",
+  "tags": [
+    "im",
+    "android"
+  ],
+  "keywords": [
+    "Telegram",
+    "Telegram Web",
+    "Telethon",
+    "Telegram Bot",
+    "多账号",
+    "媒体",
+    "消息搜索",
+    "只读模式"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/zllsyyds/dsh-go-telegram"
+}

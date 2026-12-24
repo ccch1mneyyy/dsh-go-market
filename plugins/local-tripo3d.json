@@ -1,0 +1,24 @@
+{
+  "name": "local-tripo3d",
+  "version": "0.4.3",
+  "title": {
+    "zh": "3D 生成",
+    "en": "3D Model Generation"
+  },
+  "summary": {
+    "zh": "用文字生成 3D 模型，支持付费 Tripo 和免费 Shap-E",
+    "en": "Generate 3D models from text with Tripo or the free Shap-E"
+  },
+  "category": "media",
+  "tags": [],
+  "keywords": [
+    "3D",
+    "3D模型",
+    "建模",
+    "文字生成3D",
+    "tripo",
+    "shap-e"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/baibiao960/tripo.ai"
+}

@@ -1,13 +1,13 @@
 {
   "name": "dsh-go-rice-meter",
-  "version": "0.9.1",
+  "version": "1.2.1",
   "title": {
     "zh": "大白饭扣费",
     "en": "Rice Meter"
   },
   "summary": {
-    "zh": "把 DeepSeek token 账单做成一只会滚的干饭碗：模型输出时按 tok/s × 当前峰/谷输出价实时计费（卡片内滚动翻牌数字，不飘屏），余额同步扣减，带下一峰谷切换倒计时、今日预算与余额预警、干饭账本（最近消费明细/缓存命中率/缓存省下金额/一键复制账单），可选不锈钢盆与青花瓷碗双主题，支持 DSH Go 与 DSH Web。",
-    "en": "Turns your DeepSeek token bill into a rolling rice-bowl meter: real-time charging from tok/s at the current peak/off-peak output rate (rolling digits inside the card, no floating popups), live balance deduction, next peak/valley countdown, daily budget and low-balance alerts, an eating ledger with recent calls, cache hit rate and copyable bill, plus steel-bowl / porcelain-bowl themes for DSH Go and DSH Web."
+    "zh": "把 DeepSeek token 账单做成一只会滚的干饭碗：模型输出时按 tok/s × 当前峰/谷输出价实时计费（卡片内滚动翻牌数字，不飘屏），余额同步扣减，带峰谷倒计时、今日预算与余额预警、干饭账本、四主题（不锈钢锅 / 青花瓷碗 / 电饭煲 / 极夜终端）与经典 / 灵动 / 极简三套风格预设、三种数字跳动、三种 WebAudio 音效包和账本设置优化，支持 DSH Go 与 DSH Web。",
+    "en": "Turns your DeepSeek token bill into a rolling rice-bowl meter: real-time charging from tok/s at the current peak/off-peak output rate (rolling digits inside the card, no floating popups), live balance deduction, peak/valley countdown, daily budget and low-balance alerts, an eating ledger, four themes (steel pot / porcelain bowl / rice cooker / midnight terminal), classic / lively / minimal presets, three digit motion styles and three WebAudio sound packs, for DSH Go and DSH Web."
   },
   "category": "usage",
   "tags": [

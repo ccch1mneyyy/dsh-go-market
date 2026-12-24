@@ -1,0 +1,24 @@
+{
+  "name": "dsh-legal-clause",
+  "version": "0.2.13",
+  "title": {
+    "zh": "合同条款树与 Playbook",
+    "en": "Legal Clause Tree & Playbook"
+  },
+  "summary": {
+    "zh": "构建合同条款树，将条款映射到 12 项关键 playbook，并输出未解决项报告。",
+    "en": "Legal clause tree, 12-key playbook mapping and unresolved report."
+  },
+  "category": "productivity",
+  "tags": [
+    "research"
+  ],
+  "keywords": [
+    "legal",
+    "contract",
+    "clause",
+    "playbook"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-legal-clause"
+}

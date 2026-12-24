@@ -1,0 +1,29 @@
+{
+  "name": "dsh-go-status-overview",
+  "version": "0.1.2",
+  "title": {
+    "zh": "会话状态总览",
+    "en": "Session Status Overview"
+  },
+  "summary": {
+    "zh": "在输入框上方常驻一张可折叠卡片，一眼看全思考档位、今日花费和身体状态；展开后每项都能点开详情面板。检测到哪些数据就显示哪些，默认收起、点开即看。",
+    "en": "A collapsible dock above the composer showing the thinking level, today's spending and body status at a glance. Expand it and tap an item to open its detail panel. Each card appears only when its data source is available."
+  },
+  "category": "usage",
+  "tags": [
+    "quota",
+    "android"
+  ],
+  "keywords": [
+    "状态总览",
+    "思考档位",
+    "今日花费",
+    "模型计费",
+    "thinking",
+    "overview",
+    "status",
+    "dsh-go"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/qmspr/dsh-go-status-overview"
+}

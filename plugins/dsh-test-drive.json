@@ -1,0 +1,24 @@
+{
+  "name": "dsh-test-drive",
+  "version": "0.3.40",
+  "title": {
+    "zh": "插件隔离试驾",
+    "en": "Plugin Test Drive"
+  },
+  "summary": {
+    "zh": "在一次性 DSH_HOME 配置中安装并冒烟测试 DeepSeek Harness 插件（仓库或 npm 包），检查 bundle 补丁与启动日志，输出 JSON/Markdown 通过矩阵，并隔离清理所有临时目录。",
+    "en": "Isolated install-and-smoke test drives for DeepSeek Harness plugins: installs a repository or npm package into a throwaway DSH_HOME profile, checks bundle patches and boot logs, emits a JSON/Markdown pass/fail matrix, and quarantines all temp directories."
+  },
+  "category": "tools",
+  "tags": [
+    "dev"
+  ],
+  "keywords": [
+    "test",
+    "smoke",
+    "install",
+    "sandbox"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-test-drive"
+}

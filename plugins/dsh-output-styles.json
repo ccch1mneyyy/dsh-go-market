@@ -1,0 +1,23 @@
+{
+  "name": "dsh-output-styles",
+  "version": "0.8.15",
+  "title": {
+    "zh": "输出风格切换",
+    "en": "Runtime Output Styles"
+  },
+  "summary": {
+    "zh": "对标 Claude Code outputStyles 的运行时输出风格切换：通过 /style 在会话中切换内置输出风格，改变模型回复的风格与格式。",
+    "en": "Claude Code outputStyles-equivalent runtime output-style switching for DeepSeek Harness."
+  },
+  "category": "productivity",
+  "tags": [
+    "preset"
+  ],
+  "keywords": [
+    "output-style",
+    "style",
+    "prompt"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-output-styles"
+}

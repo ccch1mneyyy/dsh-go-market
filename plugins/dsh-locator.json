@@ -1,0 +1,25 @@
+{
+  "name": "dsh-locator",
+  "version": "0.24.8",
+  "title": {
+    "zh": "全盘文件搜索",
+    "en": "Whole-Disk File Search"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 的全盘毫秒级文件搜索，不依赖 Everything：自建跨平台索引、Everything 风格查询语言、agent 工具与 Web 搜索面板（Ctrl+Shift+F）；支持 Windows、macOS 与 Linux。",
+    "en": "Whole-disk, millisecond file search for DeepSeek Harness without Everything: a self-built cross-platform index, an Everything-style query language, agent tools, and a Web search panel (Ctrl+Shift+F). Windows, macOS and Linux."
+  },
+  "category": "tools",
+  "tags": [
+    "dev",
+    "desktop"
+  ],
+  "keywords": [
+    "search",
+    "file-search",
+    "index",
+    "everything"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-locator"
+}

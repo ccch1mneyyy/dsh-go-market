@@ -1,0 +1,15 @@
+{
+  "name": "dsh-customs-doc-check",
+  "version": "0.2.24",
+  "title": {
+    "zh": "报关单证核对",
+    "en": "Customs Document Check"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 的数据型核查插件：读取一份报关单证台账（栏名中英文皆可），按随包的版本化规则包 CD-001..CD-007 核对关键栏目、商品编码与币制形式、单证编号唯一性、毛重不低于净重、日期可解析与模板占位符；只列材料内部能逐条指认的差异，不判合规、不认定责任。",
+    "en": "Customs declaration document consistency check for DeepSeek Harness: reads a declaration document ledger (Chinese or English headers) and applies the bundled versioned rule pack CD-001..CD-007 to required columns, HS-code and currency forms, unique document numbers, gross weight not below net weight, parseable dates and template placeholders. It lists only differences it can point to inside the material — never a compliance verdict."
+  },
+  "category": "productivity",
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-customs-doc-check"
+}

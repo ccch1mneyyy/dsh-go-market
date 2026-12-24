@@ -1,0 +1,16 @@
+{
+  "name": "dsh-emergency-plan",
+  "version": "0.2.23",
+  "title": {
+    "zh": "应急预案要素核对",
+    "en": "Emergency Plan Check"
+  },
+  "summary": {
+    "zh": "应急预案要素齐备性与条款级页码定位（依据 GB/T 29639-2020 等公开文件，仅提示差异，不作出定性结论）。",
+    "en": "Checks emergency-plan element completeness and clause-level page references against public documents such as GB/T 29639-2020, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-emergency-plan"
+}

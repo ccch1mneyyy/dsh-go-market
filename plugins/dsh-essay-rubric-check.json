@@ -1,0 +1,22 @@
+{
+  "name": "dsh-essay-rubric-check",
+  "version": "0.2.23",
+  "title": {
+    "zh": "作文量表评分核对",
+    "en": "Essay Rubric Scoring Check"
+  },
+  "summary": {
+    "zh": "按评分项、原文定位与分值算术核对作文量表评分的自洽性，仅提示差异，不作出定性结论。",
+    "en": "Checks the self-consistency of essay rubric scoring by criteria, original-text locations and score arithmetic, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "keywords": [
+    "essay",
+    "rubric",
+    "scoring",
+    "check"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-essay-rubric-check"
+}

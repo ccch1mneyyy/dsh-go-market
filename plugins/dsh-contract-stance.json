@@ -1,0 +1,15 @@
+{
+  "name": "dsh-contract-stance",
+  "version": "0.2.23",
+  "title": {
+    "zh": "合同条款立场核对",
+    "en": "Contract Clause Stance Check"
+  },
+  "summary": {
+    "zh": "面向法务与合同管理员的主机端核对插件：读取一份「合同表头 + 每条款一行」的立场台账，按逐字引用的规则库列出「哪一行、哪一栏、差什么」，不改原件、不判定合规。",
+    "en": "Host-side check for DeepSeek Harness aimed at legal teams and contract administrators: read a contract-stance ledger (contract header plus one row per clause), apply a rule library of verbatim citations, and list which row, which column and what is missing; the original file is never modified and compliance is not judged."
+  },
+  "category": "productivity",
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-contract-stance"
+}

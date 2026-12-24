@@ -1,0 +1,16 @@
+{
+  "name": "dsh-freight-audit",
+  "version": "0.2.13",
+  "title": {
+    "zh": "运费账单审计",
+    "en": "Freight Audit"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 的运费费率卡版本管理、承运商账单审计、追回汇总与差异导出。",
+    "en": "Freight ratecard versioning, carrier bill audit, recovery summary and variance export for DeepSeek Harness."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-freight-audit"
+}
