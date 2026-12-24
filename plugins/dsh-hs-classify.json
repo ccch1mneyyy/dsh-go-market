@@ -1,0 +1,16 @@
+{
+  "name": "dsh-hs-classify",
+  "version": "0.2.26",
+  "title": {
+    "zh": "商品编码归类核对",
+    "en": "HS Classification Check"
+  },
+  "summary": {
+    "zh": "给报关员/关务：核对 HS 编码的章、品目、子目与商品编号层级是否一致，报关单与归类依据能否对上。",
+    "en": "Checks HS code chapter, heading, subheading and code hierarchy consistency for customs declarations and classification references."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-hs-classify"
+}
