@@ -1,0 +1,35 @@
+{
+  "name": "dsh-inquiry",
+  "version": "1.6.1",
+  "title": {
+    "zh": "问学",
+    "en": "Inquiry"
+  },
+  "summary": {
+    "zh": "用求索模式记录疑问、原话与根据，跨会话继续学习。在 dsh-Go 原生面板逐条确认理解、评价回答或撤回选择。",
+    "en": "Save questions, original replies and evidence across sessions in Inquiry mode. Review individual explanations, rate replies or undo choices in the native dsh-Go panel."
+  },
+  "category": "productivity",
+  "tags": [
+    "preset",
+    "research",
+    "long-memory"
+  ],
+  "keywords": [
+    "问学",
+    "求索模式",
+    "学习",
+    "疑问",
+    "理解",
+    "inquiry",
+    "learning",
+    "tutoring"
+  ],
+  "screenshots": [
+    "https://raw.githubusercontent.com/3xzn/dsh-inquiry/main/docs/learning-view.png",
+    "https://raw.githubusercontent.com/3xzn/dsh-inquiry/main/docs/learning-view.en.png",
+    "https://raw.githubusercontent.com/3xzn/dsh-inquiry/main/docs/example-math-graph.png",
+    "https://raw.githubusercontent.com/3xzn/dsh-inquiry/main/docs/example-atlas.png"
+  ],
+  "homepage": "https://github.com/3xzn/dsh-inquiry"
+}
