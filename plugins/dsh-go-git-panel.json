@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-git-panel",
-  "version": "0.3.1",
+  "version": "0.5.0",
   "title": {
     "zh": "git-panel",
     "en": "git-panel"
@@ -11,7 +11,7 @@
   },
   "category": "tools",
   "tags": [
-    "web-search",
+    "tools",
     "android"
   ],
   "keywords": [
@@ -21,6 +21,10 @@
     "git-panel",
     "plugin"
   ],
-  "screenshots": [],
+  "screenshots": [
+    "https://bee-reg-ab.imagency.cn/mr/202612/26/6b2e9f5dd05d3.jpg",
+    "https://bee-reg-ab.imagency.cn/mr/202612/26/6b2e9f53b8bce.jpg",
+    "https://bee-reg-ab.imagency.cn/mr/202612/26/6b2e9f53d4ad3.jpg"
+  ],
   "homepage": "https://github.com/JalenChung/dsh-go-git-panel"
 }
