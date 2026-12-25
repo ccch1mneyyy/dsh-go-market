@@ -1,6 +1,6 @@
 {
   "name": "dsh-screen-read-confirm",
-  "version": "0.1.2",
+  "version": "0.1.5",
   "title": {
     "zh": "读屏授权确认",
     "en": "Screen-read confirmation"

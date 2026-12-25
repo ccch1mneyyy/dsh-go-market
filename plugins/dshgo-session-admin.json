@@ -1,21 +1,26 @@
 {
   "name": "dshgo-session-admin",
-  "version": "0.1.2",
+  "version": "0.2.2",
   "title": {
-    "zh": "会话管理（列出/删除）",
-    "en": "Session Admin (list / delete)"
+    "zh": "会话文件夹与会话清理",
+    "en": "Session Folders & Cleanup"
   },
   "summary": {
-    "zh": "在本机引擎里列出并永久删除 DSH 会话（只删会话记录，不动工作区文件）。需要 dsh-Go 引擎暴露 dshGoDeletion 接口。",
-    "en": "List and permanently delete DSH sessions on the device (session records only, workspace files untouched). Requires the dsh-Go engine dshGoDeletion seam."
+    "zh": "在本机引擎里整理并清理 DSH 会话：把会话分进文件夹（建夹、重命名、批量移动、排序，删文件夹不删会话），也可列出、批量永久删除会话（只删会话记录与子代理树，不动工作区文件）。文件夹与 App 抽屉同源，需要新版桥的 sessionFolders 服务；删除需要引擎的 dshGoDeletion 接口。",
+    "en": "Organize and clean up DSH sessions on the device: file sessions into folders (create, rename, batch-move and sort; deleting a folder never deletes its sessions), and list or batch permanently delete sessions (session records and subagent tree only; workspace files untouched). Folders are shared with the app drawer via the host sessionFolders service; deletion requires the engine dshGoDeletion seam."
   },
   "category": "tools",
   "tags": [
     "android"
   ],
   "keywords": [
-    "会话管理",
-    "删除会话"
+    "会话文件夹",
+    "会话清理",
+    "文件夹分组",
+    "批量移动",
+    "永久删除会话",
+    "会话整理",
+    "会话管理"
   ],
   "screenshots": [],
   "homepage": "https://github.com/xuduanfeng/dshgo-session-admin"

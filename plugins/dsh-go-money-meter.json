@@ -1,13 +1,13 @@
 {
   "name": "dsh-go-money-meter",
-  "version": "0.1.1",
+  "version": "0.1.9",
   "title": {
     "zh": "余额 · 单价",
     "en": "Balance & price"
   },
   "summary": {
-    "zh": "输入框上方看 DeepSeek 余额、当前模型单价（峰/谷）和今日/本月估算花费，不做 token 统计",
-    "en": "DeepSeek balance, current peak/off-peak token prices and estimated today/month spend — money only, no token statistics"
+    "zh": "不消耗任何 token：插件不调用模型，只在本地读会话日志和余额接口做统计。输入框状态条看余额、峰谷单价、今日花费；面板看 7 天 / 30 天趋势、按模型 / 按 API / 按项目拆分，带日/月预算和异常花费提醒、余额可用天数；可按对话看明细和逐轮花费、导出 CSV；长按回复能看这条花了多少。",
+    "en": "Spends no tokens at all: it never calls a model, only reads local session logs and the balance endpoint. The status strip shows balance, peak/off-peak prices and today's spend; panels show 7/30-day trends, spending by model, API and project, daily/monthly budgets with over-spend alerts, balance runway, per-chat and per-turn costs, CSV export, and a long-press action for one reply's cost."
   },
   "category": "usage",
   "tags": [
@@ -17,7 +17,10 @@
   "keywords": [
     "DeepSeek 余额",
     "峰谷单价",
-    "花费"
+    "花费",
+    "对话花费",
+    "预算",
+    "不消耗 token"
   ],
   "screenshots": [],
   "homepage": "https://github.com/FL1213/dsh-go-money-meter"

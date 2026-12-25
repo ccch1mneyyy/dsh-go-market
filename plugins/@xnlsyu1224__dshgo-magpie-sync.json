@@ -1,0 +1,16 @@
+{
+  "name": "@xnlsyu1224/dshgo-magpie-sync",
+  "version": "1.0.2",
+  "title": {
+    "zh": "Magpie 模型同步",
+    "en": "Magpie Model Sync"
+  },
+  "summary": {
+    "zh": "把 Magpie 网关的模型同步到 DSH 模型配置，并在应用内侧栏打开 Magpie 控制台。适用于 DSH Go 手机本机引擎。",
+    "en": "Sync Magpie gateway models into the DSH model configuration and open the Magpie console in the in-app sidebar. For the DSH Go on-device engine."
+  },
+  "category": "models",
+  "tags": ["provider", "android"],
+  "keywords": ["magpie", "模型同步", "模型网关", "model sync", "gateway", "dsh-go"],
+  "screenshots": []
+}

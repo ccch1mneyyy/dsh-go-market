@@ -1,13 +1,13 @@
 {
   "name": "dsh-go-workbuddy",
-  "version": "1.9.22",
+  "version": "2.0.0",
   "title": {
-    "zh": "WorkBuddy",
-    "en": "WorkBuddy"
+    "zh": "WorkBuddy（正版 · 原创）",
+    "en": "WorkBuddy (Official / Original)"
   },
   "summary": {
-    "zh": "WorkBuddy 手机原生插件：积分胶囊、登录胶囊，以及「积分」「自动任务」「模型」三个面板。一个包自包含，网页设置卡与手机面板共用 regions.* 配置。支持国内/国际双区切换并记住选择，账号与账号池按区独立。本版修复：切换区域后自动任务和模型面板自动刷新，不再显示旧区数据；模型切换和切号立即响应、后台写入；账号池开启时自动加入本区账号并显示池内合计；修复 1.9.16 遗留的网页设置卡保存失败和配置 revision 冲突，删除全部扁平镜像字段，regions.* 成为唯一真相。",
-    "en": "WorkBuddy native plugin for dsh-go: a credits pill, a sign-in pill, and Credits, Automation and Models panels. One self-contained package; the web settings card and phone panels share the same regions.* config. CN/Global switching is remembered, with accounts and pools independent per region. This release fixes stale Automation/Models data after switching regions, makes model and account switches respond immediately with background writes, auto-fills an empty pool and shows its total, removes the last flat mirror writes that broke web-card saves, and retries settings revision conflicts; regions.* is the single source of truth."
+    "zh": "WorkBuddy 手机原生插件（原创正版，作者 aploses）：积分胶囊、登录胶囊，以及「积分」「自动任务」「模型」三个面板，一个包自包含，网页设置卡与手机面板共用 regions.* 配置。支持国内/国际双区切换并记住选择，账号与账号池按区独立。2.0.0 收录市面上各类改版的全部实用功能：状态条每 5 秒轮播「WorkBuddy 剩余 N 积分」与「今日消耗 N 积分」；账号池开启时顶部剩余积分、状态条与今日消耗均按池内成员合并，失效成员自动清理、空池自动补入本区账号；自动任务/模型面板切区自动刷新，模型与切号立即响应、后台写入；删除全部扁平镜像字段，修复网页设置卡保存失败与配置 revision 冲突，regions.* 成为唯一真相；与改版共用 workbuddy-vault 时带跨进程刷新锁。保留原版 WB 登录胶囊。认准包名 dsh-go-workbuddy。",
+    "en": "WorkBuddy native plugin for dsh-go — the original, official package by aploses: credits capsule, sign-in capsule, and Credits / Automation / Models panels; one self-contained package whose web card and phone panels share the same regions.* config. CN/Global switching is remembered with independent accounts and pools per region. 2.0.0 absorbs all features from community forks: the status strip rotates between WorkBuddy credits left and credits spent today; with the account pool on, the top credits, status strip and today spend all sum pool members, stale members are pruned and an empty pool is auto-filled; panels refresh after region switches, and model/account switches respond immediately with background writes; flat mirror fields are gone, web-card saves and settings revision conflicts are fixed, regions.* is the single source of truth; a cross-process refresh lock protects a shared workbuddy-vault. Keeps the original WB sign-in capsule. Look for package name dsh-go-workbuddy."
   },
   "category": "models",
   "tags": [
@@ -17,8 +17,12 @@
   ],
   "keywords": [
     "WorkBuddy",
+    "正版",
+    "原创",
+    "今日消耗",
+    "号池合并",
+    "状态条轮播",
     "签到",
-    "积分",
     "多账号"
   ],
   "screenshots": [],

@@ -1,0 +1,16 @@
+{
+  "name": "local-proot-monitor",
+  "version": "0.1.0",
+  "title": {
+    "zh": "终端环境",
+    "en": "Terminal environments"
+  },
+  "summary": {
+    "zh": "在手机界面查看并控制多个终端/proot 环境（状态、进程、日志、历史、改名）。核心能力：异步执行——编译/构建/测试等耗时命令作为异步任务运行，AI 发起后立刻继续对话，可随时看进度、看输出或中途停止，不阻断对话；多终端操控——每个环境独立桥与端口，AI 可并行操作多个 proot/Termux。",
+    "en": "Inspect and control multiple terminal/proot environments from the phone UI (status, processes, logs, history, renaming). Core: async execution — long-running commands (builds, tests, packaging) run as async tasks so the AI keeps talking, can poll progress/output or stop them at any time without blocking the conversation; multi-terminal control — each environment has its own bridge and port, so the AI can operate several proots/Termux in parallel."
+  },
+  "category": "tools",
+  "tags": ["dev", "remote", "android"],
+  "keywords": ["proot", "终端", "shell", "编译", "异步", "多终端", "桥", "terminal"],
+  "homepage": "https://www.npmjs.com/package/local-proot-monitor"
+}

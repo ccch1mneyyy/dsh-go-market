@@ -1,13 +1,13 @@
 {
   "name": "dsh-go-gh-prv",
-  "version": "0.3.17",
+  "version": "0.3.27",
   "title": {
     "zh": "GitHub-prv",
     "en": "GitHub-prv"
   },
   "summary": {
-    "zh": "GitHub提速、个人仓库，DSH Go自动更新、插件更新后等回复结束自动重启（支持本地插件 git pull）",
-    "en": "GitHub acceleration, personal repositories, automatic DSH Go updates, and auto-restart after replies finish when plugins update (including local git pull)."
+    "zh": "GitHub提速、个人仓库、DSH Go 自动更新、插件更新提速（已装插件最新版本与更新说明、自动更新、进度条）与插件更新后自动重启引擎；支持本地插件 git pull 与 AI 经验迁移（一键新建私人/公开经验库）。",
+    "en": "GitHub acceleration, personal repositories, DSH Go auto updates, plugin update booster (installed plugin latest versions and notes, auto update, progress bar) with auto engine restart after plugin updates, local plugin git pull, and AI experience migration."
   },
   "category": "tools",
   "tags": [
@@ -20,7 +20,9 @@
     "仓库下载",
     "更新加速",
     "APK",
-    "release"
+    "release",
+    "插件更新",
+    "更新提速"
   ],
   "homepage": "https://github.com/wang20181101/dsh-go-gh-prv"
 }
