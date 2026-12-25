@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-agent-purge",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "title": {
     "zh": "人设（agent-purge）",
     "en": "Persona (agent-purge)"
