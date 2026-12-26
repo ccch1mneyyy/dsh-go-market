@@ -1,0 +1,16 @@
+{
+  "name": "local-adb-autolink",
+  "version": "0.3.8",
+  "title": {
+    "zh": "ADB 自动连接",
+    "en": "ADB Auto-link"
+  },
+  "summary": {
+    "zh": "DSH Go 原生插件：自动找到本机 adb 服务端口并连接手机 adbd，支持 Android 11+ 无线调试配对，掉线后自动重连。",
+    "en": "DSH Go native plugin: finds the local adb server port and connects to the phone's adbd, supports Android 11+ wireless debugging pairing, and reconnects automatically after drops."
+  },
+  "category": "tools",
+  "tags": ["android", "dev"],
+  "keywords": ["adb", "无线调试", "wireless-debugging", "自动连接", "手机操控", "android"],
+  "homepage": "https://github.com/man1541/dsh-go-/tree/main/plugins/local-adb-autolink"
+}
