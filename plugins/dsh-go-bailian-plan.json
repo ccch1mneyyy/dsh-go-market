@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-bailian-plan",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "title": {
     "zh": "百炼 Token Plan",
     "en": "Bailian Token Plan"
@@ -24,6 +24,8 @@
     "alibaba cloud",
     "accesskey"
   ],
-  "screenshots": [],
+  "screenshots": [
+    "https://raw.githubusercontent.com/brickhum0/dsh-go-bailian-plan/main/docs/screenshots/usage.jpg"
+  ],
   "homepage": "https://github.com/brickhum0/dsh-go-bailian-plan"
 }
