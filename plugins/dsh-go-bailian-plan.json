@@ -1,0 +1,17 @@
+{
+  "name": "dsh-go-bailian-plan",
+  "version": "0.3.3",
+  "title": {
+    "zh": "百炼 Token Plan",
+    "en": "Bailian Token Plan"
+  },
+  "summary": {
+    "zh": "在输入框上方显示阿里云百炼个人版 Token Plan 已用百分比，点击打开弹层查看已用和总额度；通过 RAM AccessKey 查询，每 5 分钟或回合结束时刷新。",
+    "en": "Shows the Alibaba Cloud Bailian personal Token Plan usage percentage in a composer strip; tap for used and total Credits. Queries with a RAM AccessKey and refreshes every 5 minutes or at turn end."
+  },
+  "category": "usage",
+  "tags": ["quota", "android"],
+  "keywords": ["百炼", "阿里云", "Token Plan", "额度", "用量", "bailian", "alibaba cloud", "accesskey"],
+  "screenshots": [],
+  "homepage": "https://github.com/brickhum0/dsh-go-bailian-plan"
+}
