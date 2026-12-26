@@ -1,0 +1,28 @@
+{
+  "name": "dsh-go-model-effort",
+  "version": "2.2.0",
+  "title": {
+    "zh": "模型与推理",
+    "en": "Model & Effort"
+  },
+  "summary": {
+    "zh": "DSHGO 滑块切换模型与推理等级",
+    "en": "DSH Go: switch models and reasoning effort with a slider"
+  },
+  "category": "models",
+  "tags": [
+    "provider",
+    "android"
+  ],
+  "keywords": [
+    "DSHGO",
+    "DSH Go",
+    "模型",
+    "推理",
+    "reasoning effort",
+    "slider",
+    "model",
+    "effort"
+  ],
+  "homepage": "https://github.com/Spacr8507/dsh-go-model-effort"
+}
