@@ -1,0 +1,16 @@
+{
+  "name": "dsh-omp-search",
+  "version": "0.1.0",
+  "title": {
+    "en": "DSH OMP Search",
+    "zh": "DSH OMP 多源搜索"
+  },
+  "summary": {
+    "en": "Search the public web with bounded fallback across providers.",
+    "zh": "在多个来源之间按有限次数回退，搜索公开网页。"
+  },
+  "category": "search",
+  "tags": [
+    "web-search"
+  ]
+}
