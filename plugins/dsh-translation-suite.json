@@ -1,0 +1,29 @@
+{
+  "name": "dsh-translation-suite",
+  "version": "0.3.0",
+  "title": {
+    "zh": "AI Translator 翻译工作台",
+    "en": "AI Translator Workbench"
+  },
+  "summary": {
+    "zh": "为 DeepSeek Harness 增加侧边栏翻译工作台与综合翻译技能：支持通用翻译、新闻双语对照、风格迁移、意译润色与 11 个垂直领域，可使用 DSH 模型或 OpenAI 兼容、Anthropic、Gemini 外部 API。",
+    "en": "Adds a sidebar translation workbench and a comprehensive translation skill to DeepSeek Harness: general translation, bilingual news, style transfer, polishing and 11 domain modes, using DSH models or external OpenAI-compatible, Anthropic and Gemini APIs."
+  },
+  "category": "productivity",
+  "tags": [
+    "preset",
+    "desktop"
+  ],
+  "keywords": [
+    "translation",
+    "translator",
+    "ai-translator",
+    "翻译",
+    "日中互译",
+    "日语",
+    "bilingual",
+    "skill"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/Tatsuhiro-er/DSHplugin-AItranslator"
+}
