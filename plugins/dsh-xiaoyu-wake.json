@@ -1,0 +1,29 @@
+{
+  "name": "dsh-xiaoyu-wake",
+  "version": "1.0.5",
+  "title": {
+    "zh": "小鱼唤醒",
+    "en": "Xiaoyu Wake"
+  },
+  "summary": {
+    "zh": "记忆内核：事件、条目、锚点与跨设备同步，让对话跨窗口、跨设备接上。",
+    "en": "A memory kernel with events, items, anchors, and cross-device sync so conversations carry on across sessions and devices."
+  },
+  "category": "memory",
+  "tags": [
+    "long-memory",
+    "context",
+    "remote"
+  ],
+  "keywords": [
+    "记忆",
+    "唤醒",
+    "跨设备同步",
+    "语义检索",
+    "memory",
+    "recall",
+    "sync"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/abrahamadams2436-glitch/dsh-xiaoyu-wake"
+}

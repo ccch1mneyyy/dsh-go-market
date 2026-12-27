@@ -1,0 +1,36 @@
+{
+  "name": "dsh-qqbot-buddy",
+  "version": "1.2.0-rc.1",
+  "title": {
+    "zh": "QQBot Buddy",
+    "en": "QQBot Buddy"
+  },
+  "summary": {
+    "zh": "QQ 机器人插件（目前仅支持 QQ 官方 Bot 平台），内置 Web 控制台、多机器人隔离、长期记忆、知识库、原生生图、语音与 DSH Go 原生管理页。",
+    "en": "QQ Bot plugin (currently QQ Official Bot only) with Web console, multi-bot isolation, long-term memory, KB, native imagegen, voice, and DSH Go native panels."
+  },
+  "category": "communication",
+  "tags": [
+    "im",
+    "long-memory",
+    "image",
+    "voice"
+  ],
+  "keywords": [
+    "qq",
+    "qqbot",
+    "机器人",
+    "控制台",
+    "记忆",
+    "生图",
+    "语音",
+    "日报"
+  ],
+  "homepage": "https://github.com/Ethereal-ljq/dsh-qqbot-buddy#readme",
+  "screenshots": [
+    "https://raw.githubusercontent.com/Ethereal-ljq/dsh-qqbot-buddy/v2/docs/images/rc-overview.png",
+    "https://raw.githubusercontent.com/Ethereal-ljq/dsh-qqbot-buddy/v2/docs/images/rc-conversations.png",
+    "https://raw.githubusercontent.com/Ethereal-ljq/dsh-qqbot-buddy/v2/docs/images/rc-treemap-dark.png",
+    "https://raw.githubusercontent.com/Ethereal-ljq/dsh-qqbot-buddy/v2/docs/images/rc-tasks-mobile.png"
+  ]
+}
