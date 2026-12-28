@@ -1,0 +1,24 @@
+{
+  "name": "dsh-whip-supervisor",
+  "version": "0.3.1",
+  "title": {
+    "zh": "监工鞭策",
+    "en": "Whip Supervisor"
+  },
+  "summary": {
+    "zh": "独立监工模型在主模型静默调用工具、用敷衍短句应付、陷入死循环，或在未解决的工具报错后收尾时，注入上下文相关的中英双语 notice。",
+    "en": "A separate supervisor model injects context-aware bilingual notices when the main model silently loops on tools, uses filler phrases, repeats a doom loop, or ends a turn on an unresolved tool error."
+  },
+  "category": "productivity",
+  "keywords": [
+    "supervisor",
+    "nudge",
+    "doom-loop",
+    "guardrail",
+    "监工",
+    "催促",
+    "verification"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/caseclose/dsh-whip-supervisor"
+}
