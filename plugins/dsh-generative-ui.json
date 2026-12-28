@@ -1,0 +1,10 @@
+{
+  "name": "dsh-generative-ui",
+  "version": "0.3.1",
+  "title": {"en": "Generative UI", "zh": "生成式界面"},
+  "summary": {"en": "Render interactive TSX cards as the agent writes them in DSH Web, inline in chat or on a side canvas.", "zh": "在 DSH Web 对话或侧边画布中，随智能体输出 TSX 实时渲染可交互卡片。"},
+  "category": "productivity",
+  "tags": ["desktop"],
+  "keywords": ["GenUI", "TSX", "React", "Canvas", "交互卡片"],
+  "homepage": "https://github.com/CNSeniorious000/dsh-generative-ui"
+}
