@@ -1,0 +1,15 @@
+{
+  "name": "dsh-federation",
+  "version": "0.0.35",
+  "title": {
+    "zh": "联邦协同",
+    "en": "DSH Federation"
+  },
+  "summary": {
+    "zh": "自包含 DSH 插件，把多台 DSH 服务端接入同一联邦网络，实现跨主机派活、房间广播通信与分片文件传输，基于 iroh 全互联，NAT 后也能连通。",
+    "en": "Self-contained DSH plugin that connects multiple DSH servers into a federation network for task dispatch, messaging and file transfer."
+  },
+  "category": "communication",
+  "screenshots": [],
+  "homepage": "https://github.com/westanke/dsh-federation"
+}
