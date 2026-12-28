@@ -1,0 +1,10 @@
+{
+  "name": "dsh-py-codeact",
+  "version": "0.7.3",
+  "title": {"en": "Python CodeAct", "zh": "Python CodeAct"},
+  "summary": {"en": "Run Python in a persistent IPython session, call DSH tools with await, and reuse results across cells on the host.", "zh": "在主机上用持久的 IPython 会话执行 Python，通过 await 调用 DSH 工具，跨单元格复用执行结果。"},
+  "category": "tools",
+  "tags": ["dev", "desktop"],
+  "keywords": ["IPython", "CodeAct", "Python", "工具调用"],
+  "homepage": "https://github.com/CNSeniorious000/dsh-py-codeact"
+}
