@@ -1,0 +1,10 @@
+{
+  "name": "@agent-atexit/dsh",
+  "version": "0.3.1",
+  "title": {"en": "Agent Atexit", "zh": "会话清理"},
+  "summary": {"en": "Register cleanup commands to stop temporary servers or remove scratch files on the host when a session is archived or disposed.", "zh": "让智能体登记清理命令，在会话归档或释放时停止宿主上的临时服务、删除临时文件。"},
+  "category": "tools",
+  "tags": ["dev", "desktop"],
+  "keywords": ["atexit", "cleanup", "临时文件", "资源清理"],
+  "homepage": "https://github.com/CNSeniorious000/agent-atexit/tree/main/adapters/dsh"
+}
