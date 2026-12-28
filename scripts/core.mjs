@@ -1,3 +1,4 @@
+import { contentFlags, remoteHosts, reviewUpgrade } from './auto-review.mjs';
 import { createHash } from 'node:crypto';
 import { gunzipSync } from 'node:zlib';
 import { readFile } from 'node:fs/promises';
@@ -320,7 +321,7 @@ export function makeIndex(rows) {
 }
 export async function inspect(
   entry,
-  { fetcher = request, packument, tarball, advisories, now = new Date().toISOString() } = {},
+  { fetcher = request, packument, tarball, advisories, review, capture, now = new Date().toISOString() } = {},
 ) {
   const report = {
     schema: 1,
@@ -410,6 +411,26 @@ export async function inspect(
       )
     )
       report.denials.push('high-advisory');
+    if (review && review.path === 'plugins/' + filename(entry.name)) {
+      const { before } = review;
+      const content = contentFlags(entry, files);
+      let oldFlags = [], oldHosts, oldPackage, previousFeatures;
+      if (before && before.name === entry.name) {
+        const prior = await inspect(before, { packument, fetcher, advisories, capture: (oldFiles, manifest) => {
+          oldHosts = remoteHosts(oldFiles);
+          oldPackage = manifest;
+        } });
+        if (prior.status !== 'passed') content.push('baseline-unavailable');
+        else { oldFlags = prior.risk.flags; previousFeatures = prior.dshGo; }
+      }
+      if (oldHosts && [...remoteHosts(files)].some((host) => host === '<unknown>' || !oldHosts.has(host))) content.push('new-network-host');
+      const decisions = reviewUpgrade({ ...review, entry, content, flags: report.risk.flags, oldFlags,
+        oldRelease: packument.versions[before?.version], release: version, oldPackage, pkg, previousFeatures, features: report.dshGo });
+      if (report.advisories.length) decisions.push('advisory');
+      for (const reason of decisions) report.denials.push('manual-review:' + reason);
+      report.upgradeReviewed = true;
+    }
+    capture?.(files, pkg);
     try {
       makeIndex([{ entry, report }]);
     } catch (e) {

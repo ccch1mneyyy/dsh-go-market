@@ -2,6 +2,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { checkDirectory } from './check.mjs';
+import { submissionContext } from './auto-review.mjs';
 import { execFileSync } from 'node:child_process';
 import { digest, makeIndex, filename } from './core.mjs';
 import semver from 'semver';
@@ -60,20 +61,28 @@ export function build(rows, policy, now = new Date().toISOString()) {
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   try {
     // Always re-download and re-check. Never consume author-supplied audit reports.
-    const rows = await checkDirectory(process.argv[2] ?? 'plugins');
+    const workflow = process.env.GITHUB_ACTIONS === 'true' && !process.argv[2] ? process.env.GITHUB_WORKFLOW : '';
+    const changed = workflow === 'Check market submission'
+      ? execFileSync('git', ['ls-files', '-m', '-o', '-z', '--', 'plugins/'], { encoding: 'utf8' }).split('\0').filter(Boolean)
+      : [];
+    let review;
+    if (workflow === 'Check market submission') {
+      const event = JSON.parse(Buffer.from(process.env.MARKET_REVIEW_IDENTITY ?? '', 'base64').toString('utf8'));
+      review = submissionContext(event, changed);
+      const tracked = execFileSync('git', ['ls-files', '--cached', '--', review.path], { encoding: 'utf8' }).trim();
+      if (tracked) review.before = JSON.parse(execFileSync('git', ['show', 'HEAD:' + review.path], { encoding: 'utf8' }));
+    }
+    const rows = await checkDirectory(process.argv[2] ?? 'plugins', { review });
     await mkdir('reports', { recursive: true });
     await writeFile(
       'reports/build-audit.json',
       JSON.stringify({ schema: 1, results: rows.map((r) => r.report) }, null, 2) + '\n',
     );
     const policy = JSON.parse(await readFile('policy.json', 'utf8'));
-    const workflow = process.env.GITHUB_ACTIONS === 'true' && !process.argv[2] ? process.env.GITHUB_WORKFLOW : '';
-    const changed = workflow === 'Check market submission'
-      ? execFileSync('git', ['ls-files', '-m', '-o', '-z', '--', 'plugins/'], { encoding: 'utf8' }).split('\0').filter(Boolean)
-      : [];
     for (const { entry, report } of rows) {
       if (report.denials.length) console.error(JSON.stringify({ name: entry.name, version: entry.version, denials: report.denials }));
     }
+    if (review && !rows.some(({ report }) => report.upgradeReviewed)) throw new Error('submission-not-reviewed');
     const selected = catalogRows(rows, workflow, changed);
     const output = build(selected, policy);
     for (const row of rows) {

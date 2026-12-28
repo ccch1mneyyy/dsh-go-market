@@ -1,1 +1,4 @@
 * @ccch1mneyyy
+# The required market/catalog gate only admits verified patch bumps here.
+# A current approving review is still mandatory for these files.
+/plugins/*.json

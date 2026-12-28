@@ -24,7 +24,14 @@
    # 或 npm run check -- plugins/@someone__dsh-weather.json
    ```
 4. **提交 PR 到 `main`**：每次 PR 仅新增或修改**一个** `plugins/*.json`。升级版本直接修改同一文件的 `version`，不要追加历史版本。
-5. **先检查，再由维护者批准**：`Check market submission` 在可信 base 上校验精确 npm tarball 和目录。自动检查不证明作者身份。包括机器人升级在内，普通 PR 还必须由市场 CODEOWNER 审核当前改动；新增提交会使过期批准失效。
+5. **先审后合**：CodeRabbit 审 PR，可信主线脚本从 npm 下载并审查实际发布包。仅低风险版本补丁可走自动通道；绿勾、评论、跳过或超时均不代替正式批准。
+
+### 自动通道的边界
+
+- 已上架插件，仅稳定版补丁升级，其他字段不变。PR 作者和来源仓库所有者须为同一 GitHub 用户，且与旧主页、前后两个 npm 版本的仓库对应；npm 发布者要连续可核验。身份不明、机器人代投、手动 dispatch、首次上架、改名换链接或跨版本线更新均须人工处理。
+- 对照新旧实际包及发布记录，依赖、启动脚本、插件声明、外联主机、风险能力变化，原生模块、命令执行、联网或写文件特征、不可读内容、混淆或已知投毒、破甲、涉政、色情信号均停止自动放行。信号可能误报，未命中也不是安全证明。
+- `manual-review:` 是暂停自动合并的原因，不表示恶意。需人工处理的变更由维护者核验来源及包体，保留失败记录，由仓库管理员核对实际版本和上游授权，按固定 SHA 单独审查并验证完整目录后再决定是否合入。补批准不会清除失败。
+- CodeRabbit 自动批准上限为低合并风险、低安全风险，不允许作者命令自批。CodeRabbit 的批准不代表通过包体检查，分支保护独立要求 `market/catalog` 成功。自动更新 PR 分支后会用 GitHub API 再核实新提交和作者，手动调度不代替自动复查。
 
 ### 署名和变更授权
 
@@ -114,7 +121,7 @@
 
 PR 合并到 `main` 后需经过以下链路，通常 **10–20 分钟**内可在线上看到：
 
-1. **合并**：在目录检查通过且维护者批准后，满足分支保护的 PR 才能自动 squash。`GITHUB_TOKEN` 的合并不会直接触发 `push` 工作流。
+1. **合并**：在目录检查通过且获得有效批准后，满足分支保护的 PR 才能自动 squash。`GITHUB_TOKEN` 的合并不会直接触发 `push` 工作流。
 2. **GitHub Pages 发布（定时任务可能延迟）**：`Publish market` 工作流每 **10 分钟**定时扫描并重新在线构建部署到 GitHub Pages（维护者也可手动 `workflow_dispatch` 立即发布）。
 3. **Worker / CDN 同步**：`dl.chimneys.ai/market/` 与 `go.chimneys.ai/market/` 约每 **10 分钟**同步，另有 CDN 缓存。
 4. **App 本地缓存（下拉刷新立即生效）**：DSH Go 对官方目录默认缓存 **6 小时**（带 ETag 304 协商）；在插件市场页**下拉刷新**即可立即拉取最新目录。
@@ -188,7 +195,7 @@ npm run watch                               # 查询 dist-tags.latest 并检查�
 
 ## 维护与发布架构
 
-- 默认分支 `main` 启用严格分支保护、auto-merge 与 squash，要求来自 GitHub Actions 的 `market/catalog` 状态检查和 1 位 CODEOWNER 的批准，最后推送者不能批准自己的改动。由于 `GITHUB_TOKEN` 无法读取仓库分支保护规则，`check.yml` 校验仓库允许 auto-merge、PR 目标为 `main` 且 head 未变更；分支保护由仓库设置持续强制执行。
+- 默认分支 `main` 启用严格分支保护、auto-merge 与 squash，要求 `market/catalog`、CodeRabbit 检查和 1 个有效批准；目录外另需 CODEOWNER 批准。过期批准会撤销，最后推送者不能自批。由于 `GITHUB_TOKEN` 无法读取仓库分支保护规则，`check.yml` 校验仓库允许 auto-merge、PR 目标为 `main` 且 head 未变更；分支保护由仓库设置持续强制执行。
 - 单条插件 PR 通过 `pull_request_target` 运行可信 base 的代码，按固定 `base...head` SHA 读取唯一常规 JSON blob，绝不 checkout 或执行 PR 代码；涉及脚本/策略/多文件的维护性 PR 不走自动合并，需维护者审查后合并。
 - 每日 `watch.yml` 扫描 `dist-tags.latest`，为通过检查的新版开单文件升级 PR 并 dispatch `check.yml`。
 - 暂未收录的候选及原因见 `candidates/README.md`。

@@ -1,4 +1,21 @@
 import semver from 'semver';
+import { appendFile } from 'node:fs/promises';
+
+// The entry step has authenticated GitHub access and immutable PR coordinates.
+// Hand off only server-resolved fields, not the PR body or dispatch inputs.
+export async function checkedIdentity(github, repository, base, head, env) {
+  const number = Number(env.PR_NUMBER);
+  if (!Number.isSafeInteger(number) || number < 1) throw new Error('Invalid PR number');
+  const { data: pr } = await github.rest.pulls.get({ ...repository, pull_number: number });
+  if (pr.number !== number || pr.state !== 'open' || pr.head.sha !== head || pr.base.sha !== base || pr.base.ref !== 'main')
+    throw new Error('PR changed during author verification');
+  if (env.GITHUB_EVENT_NAME !== 'pull_request_target' && !(env.GITHUB_EVENT_NAME === 'workflow_dispatch' &&
+      env.GITHUB_ACTOR === 'github-actions[bot]' && env.GITHUB_TRIGGERING_ACTOR === env.GITHUB_ACTOR)) return {};
+  const { id, type, login } = pr.user;
+  const owner = pr.head.repo?.owner;
+  return { pull_request: { user: { id, type, login }, head: { repo: { owner: { id: owner?.id, login: owner?.login } } } } };
+}
+
 
 /** Read the one allowed submission from immutable Git objects, without checking out PR code. */
 const ENTRY_PATH = /^plugins\/(?:@[a-z0-9][a-z0-9._~-]*__)?[a-z0-9][a-z0-9._~-]*\.json$/;
@@ -56,6 +73,11 @@ export async function submission(github, { repository, headRepository, base, hea
   if (previous !== undefined) {
     if (!previous?.name || proposed?.name !== previous.name) throw new Error('Cannot replace an existing package');
     if (semver.lt(proposed.version, previous.version)) throw new Error('Downgrade requires maintainer intervention');
+  }
+  if (process.env.GITHUB_ENV && process.env.CHECKED_HEAD === head && process.env.CHECKED_BASE === base) {
+    const identity = await checkedIdentity(github, repository, base, head, process.env);
+    const encoded = Buffer.from(JSON.stringify(identity)).toString('base64');
+    await appendFile(process.env.GITHUB_ENV, `MARKET_REVIEW_IDENTITY=${encoded}\n`);
   }
   return { path: file.filename, bytes };
 }
