@@ -1,0 +1,16 @@
+{
+  "name": "local-free-models-dsh-go",
+  "version": "0.1.1",
+  "title": {
+    "zh": "免费模型总览",
+    "en": "Free Models Overview"
+  },
+  "summary": {
+    "zh": "在 DSH Go 输入框上方显示免费模型胶囊，打开面板查看模型目录、厂商、额度与测速记录；读取本机 TPS/额度台账，配合 dsh-free-models-suite 使用。",
+    "en": "Adds a Free Models pill above the DSH Go composer and a native panel with overview, models, vendors, quota and TPS tabs; reads the local TPS/quota ledgers and works alongside dsh-free-models-suite."
+  },
+  "category": "models",
+  "tags": ["provider", "quota", "android"],
+  "keywords": ["免费模型", "TPS", "测速", "额度"],
+  "homepage": "https://github.com/irerc/free-models-dsh-go"
+}
