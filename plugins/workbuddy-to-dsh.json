@@ -1,0 +1,31 @@
+{
+  "name": "workbuddy-to-dsh",
+  "version": "1.31.2",
+  "title": {
+    "zh": "WorkBuddy 模型桥",
+    "en": "WorkBuddy Bridge"
+  },
+  "summary": {
+    "zh": "把 WorkBuddy 的模型接入 DeepSeek Harness：模型供应商、账号与积分管理、联网搜索、会话导入，并支持 dsh-go 原生界面。",
+    "en": "Connect WorkBuddy models to DeepSeek Harness with provider routing, account and quota management, web search, session import, and native dsh-go UI."
+  },
+  "category": "models",
+  "tags": [
+    "provider",
+    "quota",
+    "desktop",
+    "import"
+  ],
+  "keywords": [
+    "workbuddy",
+    "codebuddy",
+    "模型桥",
+    "模型供应商",
+    "积分",
+    "会话导入",
+    "联网搜索",
+    "dsh"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/Ianzhyh/workbuddy-to-dsh"
+}
