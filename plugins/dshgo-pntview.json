@@ -1,0 +1,28 @@
+{
+  "name": "dshgo-pntview",
+  "version": "1.0.2",
+  "title": {
+    "zh": "PocketNT 投屏",
+    "en": "PocketNT View"
+  },
+  "summary": {
+    "zh": "让 AI 直接操控手机上的 PocketNT Windows 11 虚拟机：屏幕转发与截图、键鼠输入、cmd 命令、文件互传、软件安装和后台下载，配 pntwatch 看门狗自动保活。",
+    "en": "Lets AI control a PocketNT Windows 11 VM from the phone: screen streaming and snapshots, keyboard/mouse, cmd execution, file transfer, software installs and background downloads, with a pntwatch watchdog."
+  },
+  "category": "communication",
+  "tags": [
+    "remote",
+    "android"
+  ],
+  "keywords": [
+    "PocketNT",
+    "Windows",
+    "投屏",
+    "远程控制",
+    "虚拟机"
+  ],
+  "screenshots": [
+    "https://raw.githubusercontent.com/xqe-bkflda/dshgo-pntview/main/screenshot.jpg"
+  ],
+  "homepage": "https://github.com/xqe-bkflda/dshgo-pntview"
+}
