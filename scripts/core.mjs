@@ -48,7 +48,24 @@ for (const name of ['manifest', 'invoke', 'view', 'stream', 'contributions'])
   nativeAjv.addSchema(await json(new URL(`../vendor/native-schema/${name}.schema.json`, import.meta.url)));
 const nativeValidate = nativeAjv.getSchema('https://go.dshtui.com/schema/plugin-kit/v1/manifest.schema.json');
 export const digest = (value) => createHash('sha256').update(JSON.stringify(value)).digest('hex');
-export const filename = (name) => name.replace('/', '__') + '.json';
+// A scoped package maps to <scope>__<name>.json, but npm allows "__" inside
+// the scope or the name itself, so the plain replacement is not injective:
+// "@foo__bar/baz" and "@foo/bar__baz" would claim the same file. Escaping an
+// embedded "__" as %5F%5F keeps every mapping unique without renaming any
+// existing entry.
+const escapeSeparator = (part) => part.replaceAll('__', '%5F%5F');
+export const filename = (name) => {
+  const slash = name.indexOf('/');
+  const file = slash < 0
+    ? name + '.json'
+    : escapeSeparator(name.slice(0, slash)) + '__' + escapeSeparator(name.slice(slash + 1)) + '.json';
+  // Escaping can triple the byte length of a scoped name. Keep the repository
+  // filename within the common 255-byte NAME_MAX limit with a stable hash.
+  if (Buffer.byteLength(file) > 255) {
+    return '@sha256-' + createHash('sha256').update(name).digest('hex') + '.json';
+  }
+  return file;
+};
 export function validateEntry(entry) {
   const errors = [];
   if (Object.hasOwn(entry ?? {}, 'tier')) errors.push('tier-forbidden');

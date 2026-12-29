@@ -26,7 +26,7 @@ function fixture() {
   const github = { rest: {
     pulls: { listFiles: () => { throw new Error('Must not read a moving PR diff'); } },
     repos: { getContent: async (args) => {
-      assert.deepEqual(args, { ...input.repository, path: PATH, ref: BASE });
+      assert.deepEqual(args, { ...input.repository, path: data.comparison.files[0].filename, ref: BASE });
       if (!data.previous) throw Object.assign(new Error('not found'), { status: 404 });
       const content = Buffer.from(JSON.stringify(data.previous));
       return result('base', args, { type: 'file', encoding: 'base64', size: content.length, content: content.toString('base64') });
@@ -121,6 +121,22 @@ test('only one added or modified plugin JSON is eligible', async () => {
     await assert.rejects(submission(f.github, input), /exactly one/);
     assert.deepEqual(f.calls.map((call) => call.name), ['compare']);
   }
+});
+test('escaped scoped filenames are accepted without ambiguity', async () => {
+  const f = fixture();
+  const escaped = 'plugins/@foo%5F%5Fbar__baz.json';
+  f.data.comparison.files[0].filename = escaped;
+  f.data.directory.tree[0].path = '@foo%5F%5Fbar__baz.json';
+  f.data.previous = { name: JSON.parse(JSON_TEXT).name, version: '0.9.0' };
+  assert.equal((await submission(f.github, input)).path, escaped);
+});
+test('bounded hashed scoped filenames are accepted by the submission path gate', async () => {
+  const f = fixture();
+  const hashed = 'plugins/@sha256-' + 'a'.repeat(64) + '.json';
+  f.data.comparison.files[0].filename = hashed;
+  f.data.directory.tree[0].path = hashed.slice('plugins/'.length);
+  f.data.previous = { name: JSON.parse(JSON_TEXT).name, version: '0.9.0' };
+  assert.equal((await submission(f.github, input)).path, hashed);
 });
 
 test('non-regular tree entries are refused even when their blob contains valid JSON', async () => {
