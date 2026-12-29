@@ -118,6 +118,44 @@ test('makeIndex orders categories/labels canonically and omits absent optional m
   assert.equal(noTagsIndex.metadata.labels, undefined);
   assert.equal(parseMarketIndex(noTagsIndex, INDEX_URL).plugins.length, 1);
 });
+test('makeIndex orders originals before hyphenated variants and keeps scoped packages grouped', async () => {
+  const { data, bytes } = await fixture('liustack-modsearch');
+  const version = Object.keys(data.packument.versions)[0];
+  const report = await inspect(entry(data.packument.name, version), {
+    packument: data.packument,
+    tarball: bytes,
+    advisories: data.advisories,
+  });
+  const names = [
+    'dsh-go-workbuddy-zft',
+    'dsh-go-whale-balance-pro',
+    'zeta-plugin',
+    '0plugin',
+    'dsh-go-workbuddy-optimize',
+    '@scope/alpha',
+    'dsh-go-whale-balance',
+    'dsh-go-workbuddy',
+  ];
+  const rows = names.map((name) => {
+    const item = entry(name, version);
+    return { entry: item, report: { ...report, name, version } };
+  });
+
+  const index = makeIndex(rows);
+  assert.deepEqual(
+    index.plugins.map((plugin) => plugin.name),
+    [
+      '@scope/alpha',
+      '0plugin',
+      'dsh-go-whale-balance',
+      'dsh-go-whale-balance-pro',
+      'dsh-go-workbuddy',
+      'dsh-go-workbuddy-optimize',
+      'dsh-go-workbuddy-zft',
+      'zeta-plugin',
+    ],
+  );
+});
 test('deny missing versions, oversized package, integrity mismatch, high advisory and unavailable advisory', async () => {
   const { data, bytes } = await fixture('liustack-modsearch'),
     name = data.packument.name,
