@@ -1,0 +1,24 @@
+{
+  "name": "@tokenrhythm/dsh-jev-router",
+  "version": "0.1.0",
+  "title": {
+    "en": "JEV Router",
+    "zh": "JEV 智能路由"
+  },
+  "summary": {
+    "en": "Select JEV Auto in DSH to send a short task excerpt to the paid TokenRhythm API for a model recommendation. Requires your API key and configured generation models.",
+    "zh": "在 DSH 选择 JEV Auto，发送当前任务的原文片段（最多 1600 字符）至基元律动计费接口，按推荐档位选择已配置的模型。需自备密钥和执行模型。"
+  },
+  "category": "models",
+  "tags": [
+    "provider"
+  ],
+  "keywords": [
+    "JEV",
+    "TokenRhythm",
+    "基元律动",
+    "智能路由",
+    "model routing"
+  ],
+  "homepage": "https://github.com/TokenRhythm/jev-router"
+}
