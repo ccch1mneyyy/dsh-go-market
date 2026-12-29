@@ -12,8 +12,10 @@ import { scanOhos, ohosSummary } from './ohos-scan.mjs';
 
 export const MAX_BYTES = 50 * 1024 * 1024;
 export const PACKUMENT_MAX_BYTES = 25 * 1024 * 1024;
+export const VERSION_MAX_BYTES = 2 * 1024 * 1024;
 export const REGISTRY = 'https://registry.npmjs.org/';
 export const INDEX_URL = 'https://go.chimneys.ai/market/index.json';
+const ABBREVIATED_PACKUMENT = 'application/vnd.npm.install-v1+json';
 export const NATIVE_SURFACES = [
   'composer.actions',
   'message.actions',
@@ -79,14 +81,14 @@ export function osiLicense(value) {
     return false;
   }
 }
-export async function boundedBody(response, max = MAX_BYTES) {
+export async function boundedBody(response, max = MAX_BYTES, tooLarge = 'package-too-large') {
   if (!response.ok) throw new Error(`http-${response.status}`);
-  if (Number(response.headers.get('content-length')) > max) throw new Error('package-too-large');
+  if (Number(response.headers.get('content-length')) > max) throw new Error(tooLarge);
   const chunks = [];
   let size = 0;
   for await (const chunk of response.body) {
     size += chunk.length;
-    if (size > max) throw new Error('package-too-large');
+    if (size > max) throw new Error(tooLarge);
     chunks.push(Buffer.from(chunk));
   }
   return Buffer.concat(chunks);
@@ -106,9 +108,25 @@ export async function request(url, options = {}) {
   }
 }
 export async function metadata(name, fetcher = request) {
-  const response = await fetcher(REGISTRY + encodeURIComponent(name));
+  const response = await fetcher(REGISTRY + encodeURIComponent(name), {
+    headers: { accept: ABBREVIATED_PACKUMENT },
+  });
   if (response.status === 404) throw new Error('version-not-found');
-  return JSON.parse((await boundedBody(response, PACKUMENT_MAX_BYTES)).toString());
+  return JSON.parse((await boundedBody(response, PACKUMENT_MAX_BYTES, 'metadata-too-large')).toString());
+}
+export async function fullMetadata(name, fetcher = request) {
+  const response = await fetcher(REGISTRY + encodeURIComponent(name), {
+    headers: { accept: 'application/json' },
+  });
+  if (response.status === 404) throw new Error('version-not-found');
+  return JSON.parse((await boundedBody(response, PACKUMENT_MAX_BYTES, 'metadata-too-large')).toString());
+}
+export async function versionMetadata(name, version, fetcher = request) {
+  const response = await fetcher(`${REGISTRY}${encodeURIComponent(name)}/${encodeURIComponent(version)}`, {
+    headers: { accept: 'application/json' },
+  });
+  if (response.status === 404) throw new Error('version-not-found');
+  return JSON.parse((await boundedBody(response, VERSION_MAX_BYTES, 'metadata-too-large')).toString());
 }
 export function verifyIntegrity(bytes, integrity) {
   if (typeof integrity !== 'string' || !/^sha512-[A-Za-z0-9+/]{86}==$/.test(integrity)) return false;
@@ -335,13 +353,27 @@ export async function inspect(
   };
   if (report.denials.length) return report;
   try {
-    packument ??= await metadata(entry.name, fetcher);
-    if (!packument?.versions || typeof packument.versions !== 'object' || Array.isArray(packument.versions))
-      throw new Error('invalid-packument');
-    const version = packument.versions[entry.version];
-    if (!version) throw new Error('version-not-found');
-    report.publishTimestamp = Math.floor(Date.parse(packument.time?.[entry.version]) / 1000);
-    if (!Number.isFinite(report.publishTimestamp)) throw new Error('invalid-publish-time');
+    let version;
+    let publishTime;
+    if (packument != null) {
+      if (!packument?.versions || typeof packument.versions !== 'object' || Array.isArray(packument.versions))
+        throw new Error('invalid-packument');
+      version = packument.versions[entry.version];
+      if (!version) throw new Error('version-not-found');
+      publishTime = Date.parse(packument.time?.[entry.version]);
+    } else {
+      try {
+        packument = await metadata(entry.name, fetcher);
+        if (!packument?.versions || typeof packument.versions !== 'object' || Array.isArray(packument.versions))
+          throw new Error('invalid-packument');
+        version = packument.versions[entry.version];
+        if (!version) throw new Error('version-not-found');
+        publishTime = Date.parse(packument.time?.[entry.version]);
+      } catch (error) {
+        if (error?.message !== 'metadata-too-large') throw error;
+        version = await versionMetadata(entry.name, entry.version, fetcher);
+      }
+    }
     if (version.dist?.unpackedSize > MAX_BYTES) throw new Error('package-too-large');
     const tarUrl = new URL(version.dist?.tarball);
     if (tarUrl.origin !== new URL(REGISTRY).origin || tarUrl.username || tarUrl.password)
@@ -349,8 +381,12 @@ export async function inspect(
     if (tarball == null) {
       const response = await fetcher(tarUrl, { signal: AbortSignal.timeout(180_000) });
       if (response.status === 404) throw new Error('tarball-not-found');
+      if (!Number.isFinite(publishTime))
+        publishTime = Date.parse(response.headers.get('last-modified') ?? '');
       tarball = await boundedBody(response);
     }
+    if (!Number.isFinite(publishTime)) throw new Error('invalid-publish-time');
+    report.publishTimestamp = Math.floor(publishTime / 1000);
     if (tarball.length > MAX_BYTES) throw new Error('package-too-large');
     if (!verifyIntegrity(tarball, version.dist?.integrity)) throw new Error('integrity-mismatch');
     report.integrity = version.dist.integrity;

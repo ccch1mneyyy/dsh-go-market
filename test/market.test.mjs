@@ -12,12 +12,17 @@ import {
   unpack,
   makeIndex,
   request,
+  metadata,
+  fullMetadata,
+  versionMetadata,
   filename,
   CATEGORIES,
   TAGS,
   MAX_BYTES,
   PACKUMENT_MAX_BYTES,
+  VERSION_MAX_BYTES,
   INDEX_URL,
+  REGISTRY,
 } from '../scripts/core.mjs';
 import { build, catalogRows } from '../scripts/build.mjs';
 import { checkTarget } from '../scripts/check.mjs';
@@ -228,6 +233,110 @@ test('request retries transient network errors, 429 and 5xx up to 2 times withou
   assert.equal(exhausted.status, 503);
   assert.equal(exhaustedCalls, 3);
   assert.equal(PACKUMENT_MAX_BYTES, 25 * 1024 * 1024);
+});
+test('metadata reads the abbreviated packument and keeps metadata limits distinct from package limits', async () => {
+  let request;
+  const packument = await metadata('@scope/example', async (url, init) => {
+    request = { url, accept: init?.headers?.accept };
+    return new Response(
+      JSON.stringify({
+        name: '@scope/example',
+        'dist-tags': { latest: '1.0.0' },
+        versions: { '1.0.0': { name: '@scope/example', version: '1.0.0', dist: {} } },
+      }),
+      { status: 200 },
+    );
+  });
+  assert.deepEqual(request, {
+    url: REGISTRY + encodeURIComponent('@scope/example'),
+    accept: 'application/vnd.npm.install-v1+json',
+  });
+  assert.equal(packument.versions['1.0.0'].version, '1.0.0');
+  assert(!('time' in packument));
+  await assert.rejects(
+    metadata(
+      'huge',
+      async () => new Response('', { status: 200, headers: { 'content-length': String(PACKUMENT_MAX_BYTES + 1) } }),
+    ),
+    { message: 'metadata-too-large' },
+  );
+
+  let fullRequest;
+  await fullMetadata('example', async (url, init) => {
+    fullRequest = { url, accept: init?.headers?.accept };
+    return new Response(JSON.stringify({ name: 'example', versions: {}, time: {} }), { status: 200 });
+  });
+  assert.deepEqual(fullRequest, { url: REGISTRY + 'example', accept: 'application/json' });
+
+  let versionRequest;
+  const manifest = await versionMetadata('@scope/example', '1.0.0', async (url, init) => {
+    versionRequest = { url, accept: init?.headers?.accept };
+    return new Response(JSON.stringify({ name: '@scope/example', version: '1.0.0' }), { status: 200 });
+  });
+  assert.deepEqual(versionRequest, {
+    url: REGISTRY + encodeURIComponent('@scope/example') + '/' + encodeURIComponent('1.0.0'),
+    accept: 'application/json',
+  });
+  assert.equal(manifest.version, '1.0.0');
+  assert.equal(VERSION_MAX_BYTES, 2 * 1024 * 1024);
+});
+test('inspect accepts abbreviated metadata and derives publish time from the immutable tarball', async () => {
+  const { data, bytes } = await fixture('liustack-modsearch');
+  const name = data.packument.name;
+  const version = Object.keys(data.packument.versions)[0];
+  const tarballUrl = data.packument.versions[version].dist.tarball;
+  const lastModified = 'Wed, 28 Oct 2026 11:05:42 GMT';
+  const packument = {
+    name,
+    'dist-tags': { latest: version },
+    versions: data.packument.versions,
+  };
+  const fetcher = async (url) => {
+    if (String(url) === tarballUrl)
+      return new Response(bytes, {
+        status: 200,
+        headers: { 'content-length': String(bytes.length), 'last-modified': lastModified },
+      });
+    if (String(url) === REGISTRY + '-/npm/v1/security/advisories/bulk')
+      return new Response(JSON.stringify(data.advisories), { status: 200 });
+    throw new Error(`unexpected request: ${url}`);
+  };
+  const report = await inspect(entry(name, version), { packument, fetcher });
+  assert.equal(report.status, 'passed', JSON.stringify(report));
+  assert.equal(report.publishTimestamp, Math.floor(Date.parse(lastModified) / 1000));
+});
+test('inspect falls back to single-version metadata when the abbreviated packument is too large', async () => {
+  const { data, bytes } = await fixture('liustack-modsearch');
+  const name = data.packument.name;
+  const version = Object.keys(data.packument.versions)[0];
+  const tarballUrl = data.packument.versions[version].dist.tarball;
+  const lastModified = 'Wed, 28 Oct 2026 11:05:42 GMT';
+  const calls = [];
+  const fetcher = async (url, init) => {
+    const target = String(url);
+    calls.push({ target, accept: init?.headers?.accept });
+    if (target === REGISTRY + encodeURIComponent(name))
+      return new Response('', {
+        status: 200,
+        headers: { 'content-length': String(PACKUMENT_MAX_BYTES + 1) },
+      });
+    if (target === REGISTRY + encodeURIComponent(name) + '/' + encodeURIComponent(version))
+      return new Response(JSON.stringify(data.packument.versions[version]), { status: 200 });
+    if (target === tarballUrl)
+      return new Response(bytes, {
+        status: 200,
+        headers: { 'content-length': String(bytes.length), 'last-modified': lastModified },
+      });
+    if (target === REGISTRY + '-/npm/v1/security/advisories/bulk')
+      return new Response(JSON.stringify(data.advisories), { status: 200 });
+    throw new Error(`unexpected request: ${target}`);
+  };
+  const report = await inspect(entry(name, version), { fetcher });
+  assert.equal(report.status, 'passed', JSON.stringify(report));
+  assert.equal(report.publishTimestamp, Math.floor(Date.parse(lastModified) / 1000));
+  assert.equal(calls[0].accept, 'application/vnd.npm.install-v1+json');
+  assert.equal(calls[1].accept, 'application/json');
+  assert.equal(calls[1].target, REGISTRY + encodeURIComponent(name) + '/' + encodeURIComponent(version));
 });
 test('SPDX OSI expression evaluation does not accept proprietary or missing licensing', () => {
   for (const good of ['MIT', 'Apache-2.0', 'MIT OR LicenseRef-Proprietary', 'MIT AND Apache-2.0'])

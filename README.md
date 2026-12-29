@@ -140,7 +140,7 @@ npm run watch                               # 查询 dist-tags.latest 并检查�
 
 仅 GitHub 投稿和发布构建会隔离已撤包的旧条目：npm 包或 tarball 返回 404、或精确版本已不存在时，记录警告和拒绝报告，不写入安装索引或 sidecar。投稿本身缺失、无法确认变更文件、其他检查失败或大面积缺包（超过 2 项且超过目录的 5%，或全部缺失）仍阻断构建。仓库保留原清单，恢复后自动重检；本地 `check` / `build` 仍严格报错。
 
-构建绝不消费提交者提供的扫描结果，始终重新下载 tarball、核对 npm SHA-512（对网络抖动/429/5xx 最多自动重试 2 次；packument 上限 25 MiB）、读取包内实际 `package.json` 与文件，再查询 npm 安全公告；不会执行包内脚本，也不解压到宿主路径。生成器直接调用锁文件固定的 `@deepseek-ai/dsh-plugin-market-index@0.2.1-rc.2` 的 `parseMarketIndex` 校验输出。
+构建绝不消费提交者提供的扫描结果，始终重新下载 tarball、核对 npm SHA-512（对网络抖动/429/5xx 最多自动重试 2 次）；检查器优先读取 npm abbreviated packument（上限 25 MiB），超限时回退到单版本元数据，避免版本很多的包因整包文档过大被误判；随后读取包内实际 `package.json` 与文件，再查询 npm 安全公告。不会执行包内脚本，也不解压到宿主路径。生成器直接调用锁文件固定的 `@deepseek-ai/dsh-plugin-market-index@0.2.1-rc.2` 的 `parseMarketIndex` 校验输出。
 
 ---
 
@@ -157,7 +157,8 @@ npm run watch                               # 查询 dist-tags.latest 并检查�
 | `unsafe-prompt-override` | 包内同时出现系统提示词挂钩与已知强制服从指令特征 | 移除强制覆盖安全或授权边界的指令；误报请提交维护者复核 |
 | `license-not-osi` | `package.json` 缺 `license`、非 OSI 许可或带 exception 表达式 | 使用 MIT / Apache-2.0 等 SPDX OSI 开源协议并重新发包 |
 | `not-dsh-bundle` | 缺少 `dsh.bundle.patch` 或其指向的补丁文件不在 tarball 中 | 检查 `package.json` 的 `dsh.bundle.patch`（字符串或非空有序数组）及 `files` 打包列表 |
-| `package-too-large` | tarball 压缩或展开体积超过 50 MiB，或 packument 超过 25 MiB | 排除无关大文件/构建缓存后重新发包 |
+| `package-too-large` | tarball 压缩或展开体积超过 50 MiB | 排除无关大文件/构建缓存后重新发包 |
+| `metadata-too-large` | packument 超过 25 MiB 且单版本元数据也无法读取 | 检查 registry 可用性或联系维护者复核 |
 | `tier-forbidden` | 条目 JSON 里填写了 `tier` | 删除 `tier` 及所有审核字段 |
 | `high-advisory` | npm 安全公告中该精确版本命中 `high` / `critical` | 升级修复版本后重新提交 |
 | `unsafe-tarball` / `integrity-mismatch` | 压缩包存在符号链接、路径穿越、大小写冲突或 SHA-512 不符 | 使用标准 `npm pack` / `npm publish` 重新打包 |

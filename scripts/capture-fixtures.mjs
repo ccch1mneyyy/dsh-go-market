@@ -1,11 +1,11 @@
 // Maintainer-only refresh: read public npm bytes, never run downloaded code.
 import { writeFile, mkdir } from 'node:fs/promises';
-import { metadata, request, boundedBody, verifyIntegrity, REGISTRY } from './core.mjs';
+import { fullMetadata, request, boundedBody, verifyIntegrity, REGISTRY } from './core.mjs';
 for (const [name, version] of [
   ['@liustack/modsearch', '5.10.11'],
   ['@liustack/modlens', '3.27.2'],
 ]) {
-  const p = await metadata(name),
+  const p = await fullMetadata(name),
     v = p.versions[version],
     id = name.replace('@', '').replace('/', '-');
   const bytes = await boundedBody(await request(v.dist.tarball));
