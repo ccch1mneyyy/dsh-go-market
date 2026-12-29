@@ -1,13 +1,13 @@
 {
   "name": "dsh-go-quest",
-  "version": "0.1.0",
+  "version": "0.4.0",
   "title": {
     "en": "Quest",
     "zh": "Quest"
   },
   "summary": {
-    "en": "Track Quest jobs and see which missing output blocked a later step, even after exit code 0. Read-only. Requires Quest on the remote DSH host. Use a separate profile from the full dsh-quest plugin.",
-    "zh": "在手机上看 Quest 任务进度，点开冻结节点，追溯哪一步退出码为 0 却缺少文件。只读，需在远程 DSH 主机上运行 Quest 服务。请与完整版 dsh-quest 分开配置。"
+    "en": "Check files, tests and metrics in DSH Web with or without Quest. See evidence gaps and blocked workflow steps on your phone. Read-only. Use a separate profile from the full dsh-quest plugin.",
+    "zh": "在手机上核对本轮产物、测试与指标，查看失败原因和待确认项。连接 DSH Web 即可独立验收，另接 Quest 可看任务进度与下游冻结原因。只读，请与完整版 dsh-quest 分开配置。"
   },
   "category": "productivity",
   "tags": [
