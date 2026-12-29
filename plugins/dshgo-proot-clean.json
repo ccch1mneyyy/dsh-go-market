@@ -1,0 +1,26 @@
+{
+  "name": "dshgo-proot-clean",
+  "version": "1.0.0",
+  "title": {
+    "zh": "环境清理",
+    "en": "Proot Clean"
+  },
+  "summary": {
+    "zh": "原生面板并行扫描 proot 环境的大目录缓存（.cache、.npm、Gradle、/tmp 等）并一键清理，工作区垃圾由 AI 经插件扫描代删，删除闸门拦截工作区内相关 rm -rf 命令。",
+    "en": "Scans proot caches (.cache, .npm, Gradle, /tmp) in parallel from a native panel and clears selected ones; workspace junk is scanned and deleted by AI through the plugin, with a delete gate routing related rm -rf commands through it."
+  },
+  "category": "tools",
+  "tags": [
+    "android",
+    "dev"
+  ],
+  "keywords": [
+    "清理",
+    "缓存",
+    "proot",
+    "磁盘",
+    "cleanup"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/xqe-bkflda/dshgo-proot-clean"
+}
