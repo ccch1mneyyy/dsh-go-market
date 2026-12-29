@@ -1,0 +1,29 @@
+{
+  "name": "dsh-obscura-mcp",
+  "version": "1.0.0",
+  "title": {
+    "zh": "Obscura 无头浏览器",
+    "en": "Obscura Headless Browser"
+  },
+  "summary": {
+    "zh": "把 Obscura 无头浏览器接为 MCP 工具：读页、截图、填表、执行 JS、导出 PDF；带 DSH 适配修复，支持 DSH Go（Android ARM64）一键安装。",
+    "en": "Obscura headless browser as MCP tools for DeepSeek Harness: navigation, snapshots, screenshots, forms, JS and PDF, with DSH adaptation fixes and a DSH Go (Android ARM64) installer."
+  },
+  "category": "tools",
+  "tags": [
+    "mcp",
+    "web-search",
+    "android",
+    "desktop"
+  ],
+  "keywords": [
+    "obscura",
+    "browser",
+    "headless",
+    "无头浏览器",
+    "网页抓取",
+    "dsh-go"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/fnan4102-gif/dsh-obscura-mcp"
+}
