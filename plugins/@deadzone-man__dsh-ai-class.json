@@ -1,0 +1,31 @@
+{
+  "name": "@deadzone-man/dsh-ai-class",
+  "version": "0.5.0",
+  "title": {
+    "zh": "AI 课堂",
+    "en": "AI Class"
+  },
+  "summary": {
+    "zh": "DSH Go 手机原生 AI 私人家教插件：导入教材自动建课、课时精讲、原生互动题卡随堂测、错题本间隔复习、试卷库与记忆导图/故事。",
+    "en": "Native AI tutor for DSH Go: turn textbooks into courses, interactive quiz cards, spaced-repetition review, exam papers and memory aids."
+  },
+  "category": "productivity",
+  "tags": [
+    "preset",
+    "import",
+    "android",
+    "research"
+  ],
+  "keywords": [
+    "AI 课堂",
+    "AI Class",
+    "家教",
+    "tutor",
+    "学习",
+    "教材",
+    "错题本",
+    "试卷"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/OmageZero/dsh-ai-class"
+}
