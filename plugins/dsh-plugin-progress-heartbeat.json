@@ -1,0 +1,27 @@
+{
+  "name": "dsh-plugin-progress-heartbeat",
+  "version": "1.10.0",
+  "title": {
+    "zh": "进度汇报",
+    "en": "Progress Reports"
+  },
+  "summary": {
+    "zh": "在长任务运行时生成自然语言进度汇报。独立面板按每次提问整理历史、支持复制单条汇报；任务无变化时汇报间隔自动放缓。",
+    "en": "Natural-language progress reports for long-running tasks. A native panel groups history by question and copies individual reports; the interval slows when the task is unchanged."
+  },
+  "category": "productivity",
+  "tags": [
+    "desktop",
+    "android"
+  ],
+  "keywords": [
+    "进度汇报",
+    "进度心跳",
+    "长任务",
+    "progress",
+    "progress-report",
+    "heartbeat",
+    "status"
+  ],
+  "homepage": "https://github.com/zlhehe/dsh-plugin-progress-heartbeat"
+}
