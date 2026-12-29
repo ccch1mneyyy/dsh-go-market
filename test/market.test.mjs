@@ -20,7 +20,7 @@ import {
   INDEX_URL,
 } from '../scripts/core.mjs';
 import { build, catalogRows } from '../scripts/build.mjs';
-import { checkTarget } from '../scripts/check.mjs';
+import { checkTarget, checkDirectory } from '../scripts/check.mjs';
 import { newer, collectUpdates } from '../scripts/watch.mjs';
 const policy = { officialPackages: [], blockedVersions: {} };
 const entry = (name, version, extra = {}) => ({
@@ -442,6 +442,17 @@ test('checkTarget accepts either a single plugin JSON file or a directory', asyn
     const mismatched = await checkTarget(badPath, opts);
     assert.equal(mismatched.length, 1);
     assert(mismatched[0].report.denials.includes('filename-mismatch'));
+    for (const [file, text] of [['null.json', 'null'], ['bad-name.json', JSON.stringify({ name: 123 })]]) {
+      const invalidDir = await mkdtemp(join(tmpdir(), 'dsh-market-invalid-'));
+      try {
+        await writeFile(join(invalidDir, file), text);
+        const rows = await checkDirectory(invalidDir);
+        assert.equal(rows.length, 1);
+        assert.equal(rows[0].report.status, 'denied');
+      } finally {
+        await rm(invalidDir, { recursive: true, force: true });
+      }
+    }
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
