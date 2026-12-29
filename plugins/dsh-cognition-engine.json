@@ -1,13 +1,13 @@
 {
   "name": "dsh-cognition-engine",
-  "version": "0.16.68",
+  "version": "0.17.0",
   "title": {
     "zh": "认知引擎",
     "en": "Cognition Engine"
   },
   "summary": {
-    "zh": "给 AI 装一个会作废、会记账、会自我纠错的长期记忆：双时态记忆分清「现在为真」和「曾经为真」，准则本把纠错沉淀成每轮都摆到面前的规则，另有资料库、技能库、反思与长任务。零运行时依赖，数据纯本地 JSON/JSONL，不接外部数据库。",
-    "en": "Gives an AI long-term memory that can expire, keep accounts, and correct itself: bitemporal facts separate what is true now from what was true before, and a reviewed playbook turns corrections into rules placed in front of the model every turn. Also includes a source ledger, skill library, reflection, and long-horizon tasks. Zero runtime dependencies; everything is plain local JSON/JSONL with no external database."
+    "zh": "双时态记忆 × 受限 RRSI 自演化：分清「现在为真」和「曾经为真」，让反馈与失败在受限边界内驱动候选、本地留出回放/校准、门控、账本快照与自动回滚；准则本、来源账本、技能库、立场与语感作支撑。零运行时依赖、纯本地 JSON/JSONL；源码级演化只产待审候选补丁，真实校准不足时如实 insufficient，不宣称收益。",
+    "en": "Bitemporal memory × constrained RRSI self-evolution: separates what is true now from what was true before, and lets feedback/failure signals drive candidates, local holdout replay/calibration, gating, ledger/snapshots and automatic rollback within bounded limits. Backed by a reviewed playbook, source ledger, skill library, stance and voice. Zero runtime dependencies; plain local JSON/JSONL. Source-level evolution only proposes review-only patches; real-data calibration stays insufficient until proven — no benefit claims."
   },
   "category": "memory",
   "tags": [
@@ -15,14 +15,14 @@
     "context"
   ],
   "keywords": [
-    "记忆",
-    "长期记忆",
-    "准则本",
     "双时态记忆",
+    "受限 RRSI",
+    "自演化",
+    "准则本",
     "认知引擎",
-    "反思",
     "memory",
-    "playbook"
+    "bitemporal",
+    "RRSI"
   ],
   "screenshots": [],
   "homepage": "https://github.com/1720198650/dsh-cognition-engine"
