@@ -6,8 +6,8 @@
     "en": "OpenCode Quota Rings"
   },
   "summary": {
-    "zh": "在 DSH Go 状态条和 DSH Web/桌面设置页查看 OpenCode Go 的 5 小时、周、月额度余量。",
-    "en": "Shows OpenCode Go 5-hour, weekly, and monthly remaining quota in DSH Go and the DSH Web/desktop settings page."
+    "zh": "在 DSH Go 状态条显示已用百分比；在 DSH Go 圆盘面板和 DSH Web/桌面设置页查看 OpenCode Go 的 5 小时、周、月额度余量。",
+    "en": "Shows used percentages in the DSH Go status strip and remaining OpenCode Go 5-hour, weekly, and monthly quota in the DSH Go dial panel and the DSH Web/desktop settings page."
   },
   "category": "usage",
   "tags": [
