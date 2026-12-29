@@ -1,0 +1,17 @@
+{
+  "name": "dsh-self-memory",
+  "version": "2.0.1",
+  "title": {
+    "zh": "记忆器官",
+    "en": "Memory Organ"
+  },
+  "summary": {
+    "zh": "预算制长期记忆：每轮注入状态卡、长期事实与最近日志，结论可回溯会话原文，被取代的旧事实仍可查",
+    "en": "Budgeted long-term memory: injects a state card, facts and recent journal each turn, checks citations against session logs, keeps superseded facts auditable"
+  },
+  "category": "memory",
+  "tags": ["long-memory", "context"],
+  "keywords": ["记忆", "长期记忆", "memory", "上下文", "出处核验"],
+  "screenshots": [],
+  "homepage": "https://github.com/relaxtons/dsh-memory-organ"
+}

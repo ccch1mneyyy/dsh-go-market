@@ -1,0 +1,16 @@
+{
+  "name": "dsh-policy-brief-draft",
+  "version": "0.2.26",
+  "title": {
+    "zh": "政策简报核对",
+    "en": "Policy Brief Check"
+  },
+  "summary": {
+    "zh": "依据《党政机关公文处理工作条例》核对政策简报要素，仅提示差异，不作出定性结论。",
+    "en": "Checks policy-brief elements against the Regulations on Handling Official Documents of Party and Government Organs, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-policy-brief-draft"
+}
