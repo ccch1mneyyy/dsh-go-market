@@ -1,0 +1,16 @@
+{
+  "name": "dsh-legal-intake",
+  "version": "0.2.15",
+  "title": {
+    "zh": "法务需求受理",
+    "en": "Legal Request Intake"
+  },
+  "summary": {
+    "zh": "从 EML 中提取法务需求，对会话线程去重并导出台账。",
+    "en": "Extracts legal requests from EML, deduplicates conversation threads and exports a ledger."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-legal-intake"
+}

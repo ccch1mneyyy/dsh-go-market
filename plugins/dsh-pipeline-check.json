@@ -1,0 +1,16 @@
+{
+  "name": "dsh-pipeline-check",
+  "version": "0.2.23",
+  "title": {
+    "zh": "项目文件链核对",
+    "en": "Project Pipeline Check"
+  },
+  "summary": {
+    "zh": "给项目经理/内审：核对项目全流程文件链条的环节先后、文件齐备与金额口径是否自洽。",
+    "en": "Checks project document-chain integrity for PMs and internal auditors, including step order, document completeness and amount consistency."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-pipeline-check"
+}

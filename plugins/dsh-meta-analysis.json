@@ -1,0 +1,16 @@
+{
+  "name": "dsh-meta-analysis",
+  "version": "0.1.20",
+  "title": {
+    "zh": "Meta 分析计算",
+    "en": "Meta-Analysis Arithmetic"
+  },
+  "summary": {
+    "zh": "进行效应量换算（OR/RR/d/r/SMD，由 CI 求 SE）、固定效应与 DerSimonian-Laird 随机效应合并，以及 Q/df/p、I2、tau2 等计算。",
+    "en": "Performs effect-size conversions (OR/RR/d/r/SMD, SE from CI), fixed-effect and DerSimonian-Laird random-effects pooling, plus Q/df/p, I2 and tau2 calculations."
+  },
+  "category": "tools",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-meta-analysis"
+}

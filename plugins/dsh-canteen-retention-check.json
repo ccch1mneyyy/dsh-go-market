@@ -1,6 +1,6 @@
 {
   "name": "dsh-canteen-retention-check",
-  "version": "0.2.14",
+  "version": "0.2.15",
   "title": {
     "zh": "食堂留样台账核对",
     "en": "Canteen Retention Check"

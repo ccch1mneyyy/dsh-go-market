@@ -1,6 +1,6 @@
 {
   "name": "dsh-bid-ca-precheck",
-  "version": "0.2.25",
+  "version": "0.2.26",
   "title": {
     "zh": "投标符合性响应台账核对",
     "en": "Bid Compliance Response Check"

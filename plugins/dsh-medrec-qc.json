@@ -1,0 +1,16 @@
+{
+  "name": "dsh-medrec-qc",
+  "version": "0.2.27",
+  "title": {
+    "zh": "病案首页质控",
+    "en": "Medical Record Front Page QC"
+  },
+  "summary": {
+    "zh": "给病案室/质控科：核对住院病案首页的形式要件、逻辑矛盾与主要诊断/编码一致性。",
+    "en": "Checks inpatient medical-record front pages for formal requirements, logical contradictions and principal diagnosis coding consistency."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-medrec-qc"
+}
