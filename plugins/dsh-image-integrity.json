@@ -1,0 +1,16 @@
+{
+  "name": "dsh-image-integrity",
+  "version": "0.1.18",
+  "title": {
+    "zh": "图片完整性检查",
+    "en": "Image Integrity Checks"
+  },
+  "summary": {
+    "zh": "零依赖的 8-bit PNG 解码与基于均值阈值块指纹、NCC 确认的重复/镜像区域检查。",
+    "en": "Zero-dependency 8-bit PNG decoding with mean-threshold block fingerprints and NCC confirmation to find duplicated or mirrored regions."
+  },
+  "category": "tools",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-image-integrity"
+}

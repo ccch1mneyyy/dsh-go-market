@@ -1,0 +1,16 @@
+{
+  "name": "dsh-irb",
+  "version": "0.1.17",
+  "title": {
+    "zh": "伦理审查申请清单",
+    "en": "IRB Ethics Checklist"
+  },
+  "summary": {
+    "zh": "面向 DeepSeek Harness 的伦理审查申请清单：18 项关键词检查，覆盖标题、负责人、研究目的、设计、参与者、招募、知情同意、风险与获益等。",
+    "en": "Ethics-application checklist for DeepSeek Harness with 18 keyword checks covering title, PI, purpose, design, participants, recruitment, consent, risks, benefits and related requirements."
+  },
+  "category": "tools",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-irb"
+}

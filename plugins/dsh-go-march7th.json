@@ -1,13 +1,13 @@
 {
   "name": "dsh-go-march7th",
-  "version": "0.5.5",
+  "version": "0.5.6",
   "title": {
     "zh": "三月七控制台",
     "en": "March7th console"
   },
   "summary": {
-    "zh": "在手机面板里启停《崩坏：星穹铁道》云游戏日常任务，查看运行日志、登录态与介入记录；按钮直接调同一台机器上那套编排的脚本。",
-    "en": "Start, watch and stop Honkai: Star Rail cloud-game routine tasks from the phone panel, and read run logs, login state and incident records; the buttons call the March7th setup's own scripts on the same machine."
+    "zh": "在手机的 DSH Go 环境里运行《崩坏：星穹铁道》云游戏自动化脚本，让三月七小助手自动做日常、清体力、领奖。用面板启动、停止和查看日志，需另装小助手并配置运行环境。",
+    "en": "Run Honkai: Star Rail cloud gaming automation scripts in DSH Go on Android. Automate dailies, spend Trailblaze Power and claim rewards. Start, stop and view logs from the panel. Requires a separate March7thAssistant installation and runtime setup."
   },
   "category": "fun",
   "tags": [

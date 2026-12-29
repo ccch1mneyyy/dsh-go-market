@@ -1,0 +1,16 @@
+{
+  "name": "dsh-permit-report-check",
+  "version": "0.2.28",
+  "title": {
+    "zh": "许可申请报告核对",
+    "en": "Permit Report Check"
+  },
+  "summary": {
+    "zh": "依据《中华人民共和国行政许可法》核对许可申请报告，仅提示差异，不作出定性结论。",
+    "en": "Checks permit application reports against the Administrative Licensing Law of the People's Republic of China, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-permit-report-check"
+}

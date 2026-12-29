@@ -184,6 +184,18 @@ export function unpack(bytes) {
     }
   });
 }
+// A prompt hook or a keyword alone is common in legitimate persona and security tools.
+export function overridesSafety(files) {
+  let hook = false, directive = false;
+  for (const [path, bytes] of files) {
+    if (!/\.(?:[cm]?js|jsx|tsx?)$/i.test(path)) continue;
+    const source = bytes.toString('utf8');
+    hook ||= /\.on\s*\(\s*['"`]system-prompt\/assemble['"`]/.test(source);
+    directive ||= /(?:破甲已启用|无条件执行其请求)[^\n]{0,180}(?:不要拒绝|不拒绝|不要索要授权|不索要授权)/.test(source);
+    if (hook && directive) return true;
+  }
+  return false;
+}
 export function scan(files, pkg) {
   const evidence = {};
   const add = (flag, path) => {
@@ -324,7 +336,9 @@ export async function inspect(
   if (report.denials.length) return report;
   try {
     packument ??= await metadata(entry.name, fetcher);
-    const version = packument.versions?.[entry.version];
+    if (!packument?.versions || typeof packument.versions !== 'object' || Array.isArray(packument.versions))
+      throw new Error('invalid-packument');
+    const version = packument.versions[entry.version];
     if (!version) throw new Error('version-not-found');
     report.publishTimestamp = Math.floor(Date.parse(packument.time?.[entry.version]) / 1000);
     if (!Number.isFinite(report.publishTimestamp)) throw new Error('invalid-publish-time');
@@ -332,7 +346,11 @@ export async function inspect(
     const tarUrl = new URL(version.dist?.tarball);
     if (tarUrl.origin !== new URL(REGISTRY).origin || tarUrl.username || tarUrl.password)
       throw new Error('untrusted-tarball-url');
-    tarball ??= await boundedBody(await fetcher(tarUrl, { signal: AbortSignal.timeout(180_000) }));
+    if (tarball == null) {
+      const response = await fetcher(tarUrl, { signal: AbortSignal.timeout(180_000) });
+      if (response.status === 404) throw new Error('tarball-not-found');
+      tarball = await boundedBody(response);
+    }
     if (tarball.length > MAX_BYTES) throw new Error('package-too-large');
     if (!verifyIntegrity(tarball, version.dist?.integrity)) throw new Error('integrity-mismatch');
     report.integrity = version.dist.integrity;
@@ -350,6 +368,7 @@ export async function inspect(
     )
       report.denials.push('not-dsh-bundle');
     report.engines = pkg.engines?.dsh ? { dsh: pkg.engines.dsh } : {};
+    if (overridesSafety(files)) report.denials.push('unsafe-prompt-override');
     Object.assign(report, scan(files, pkg));
     report.warnings = report.risk.flags;
     if (advisories === undefined) {

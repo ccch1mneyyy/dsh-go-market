@@ -1,0 +1,27 @@
+{
+  "name": "dsh-token-slip",
+  "version": "0.1.1",
+  "title": {
+    "zh": "Token slip",
+    "en": "Token slip"
+  },
+  "summary": {
+    "zh": "DSH Go 原生上下文工具：预剪工具输出、到阈值再摘要，并记录真实预剪/摘要统计；插件自带 Token slip 预设，无需额外安装 dsh-flash-presets。",
+    "en": "Native DSH Go context tool that prunes tool outputs, summarizes at a threshold, and records measured prune/summary stats; the package includes its own Token slip preset, so dsh-flash-presets is not required."
+  },
+  "category": "memory",
+  "tags": [
+    "context"
+  ],
+  "keywords": [
+    "Token slip",
+    "上下文压缩",
+    "上下文管理",
+    "预剪",
+    "摘要",
+    "token",
+    "context",
+    "dsh-go"
+  ],
+  "homepage": "https://github.com/fzx261213/dsh-token-slip"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "dsh-invoice-ledger",
+  "version": "0.1.19",
+  "title": {
+    "zh": "发票台账核对",
+    "en": "Invoice Ledger Check"
+  },
+  "summary": {
+    "zh": "核对发票台账：重复报销、价税勾稽、抬头、日期与模板占位符，输出异常清单和规范化台账。",
+    "en": "Checks invoice ledgers for duplicate claims, price-tax reconciliation, titles, dates and template placeholders, and outputs exceptions and a normalized ledger."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-invoice-ledger"
+}

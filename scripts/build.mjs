@@ -2,9 +2,27 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { checkDirectory } from './check.mjs';
-import { digest, makeIndex } from './core.mjs';
+import { execFileSync } from 'node:child_process';
+import { digest, makeIndex, filename } from './core.mjs';
 import semver from 'semver';
 import { ohosSummary } from './ohos-scan.mjs';
+// Only the trusted base checkout may lose an unrelated, unpublished pin.
+// ci-entry writes the sole PR blob into that checkout without staging it.
+export function catalogRows(rows, workflow, changed = []) {
+  const submission = workflow === 'Check market submission';
+  if (!submission && workflow !== 'Publish market') return rows;
+  const missing = rows.filter(({ report }) => report.status === 'denied' && report.denials.length === 1 &&
+    ['version-not-found', 'tarball-not-found'].includes(report.denials[0]));
+  if (!missing.length) return rows;
+  if (submission && (changed.length !== 1 || !rows.some(({ entry }) => 'plugins/' + filename(entry.name) === changed[0])))
+    throw new Error('cannot-identify-submission');
+  if (missing.length === rows.length || missing.length > Math.max(2, Math.floor(rows.length / 20)))
+    throw new Error('too-many-missing-pins');
+  for (const { entry } of missing) {
+    if (submission && changed[0] === 'plugins/' + filename(entry.name)) throw new Error(`unapproved:${entry.name}`);
+  }
+  return rows.filter((row) => !missing.includes(row));
+}
 export function build(rows, policy, now = new Date().toISOString()) {
   if (!Array.isArray(policy.officialPackages) || !policy.blockedVersions || typeof policy.blockedVersions !== 'object')
     throw new Error('invalid-maintainer-policy');
@@ -49,7 +67,18 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       JSON.stringify({ schema: 1, results: rows.map((r) => r.report) }, null, 2) + '\n',
     );
     const policy = JSON.parse(await readFile('policy.json', 'utf8'));
-    const output = build(rows, policy);
+    const workflow = process.env.GITHUB_ACTIONS === 'true' && !process.argv[2] ? process.env.GITHUB_WORKFLOW : '';
+    const changed = workflow === 'Check market submission'
+      ? execFileSync('git', ['ls-files', '-m', '-o', '-z', '--', 'plugins/'], { encoding: 'utf8' }).split('\0').filter(Boolean)
+      : [];
+    for (const { entry, report } of rows) {
+      if (report.denials.length) console.error(JSON.stringify({ name: entry.name, version: entry.version, denials: report.denials }));
+    }
+    const selected = catalogRows(rows, workflow, changed);
+    const output = build(selected, policy);
+    for (const row of rows) {
+      if (!selected.includes(row)) console.warn(`::warning::Omitting ${row.entry.name}@${row.entry.version}: ${row.report.denials[0]}`);
+    }
     await mkdir('dist', { recursive: true });
     await writeFile('dist/index.json', JSON.stringify(output.index, null, 2) + '\n');
     await writeFile('dist/dsh-go.json', JSON.stringify(output.sidecar, null, 2) + '\n');
@@ -57,7 +86,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       'dist/audit.json',
       JSON.stringify({ schema: 1, results: rows.map((r) => r.report) }, null, 2) + '\n',
     );
-    console.log(`Built ${rows.length} pinned plugins; official format 1 validator passed.`);
+    console.log(`Built ${selected.length} pinned plugins; official format 1 validator passed.`);
   } catch (e) {
     console.error(e.message);
     process.exitCode = 1;
