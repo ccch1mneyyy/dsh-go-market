@@ -1,0 +1,30 @@
+{
+  "name": "dsh-desktop-mobile-remote",
+  "version": "0.2.1",
+  "title": {
+    "zh": "桌面手机连接",
+    "en": "DSH Desktop Mobile Remote"
+  },
+  "summary": {
+    "zh": "为 DSH Desktop 补齐官方远程连接设置页（二维码登录、配对审批、设备管理）和固定 HTTPS 手机入口，并提供远程连接与部署参数的可视化校验表单；复用官方鉴权，不另起 dsh web。公网固定入口需自备 TLS 证书和原始 TCP 隧道，另可选局域网 HTTP 入口或仅局域网模式（无需证书）。",
+    "en": "Brings DSH's official remote-connection panel to DSH Desktop (QR login, pairing approval, device management), a fixed HTTPS mobile entry, and validated forms for remote-connection and deployment settings. Reuses official auth and starts no second dsh web; the fixed public entry requires your own TLS certificate and raw-TCP tunnel, with an optional LAN HTTP entry or certificate-free LAN-only mode."
+  },
+  "category": "communication",
+  "tags": [
+    "remote",
+    "desktop"
+  ],
+  "keywords": [
+    "remote access",
+    "mobile",
+    "https",
+    "pairing",
+    "手机远程",
+    "固定地址"
+  ],
+  "screenshots": [
+    "https://raw.githubusercontent.com/sidleo/dsh-desktop-mobile-remote/main/docs/assets/remote-connection-settings.png",
+    "https://raw.githubusercontent.com/sidleo/dsh-desktop-mobile-remote/main/docs/assets/remote-connection-parameters.png"
+  ],
+  "homepage": "https://github.com/sidleo/dsh-desktop-mobile-remote"
+}
