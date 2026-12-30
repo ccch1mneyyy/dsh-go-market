@@ -1,0 +1,28 @@
+{
+  "name": "dsh-go-minimax-plan",
+  "version": "0.2.0",
+  "title": {
+    "zh": "MiniMax 额度与费用",
+    "en": "MiniMax Plan & Cost"
+  },
+  "summary": {
+    "zh": "DSH Go 手机原生插件：与「插件」同排的紧凑胶囊一键打开双环额度与会话费用弹层，查看 MiniMax Token Plan 周额度与 5 小时窗口，按官方按量单价估算会话与每轮费用（含 MiniMax-M4 与 DeepSeek-Flash 峰谷价），兼容 DSH 0.2/0.3/0.4",
+    "en": "DSH Go native mobile plugin: compact composer capsule opens a dual-ring sheet for MiniMax Token Plan weekly & 5h quota plus per-session/per-turn API-equivalent cost estimates (MiniMax-M4 & DeepSeek-Flash peak/off-peak), compatible with DSH 0.2/0.3/0.4"
+  },
+  "category": "usage",
+  "tags": [
+    "quota",
+    "android"
+  ],
+  "keywords": [
+    "MiniMax",
+    "Token Plan",
+    "周额度",
+    "M4",
+    "DeepSeek-Flash",
+    "余额",
+    "费用"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/TianYin123/dsh-go-minimax-plan"
+}
