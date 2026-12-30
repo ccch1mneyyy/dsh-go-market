@@ -1,17 +1,17 @@
 {
   "name": "dshgo-vmbridge",
-  "version": "1.0.0",
+  "version": "2.0.8",
   "title": {
-    "zh": "虚拟机桥接",
+    "zh": "虚拟机桥",
     "en": "VM Bridge"
   },
   "summary": {
-    "zh": "通过 adb 驱动 AndVM 里的 Android 虚拟机，给 AI 提供读屏、点击输入、root shell、装 APK 和截图等工具。",
-    "en": "Drives an Android VM running inside AndVM over adb, giving the AI tools to read the screen, tap and type, run root shell commands, install APKs and capture screenshots."
+    "zh": "一个插件同时操控手机上的 AndVM Android 虚拟机与 PocketNT Windows 11 虚拟机，57 个 AI 工具 + 统一面板 + 加密局域网观看。",
+    "en": "One plugin controls both AndVM Android VMs and PocketNT Windows 11 VMs on your phone, with 57 AI tools, a unified panel and a key-protected LAN viewer."
   },
   "category": "tools",
   "tags": ["dev", "android"],
-  "keywords": ["adb", "AndVM", "虚拟机", "Android"],
+  "keywords": ["adb", "AndVM", "虚拟机", "Android", "PocketNT", "Windows", "pntview", "虚拟机桥"],
   "screenshots": [],
   "homepage": "https://github.com/xqe-bkflda/dshgo-vmbridge"
 }
