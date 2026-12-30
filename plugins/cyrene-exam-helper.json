@@ -1,0 +1,29 @@
+{
+  "name": "cyrene-exam-helper",
+  "version": "2.0.8",
+  "title": {
+    "zh": "雨椛间答题助手 · 考试刷题",
+    "en": "Yuhuajian Exam Assistant — Quiz & Exam"
+  },
+  "summary": {
+    "zh": "面向 DSH Go（Android）的答题助手：读取当前题面，以通知和面板展示答案，文字题可自动复制；可选本地题库优先，未命中再用当前模型。基于 dsh-go-exam-helper 的独立增强分支，包名、路由与状态目录独立，可与上游共存但不要同时启动。",
+    "en": "An exam assistant for DSH Go on Android: reads the visible question, shows answers in notifications and a panel, and auto-copies text answers. Optional local question banks are checked first, then the current model. An independent enhanced fork of dsh-go-exam-helper with its own package ID, routes and state directory; it can coexist with upstream, but do not run both watchers together."
+  },
+  "category": "productivity",
+  "tags": [
+    "android",
+    "research"
+  ],
+  "keywords": [
+    "雨椛间",
+    "答题助手",
+    "考试刷题",
+    "题库",
+    "简答",
+    "计算题",
+    "exam",
+    "quiz"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/huajiany62-oss/yuhuajian-exam-helper"
+}
