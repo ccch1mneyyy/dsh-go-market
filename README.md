@@ -24,7 +24,15 @@
    # 或 npm run check -- plugins/@someone__dsh-weather.json
    ```
 4. **提交 PR 到 `main`**：每次 PR 仅新增或修改**一个** `plugins/*.json`。升级版本直接修改同一文件的 `version`，不要追加历史版本。
-5. **自动检查与自动合并**：`Check market submission` 在可信 base 上拉取精确 npm tarball 并完成全量校验，通过后自动 squash 合并，无需人工审批。风险特征（如 `network`、`shell`）不会阻止上架，但会如实写入 App 展示。
+5. **先检查，再由维护者批准**：`Check market submission` 在可信 base 上校验精确 npm tarball 和目录。自动检查不证明作者身份。包括机器人升级在内，普通 PR 还必须由市场 CODEOWNER 审核当前改动；新增提交会使过期批准失效。
+
+### 署名和变更授权
+
+- 不收录由模型中转站运营方自行投稿、以推广自家中转服务为主要目的的插件。审核时须同时核实投稿人与运营方的关系及插件实际用途。独立插件接受赞助、展示推广链接，或第三方适配、通用网关和用量工具，不因此拒绝。不能只凭域名或关键词认定。
+
+- 修改已有条目时，请提供原项目的发布记录或维护者授权。维护者应核对原条目指向的上游、npm 发布者、版本及权限变化，不能用本次 PR 提供的新链接证明其自身归属。来源不明或权限异常时暂缓。
+- 第三方分支使用独立 npm 包名，标题写明维护者和分支身份，摘要注明上游及能否共存，主页链接自己的仓库或 npm 包页面。不要冒充原作者，不以“优化版”“官方版”等模糊署名。
+- 常规更新不得替换原包名或降级。确需回滚或移交维护权时，请说明原因并由仓库维护者独立核验。
 
 ### 最小与完整条目示例
 
@@ -108,9 +116,9 @@
 
 PR 合并到 `main` 后需经过以下链路，通常 **10–20 分钟**内可在线上看到：
 
-1. **自动合并（即时）**：`Check market submission` 通过后由 `GITHUB_TOKEN` 自动 squash 合并（GitHub 规定 `GITHUB_TOKEN` 的合并不会直接触发 `push` 工作流）。
-2. **GitHub Pages 发布（≤10 分钟）**：`Publish market` 工作流每 **10 分钟**定时扫描并重新在线构建部署到 GitHub Pages（维护者也可手动 `workflow_dispatch` 立即发布）。
-3. **Worker / CDN 同步（≤10 分钟）**：`dl.chimneys.ai/market/` 与 `go.chimneys.ai/market/` 的定时同步及缓存 TTL 均为 **10 分钟**。
+1. **合并**：在目录检查通过且维护者批准后，满足分支保护的 PR 才能自动 squash。`GITHUB_TOKEN` 的合并不会直接触发 `push` 工作流。
+2. **GitHub Pages 发布（定时任务可能延迟）**：`Publish market` 工作流每 **10 分钟**定时扫描并重新在线构建部署到 GitHub Pages（维护者也可手动 `workflow_dispatch` 立即发布）。
+3. **Worker / CDN 同步**：`dl.chimneys.ai/market/` 与 `go.chimneys.ai/market/` 约每 **10 分钟**同步，另有 CDN 缓存。
 4. **App 本地缓存（下拉刷新立即生效）**：DSH Go 对官方目录默认缓存 **6 小时**（带 ETag 304 协商）；在插件市场页**下拉刷新**即可立即拉取最新目录。
 
 ---
@@ -130,6 +138,8 @@ npm run watch                               # 查询 dist-tags.latest 并检查�
 
 `check` 和 `build` 均可附目录参数（例如 `node scripts/check.mjs candidates`）；`check` 另支持直接传单个 `.json` 文件路径。
 
+仅 GitHub 投稿和发布构建会隔离已撤包的旧条目：npm 包或 tarball 返回 404、或精确版本已不存在时，记录警告和拒绝报告，不写入安装索引或 sidecar。投稿本身缺失、无法确认变更文件、其他检查失败或大面积缺包（超过 2 项且超过目录的 5%，或全部缺失）仍阻断构建。仓库保留原清单，恢复后自动重检；本地 `check` / `build` 仍严格报错。
+
 构建绝不消费提交者提供的扫描结果，始终重新下载 tarball、核对 npm SHA-512（对网络抖动/429/5xx 最多自动重试 2 次；packument 上限 25 MiB）、读取包内实际 `package.json` 与文件，再查询 npm 安全公告；不会执行包内脚本，也不解压到宿主路径。生成器直接调用锁文件固定的 `@deepseek-ai/dsh-plugin-market-index@0.2.1-rc.2` 的 `parseMarketIndex` 校验输出。
 
 ---
@@ -144,6 +154,7 @@ npm run watch                               # 查询 dist-tags.latest 并检查�
 | `schema:*` | 缺必填字段、语言键非小写、分类/标签不在枚举中或超出数量上限 | 对照字段表与 10 分类 / 18 标签表；语言键用 `zh` / `en` 而非 `zh-CN` |
 | `version-not-exact` | `version` 写了 `^1.0.0`、`latest` 或非标准 SemVer | 改为 npm 上的精确版本号（如 `1.0.0`） |
 | `version-not-found` | npm 尚未同步或包为私有包 | 用 `npm view <name>@<version> dist.integrity` 确认已公开发布 |
+| `unsafe-prompt-override` | 包内同时出现系统提示词挂钩与已知强制服从指令特征 | 移除强制覆盖安全或授权边界的指令；误报请提交维护者复核 |
 | `license-not-osi` | `package.json` 缺 `license`、非 OSI 许可或带 exception 表达式 | 使用 MIT / Apache-2.0 等 SPDX OSI 开源协议并重新发包 |
 | `not-dsh-bundle` | 缺少 `dsh.bundle.patch` 或其指向的补丁文件不在 tarball 中 | 检查 `package.json` 的 `dsh.bundle.patch`（字符串或非空有序数组）及 `files` 打包列表 |
 | `package-too-large` | tarball 压缩或展开体积超过 50 MiB，或 packument 超过 25 MiB | 排除无关大文件/构建缓存后重新发包 |
@@ -179,7 +190,7 @@ npm run watch                               # 查询 dist-tags.latest 并检查�
 
 ## 维护与发布架构
 
-- 默认分支 `main` 启用严格分支保护、auto-merge 与 squash，要求来自 GitHub Actions 的 `market/catalog` 状态检查。由于 `GITHUB_TOKEN` 无法读取仓库分支保护规则，`check.yml` 校验仓库允许 auto-merge、PR 目标为 `main` 且 head 未变更；分支保护由仓库设置持续强制执行。
+- 默认分支 `main` 启用严格分支保护、auto-merge 与 squash，要求来自 GitHub Actions 的 `market/catalog` 状态检查和 1 位 CODEOWNER 的批准，最后推送者不能批准自己的改动。由于 `GITHUB_TOKEN` 无法读取仓库分支保护规则，`check.yml` 校验仓库允许 auto-merge、PR 目标为 `main` 且 head 未变更；分支保护由仓库设置持续强制执行。
 - 单条插件 PR 通过 `pull_request_target` 运行可信 base 的代码，按固定 `base...head` SHA 读取唯一常规 JSON blob，绝不 checkout 或执行 PR 代码；涉及脚本/策略/多文件的维护性 PR 不走自动合并，需维护者审查后合并。
 - 每日 `watch.yml` 扫描 `dist-tags.latest`，为通过检查的新版开单文件升级 PR 并 dispatch `check.yml`。
 - 暂未收录的候选及原因见 `candidates/README.md`。

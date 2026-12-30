@@ -1,3 +1,5 @@
+import semver from 'semver';
+
 /** Read the one allowed submission from immutable Git objects, without checking out PR code. */
 const ENTRY_PATH = /^plugins\/(?:@[a-z0-9][a-z0-9._~-]*__)?[a-z0-9][a-z0-9._~-]*\.json$/;
 const SHA = /^[0-9a-f]{40}$/;
@@ -38,6 +40,22 @@ export async function submission(github, { repository, headRepository, base, hea
     throw new Error('Invalid entry blob');
   const bytes = Buffer.from(blob.content, 'base64');
   if (bytes.length !== blob.size || bytes.length > MAX_ENTRY_BYTES) throw new Error('Invalid entry size');
-  JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
+  const decode = (b) => JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(b));
+  const proposed = decode(bytes);
+  // Compare against the pinned base, not the merge base or the submitter's fork.
+  // An old 'added' diff can target a file that is already in main.
+  let previous;
+  try {
+    const { data } = await github.rest.repos.getContent({ ...repository, path: file.filename, ref: base });
+    if (data.type !== 'file' || data.encoding !== 'base64' || data.size > MAX_ENTRY_BYTES)
+      throw new Error('Invalid base entry');
+    previous = decode(Buffer.from(data.content, 'base64'));
+  } catch (error) {
+    if (error.status !== 404 || file.status !== 'added') throw error;
+  }
+  if (previous !== undefined) {
+    if (!previous?.name || proposed?.name !== previous.name) throw new Error('Cannot replace an existing package');
+    if (semver.lt(proposed.version, previous.version)) throw new Error('Downgrade requires maintainer intervention');
+  }
   return { path: file.filename, bytes };
 }

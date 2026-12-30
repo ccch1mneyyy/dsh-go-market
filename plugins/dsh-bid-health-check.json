@@ -1,6 +1,6 @@
 {
   "name": "dsh-bid-health-check",
-  "version": "0.1.15",
+  "version": "0.1.16",
   "title": {
     "zh": "投标响应体检",
     "en": "Bid Response Health Check"

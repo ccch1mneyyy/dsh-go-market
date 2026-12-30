@@ -1,6 +1,6 @@
 {
   "name": "dsh-contract-renewal",
-  "version": "0.2.12",
+  "version": "0.2.13",
   "title": {
     "zh": "合同到期登记",
     "en": "Contract Renewal Register"
