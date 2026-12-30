@@ -1,0 +1,28 @@
+{
+  "name": "dsh-plugin-mobile-sidebar-swipe",
+  "version": "0.1.0",
+  "title": {
+    "zh": "手机窄屏侧栏滑动",
+    "en": "Mobile Sidebar Swipe"
+  },
+  "summary": {
+    "zh": "手机窄屏上左右横滑开合 DSH 网页版左右侧栏，仅视口宽度小于 768px 时生效",
+    "en": "Swipe horizontally on narrow screens to open and close the DSH web sidebars; active below 768px"
+  },
+  "category": "productivity",
+  "tags": [
+    "desktop"
+  ],
+  "keywords": [
+    "侧栏",
+    "手势",
+    "滑动",
+    "sidebar",
+    "swipe",
+    "mobile"
+  ],
+  "screenshots": [
+    "https://raw.githubusercontent.com/Mr-cjf/dsh-plugin-mobile-sidebar-swipe/main/artifacts/mobile-left-open.png"
+  ],
+  "homepage": "https://github.com/Mr-cjf/dsh-plugin-mobile-sidebar-swipe"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "dsh-paper-doc-adapter",
+  "version": "0.2.24",
+  "title": {
+    "zh": "试卷结构核对",
+    "en": "Exam Paper Structure Check"
+  },
+  "summary": {
+    "zh": "按题型、答案、分值与标识核对试卷结构自洽，仅提示差异，不作出定性结论。",
+    "en": "Checks exam-paper structure for self-consistency across question types, answers, scores and identifiers, reporting differences only."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-paper-doc-adapter"
+}

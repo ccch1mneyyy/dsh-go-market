@@ -1,0 +1,16 @@
+{
+  "name": "dsh-labor-contract",
+  "version": "0.2.14",
+  "title": {
+    "zh": "劳动合同核对",
+    "en": "Labor Contract Check"
+  },
+  "summary": {
+    "zh": "审查劳动合同必备条款、试用期上限与试用期工资比例，并支持批量核对。",
+    "en": "Reviews labor contracts for required clauses, probation limits and probation pay ratios, with batch checking support."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-labor-contract"
+}

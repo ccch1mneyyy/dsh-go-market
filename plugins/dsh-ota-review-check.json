@@ -1,0 +1,16 @@
+{
+  "name": "dsh-ota-review-check",
+  "version": "0.2.26",
+  "title": {
+    "zh": "OTA 点评回复核对",
+    "en": "OTA Review Reply Check"
+  },
+  "summary": {
+    "zh": "给酒店运营/客服主管：核对 OTA 点评回复的时限、问题分类与整改状态是否闭环。",
+    "en": "Checks OTA guest-review replies for response timing, issue classification and closed-loop remediation status."
+  },
+  "category": "productivity",
+  "tags": [],
+  "screenshots": [],
+  "homepage": "https://github.com/PerryLink/dsh-ota-review-check"
+}
