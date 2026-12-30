@@ -1,13 +1,13 @@
 {
   "name": "dsh-go-usage-meter",
-  "version": "0.23.9",
+  "version": "0.24.1",
   "title": {
     "zh": "模型用量",
     "en": "Usage meter"
   },
   "summary": {
-    "zh": "在输入框胶囊和原生面板里查看各供应商的余额、token 用量与花费：内置 DeepSeek、豆包、WorkBuddy、Trae，也可添加 OpenRouter、硅基流动、火山方舟、月之暗面、智谱或自定义余额接口；花费由本地账本按内置官方价目表（含峰谷价与汇率）折算，钱与积分的账分开记。",
-    "en": "Provider balances, token usage and spend in the composer strip and a native panel. Built in for DeepSeek, Doubao, WorkBuddy and Trae; add OpenRouter, SiliconFlow, Volcengine Ark, Moonshot, Zhipu or a custom balance endpoint. Spend is computed locally from a ledger using a built-in official price table with peak/off-peak rates and a configurable FX rate, keeping money and credits separate."
+    "zh": "显示宿主侧接入的供应商（API）的余额和花费，桥接插件的余额与花费也可显示与记录：钱、积分、token 综合记账，按供应商、按模型统计花费，环状图看占比、柱状图看每日走势，近 7 日/按月/全部可切换。也可自己接入自定义余额接口。",
+    "en": "Balances and spend for providers connected on the host side (API), with bridge-plugin balances and spend shown and recorded too: money, credits and tokens in one ledger, spend broken down by provider and by model, donut chart for share and bar chart for daily trend, switchable between last 7 days, monthly and all time. Custom balance endpoints can be added too."
   },
   "category": "usage",
   "tags": [
@@ -22,9 +22,8 @@
     "硅基流动"
   ],
   "screenshots": [
-    "https://raw.githubusercontent.com/YOUNG-FELIX/dsh-go-market/assets/docs/usage-meter/composer-strip.jpg",
-    "https://raw.githubusercontent.com/YOUNG-FELIX/dsh-go-market/assets/docs/usage-meter/usage-panel.jpg",
-    "https://raw.githubusercontent.com/YOUNG-FELIX/dsh-go-market/assets/docs/usage-meter/spend-donut.jpg",
-    "https://raw.githubusercontent.com/YOUNG-FELIX/dsh-go-market/assets/docs/usage-meter/spend-bars.jpg"
+    "https://raw.githubusercontent.com/YOUNG-FELIX/dsh-go-usage-meter/main/docs/usage-overview.png",
+    "https://raw.githubusercontent.com/YOUNG-FELIX/dsh-go-usage-meter/main/docs/usage-stats.jpg",
+    "https://raw.githubusercontent.com/YOUNG-FELIX/dsh-go-usage-meter/main/docs/usage-provider.jpg"
   ]
 }
