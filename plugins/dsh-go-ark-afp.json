@@ -1,0 +1,26 @@
+{
+  "name": "dsh-go-ark-afp",
+  "version": "0.2.0",
+  "title": {
+    "zh": "方舟 Agent Plan 用量",
+    "en": "Ark Agent Plan Usage"
+  },
+  "summary": {
+    "zh": "在 dsh-go 状态条和原生面板查看火山方舟 Agent Plan 的 AFP 额度、5 小时/周/月进度与模型 Token/图片调用量，支持面板内扫码或链接登录。",
+    "en": "Show Volcengine Ark Agent Plan AFP quota, 5-hour/weekly/monthly progress, and per-model token/image usage in a dsh-go status strip and native panel, with in-panel QR or link sign-in."
+  },
+  "category": "usage",
+  "tags": [
+    "quota"
+  ],
+  "keywords": [
+    "火山方舟",
+    "Agent Plan",
+    "AFP",
+    "Agent 燃料值",
+    "Token 用量",
+    "Ark"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/wangxinkai911-sys/dsh-go-ark-afp"
+}
