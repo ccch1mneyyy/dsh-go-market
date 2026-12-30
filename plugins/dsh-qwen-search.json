@@ -1,0 +1,29 @@
+{
+  "name": "dsh-qwen-search",
+  "version": "0.8.9",
+  "title": {
+    "zh": "Qwen 联网搜索",
+    "en": "Qwen Web Search"
+  },
+  "summary": {
+    "zh": "WorkBuddy 优先的联网搜索路由：支持电脑端 dsh-connect-workbuddy-search 和手机 DSH Go 的 dsh-go-workbuddy-search 等 WorkBuddy 搜索提供方，并优先使用它们和其他 WorkBuddy 插件保存的只读账号，没有时才使用本插件自己登录的账号；电脑端和手机都会在启动后及运行中自动把被 WorkBuddy 接管的 web.searchProvider 切回本插件路由；支持网页抓取、DSH Go 原生面板和两端最近一次搜索路由诊断。",
+    "en": "WorkBuddy-first web search router for DSH: recognizes WorkBuddy search providers including dsh-connect-workbuddy-search on desktop and dsh-go-workbuddy-search on DSH Go, prefers them and read-only accounts saved by other WorkBuddy plugins, and uses accounts signed in through this plugin only as a fallback; automatically restores its own router when a WorkBuddy plugin takes over web.searchProvider on desktop and DSH Go (startup and periodic checks); includes web page fetch, a DSH Go native panel, and last-search-route diagnostics on both desktop and DSH Go."
+  },
+  "category": "search",
+  "tags": [
+    "web-search",
+    "android"
+  ],
+  "keywords": [
+    "千问",
+    "Qwen",
+    "联网搜索",
+    "WorkBuddy",
+    "web search",
+    "token plan",
+    "fallback",
+    "账号登录"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/WalkerFrame/dsh-qwen-search"
+}
