@@ -1,0 +1,13 @@
+{
+  "name": "dsh-pet",
+  "version": "0.4.14-no-anim",
+  "title": { "zh": "DSH 桌宠", "en": "Desktop Pet" },
+  "summary": {
+    "zh": "在 DSH 里养一只会在桌面上活动的蓝色大肥鱼：陪你聊天、记住对话、提醒待办、查询余额，缺动画时可在设置页一键补齐。",
+    "en": "A blue fish desktop pet in DSH: chat, memory, todo reminders, balance checks, and one-click download of missing animations."
+  },
+  "category": "fun",
+  "tags": ["desktop", "voice"],
+  "keywords": ["桌宠", "桌面宠物", "宠物", "pet", "desktop-pet", "todo", "balance", "voice"],
+  "homepage": "https://github.com/PC2005-cloud/dsh-pet"
+}
