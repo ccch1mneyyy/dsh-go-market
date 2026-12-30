@@ -1,13 +1,13 @@
 {
   "name": "dsh-free-balance-display",
-  "version": "0.1.1",
+  "version": "0.1.3",
   "title": {
     "zh": "渠道余额",
     "en": "Channel balance"
   },
   "summary": {
-    "zh": "在 dsh-go 输入框上方加「余额」胶囊：一页看 Our Free Model 各渠道、DeepSeek 账号与 API Key 的余额，并支持一键签到领积分。",
-    "en": "A Balance capsule above the dsh-go composer: see Our Free Model channel balances, DeepSeek account and API key balances in one panel, with one-tap daily check-in."
+    "zh": "在 dsh-go 输入框上方加「余额」胶囊：一页看 Our Free Model 各渠道、千问办公额度、DeepSeek 账号与 API Key 的余额，并支持一键签到领积分。",
+    "en": "A Balance capsule above the dsh-go composer: see Our Free Model channel balances, QwenWork account quota, and DeepSeek account / API key balances in one panel, with one-tap daily check-in."
   },
   "category": "usage",
   "tags": [
@@ -19,6 +19,8 @@
     "签到",
     "积分",
     "渠道余额",
+    "千问办公",
+    "qwenwork",
     "balance",
     "checkin"
   ],
