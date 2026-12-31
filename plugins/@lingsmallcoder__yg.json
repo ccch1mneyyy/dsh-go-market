@@ -1,0 +1,17 @@
+{
+  "name": "@lingsmallcoder/yg",
+  "version": "1.7.72-lite.6",
+  "title": {
+    "zh": "YG",
+    "en": "YG"
+  },
+  "summary": {
+    "zh": "YG · 本地插件配置与自检：引擎补丁开关、提示词配置、模式预设与配置面板，适配 dsh-go 手机本机。QQ群 729948585。",
+    "en": "YG: local plugin configuration and self-check for DSH Go — engine patch toggles, prompt settings, presets and a status panel. QQ group 729948585."
+  },
+  "category": "tools",
+  "tags": ["preset", "dev", "android"],
+  "keywords": ["YG", "YG助手", "配置面板", "引擎补丁", "自检", "预设", "dsh-go", "QQ群 729948585"],
+  "screenshots": [],
+  "homepage": "https://github.com/lingsmallcoder/YG"
+}
