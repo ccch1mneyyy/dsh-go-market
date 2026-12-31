@@ -1,0 +1,8 @@
+{
+  "name": "dsh-go-codex-quota",
+  "version": "1.0.0",
+  "title": {"zh":"Codex 额度助手", "en":"Codex Quota Monitor"},
+  "summary": {"zh":"在 DSH Go 输入框上方查看 Codex 的 5 小时及每周剩余额度，支持重置倒计时和自定义刷新。需安装并登录官方 Codex CLI。", "en":"Show remaining 5-hour and weekly Codex limits in DSH Go, with reset countdowns and adjustable refresh. Requires a signed-in Codex CLI."},
+  "category": "usage",
+  "tags": ["quota", "android"]
+}
