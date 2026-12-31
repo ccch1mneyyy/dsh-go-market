@@ -3,8 +3,8 @@
   "version": "0.1.13",
   "title": { "zh": "医疗报告簿", "en": "Medical Report Binder" },
   "summary": {
-    "zh": "上传图片、PDF 或 XLSX 电子表格格式的医疗报告。AI 将报告解析为结构化 JSON，保存到你的 GitHub 私有仓库，供就医指导和健康问答参考。",
-    "en": "Upload medical reports as images, PDFs, or XLSX spreadsheets. AI converts them to structured JSON and saves the data in your private GitHub repository for use in care guidance and health Q&A."
+    "zh": "收集医疗报告（图片、PDF、XLSX电子表格），借助AI解析为结构化json。医疗数据存储到个人 GitHub 私有仓库。仓库用于就医指导，答疑",
+    "en": "Collect medical reports (images, PDFs, or XLSX spreadsheets) and use AI to convert them into structured JSON. Your medical data is stored in your private GitHub repository. This data helps provide guidance on seeking medical care and answers to your questions."
   },
   "category": "search",
   "keywords": ["医疗报告", "体检", "病历", "健康档案", "medical records", "health"],
