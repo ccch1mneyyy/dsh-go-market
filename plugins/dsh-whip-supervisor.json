@@ -1,0 +1,24 @@
+{
+  "name": "dsh-whip-supervisor",
+  "version": "0.4.0",
+  "title": {
+    "zh": "监工鞭策",
+    "en": "Whip Supervisor"
+  },
+  "summary": {
+    "zh": "监工插件：纠正静默工具调用、敷衍回复与死循环，收尾前核对目标和验收条件并跟踪委派任务；可选 0-token 纯本地规则模式（不调用监督 LLM）。",
+    "en": "Runtime supervisor that corrects silent tool loops, filler replies and doom loops, checks goals and acceptance criteria before a turn ends, and tracks delegated work; optional 0-token local-rule mode runs without calling a supervisor LLM."
+  },
+  "category": "productivity",
+  "keywords": [
+    "supervisor",
+    "nudge",
+    "doom-loop",
+    "guardrail",
+    "监工",
+    "催促",
+    "verification"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/caseclose/dsh-whip-supervisor"
+}
