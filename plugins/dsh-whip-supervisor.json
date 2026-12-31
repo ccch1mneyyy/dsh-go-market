@@ -1,13 +1,13 @@
 {
   "name": "dsh-whip-supervisor",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "title": {
     "zh": "监工鞭策",
     "en": "Whip Supervisor"
   },
   "summary": {
-    "zh": "独立监工模型在主模型静默调用工具、用敷衍短句应付、陷入死循环，或在未解决的工具报错后收尾时，注入上下文相关的中英双语 notice。",
-    "en": "A separate supervisor model injects context-aware bilingual notices when the main model silently loops on tools, uses filler phrases, repeats a doom loop, or ends a turn on an unresolved tool error."
+    "zh": "监工插件：纠正静默工具调用、敷衍回复与死循环，收尾前核对目标和验收条件并跟踪委派任务；可选 0-token 纯本地规则模式（不调用监督 LLM）。",
+    "en": "Runtime supervisor that corrects silent tool loops, filler replies and doom loops, checks goals and acceptance criteria before a turn ends, and tracks delegated work; optional 0-token local-rule mode runs without calling a supervisor LLM."
   },
   "category": "productivity",
   "keywords": [
