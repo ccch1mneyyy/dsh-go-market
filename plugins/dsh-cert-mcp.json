@@ -1,6 +1,6 @@
 {
   "name": "dsh-cert-mcp",
-  "version": "0.2.24",
+  "version": "0.2.25",
   "title": {
     "zh": "插件认证 MCP",
     "en": "Plugin certification MCP"

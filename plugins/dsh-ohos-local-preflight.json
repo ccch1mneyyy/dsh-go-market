@@ -1,0 +1,12 @@
+{
+  "name": "dsh-ohos-local-preflight",
+  "version": "0.1.2",
+  "title": {"zh": "鸿蒙本机预检", "en": "HarmonyOS local preflight"},
+  "summary": {
+    "zh": "适用于 DSH Go 2.3.0，检查本机运行环境、目录权限和星枢网关。仅访问本机回环地址，不读取账号凭据，不控制屏幕。",
+    "en": "Check DSH Go 2.3.0 host modules, directory permissions and the StarPivot gateway over loopback. No account access or screen control."
+  },
+  "category": "tools",
+  "tags": ["dev"],
+  "keywords": ["鸿蒙", "星枢", "StarPivot", "HarmonyOS", "preflight"]
+}
