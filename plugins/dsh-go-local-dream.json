@@ -1,0 +1,17 @@
+{
+  "name": "dsh-go-local-dream",
+  "version": "1.4.6",
+  "title": {
+    "zh": "Local Dream 生图",
+    "en": "Local Dream"
+  },
+  "summary": {
+    "zh": "调用 Local Dream 的原生 /generate 接口，在手机上本地生图；提供原生参数面板、图生图、局部重绘、实时进度与内存监控。",
+    "en": "Generate images on-device with Local Dream's native /generate API, including a native parameter panel, img2img, inpainting, live progress and memory monitoring."
+  },
+  "category": "media",
+  "tags": ["image", "android"],
+  "keywords": ["Local Dream", "本地生图", "Stable Diffusion", "图生图", "局部重绘", "SDXL"],
+  "screenshots": [],
+  "homepage": "https://github.com/hhhy3/dsh-go-local-dream"
+}

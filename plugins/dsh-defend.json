@@ -1,6 +1,6 @@
 {
   "name": "dsh-defend",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "title": {
     "zh": "注入防御",
     "en": "Injection Defense"

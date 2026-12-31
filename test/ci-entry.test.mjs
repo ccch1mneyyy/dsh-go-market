@@ -15,6 +15,7 @@ const input = {
 function fixture() {
   const calls = [];
   const data = {
+    previous: JSON.parse(JSON_TEXT),
     comparison: { files: [{ filename: PATH, status: 'modified', sha: BLOB }] },
     commit: { sha: HEAD, tree: { sha: ROOT } },
     root: { truncated: false, tree: [{ path: 'plugins', type: 'tree', mode: '040000', sha: DIRECTORY }] },
@@ -24,7 +25,12 @@ function fixture() {
   const result = (name, args, value) => { calls.push({ name, args }); return { data: value }; };
   const github = { rest: {
     pulls: { listFiles: () => { throw new Error('Must not read a moving PR diff'); } },
-    repos: { compareCommitsWithBasehead: async (args) => {
+    repos: { getContent: async (args) => {
+      assert.deepEqual(args, { ...input.repository, path: PATH, ref: BASE });
+      if (!data.previous) throw Object.assign(new Error('not found'), { status: 404 });
+      const content = Buffer.from(JSON.stringify(data.previous));
+      return result('base', args, { type: 'file', encoding: 'base64', size: content.length, content: content.toString('base64') });
+    }, compareCommitsWithBasehead: async (args) => {
       assert.deepEqual(args, { ...input.repository, basehead: `${BASE}...${HEAD}`, per_page: 1, page: 1 });
       return result('compare', args, data.comparison);
     } },
@@ -56,8 +62,30 @@ test('submission reads a regular JSON blob from pinned base/head and the head tr
     const entry = await submission(f.github, input);
     assert.equal(entry.path, PATH);
     assert.equal(entry.bytes.toString(), JSON_TEXT);
-    assert.deepEqual(f.calls.map((call) => call.name), ['compare', 'commit', 'tree', 'tree', 'blob']);
+    assert.deepEqual(f.calls.map((call) => call.name), ['compare', 'commit', 'tree', 'tree', 'blob', 'base']);
   }
+});
+
+test('submission rejects package replacement and downgrade against the pinned base', async () => {
+  for (const status of ['added', 'modified']) {
+    const f = fixture();
+    f.data.comparison.files[0].status = status;
+    f.data.previous = { name: 'other', version: '0.1.0' };
+    await assert.rejects(submission(f.github, input), /replace an existing package/);
+    f.data.previous = { name: '@scope/plugin', version: '1.0.1' };
+    await assert.rejects(submission(f.github, input), /Downgrade/);
+    f.data.previous.version = '1.0.0-rc.1';
+    assert.equal((await submission(f.github, input)).path, PATH);
+  }
+});
+test('only a new file may lack a base entry; API errors never authorize a change', async () => {
+  const f = fixture();
+  f.data.previous = null;
+  await assert.rejects(submission(f.github, input), /not found/);
+  f.data.comparison.files[0].status = 'added';
+  assert.equal((await submission(f.github, input)).path, PATH);
+  f.github.rest.repos.getContent = async () => { throw Object.assign(new Error('forbidden'), { status: 403 }); };
+  await assert.rejects(submission(f.github, input), /forbidden/);
 });
 
 test('a live ref moving away and back cannot replace the captured revision or its file list', async () => {
