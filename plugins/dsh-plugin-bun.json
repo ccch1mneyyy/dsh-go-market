@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-bun",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "title": {
     "zh": "Bun 运行时",
     "en": "Bun runtime"
