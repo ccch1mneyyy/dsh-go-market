@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-bun",
-  "version": "0.5.2",
+  "version": "0.6.0",
   "title": {
     "zh": "Bun 运行时",
     "en": "Bun runtime"
@@ -25,6 +25,11 @@
     "typescript",
     "bun install"
   ],
-  "screenshots": [],
+  "screenshots": [
+    "https://raw.githubusercontent.com/wdwy045131451/dsh-plugin-bun/main/assets/screenshots/panel-zh.png",
+    "https://raw.githubusercontent.com/wdwy045131451/dsh-plugin-bun/main/assets/screenshots/panel-upgrade-zh.png",
+    "https://raw.githubusercontent.com/wdwy045131451/dsh-plugin-bun/main/assets/screenshots/pill-zh.png",
+    "https://raw.githubusercontent.com/wdwy045131451/dsh-plugin-bun/main/assets/screenshots/panel-en.png"
+  ],
   "homepage": "https://github.com/wdwy045131451/dsh-plugin-bun"
 }
