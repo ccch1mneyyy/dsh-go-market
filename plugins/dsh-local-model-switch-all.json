@@ -1,13 +1,13 @@
 {
   "name": "dsh-local-model-switch-all",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "title": {
     "zh": "统一模型",
     "en": "Unified model"
   },
   "summary": {
-    "zh": "在 dsh-go 面板里选一个模型，让所有对话统一使用它：设为默认模型，可选切换已归档对话与所有正在运行的对话，还能选思考等级。",
-    "en": "Pick one model in the dsh-go panel and make every conversation use it: sets the default model, optionally switches archived chats and all running chats, with thinking-level selection."
+    "zh": "在 dsh-go 面板里选一个模型，让所有对话统一使用它：设为默认模型，可选切换已归档对话与所有对话（运行中立即切换，未打开的打开时切换），还能选思考等级。",
+    "en": "Pick one model in the dsh-go panel and make every conversation use it: sets the default model, optionally switches archived chats and all chats (running ones immediately, idle ones when opened), with thinking-level selection."
   },
   "category": "models",
   "tags": [
