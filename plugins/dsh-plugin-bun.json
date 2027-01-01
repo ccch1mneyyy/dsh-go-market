@@ -1,0 +1,30 @@
+{
+  "name": "dsh-plugin-bun",
+  "version": "0.4.0",
+  "title": {
+    "zh": "Bun 运行时",
+    "en": "Bun runtime"
+  },
+  "summary": {
+    "zh": "在 dsh-go 手机 App 与 DSH 网页 / 桌面端检测、安装并使用 Bun 运行时：手机端有常驻状态条与面板，网页端有输入框胶囊与会话面板分区；两端共用同一份检测 / 安装逻辑和文案，面板可一键安装 Bun，并复制 bun run、bun install、bun test、bunx、bun build --compile、bun upgrade 等常用命令。",
+    "en": "Detect, install and use the Bun runtime in the dsh-go phone app and the DSH web or desktop client: a status strip and panel on the phone, a composer pill and session-panel section on the web, both driven by one shared detection / installation core and one string bundle; the panel installs Bun on one tap and copies common commands such as bun run, bun install, bun test, bunx, bun build --compile and bun upgrade."
+  },
+  "category": "tools",
+  "tags": [
+    "dev",
+    "android",
+    "desktop"
+  ],
+  "keywords": [
+    "bun",
+    "运行时",
+    "runtime",
+    "安装",
+    "install",
+    "javascript",
+    "typescript",
+    "bun install"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/wdwy045131451/dsh-plugin-bun"
+}
