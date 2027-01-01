@@ -2,12 +2,12 @@
   "name": "dsh-go-workbuddy-optimize",
   "version": "1.9.26",
   "title": {
-    "zh": "WorkBuddy（ZFT1145 共存版）",
-    "en": "WorkBuddy (ZFT1145 side-by-side fork)"
+    "zh": "WorkBuddy（ZFT1145 共存版，已停止维护）",
+    "en": "WorkBuddy (ZFT1145 side-by-side fork, discontinued)"
   },
   "summary": {
-    "zh": "ZFT1145 维护的第三方分支，基于 aploses 的原版 dsh-go-workbuddy，可与原版同时安装。去掉输入框上方的 WB 登录胶囊，登录/加账号从积分面板进入；积分状态条轮播「WorkBuddy 剩余 N 积分」与「今日消耗 N 积分」，今日消耗合并本机账本、账号池开启时顶部剩余积分、状态条与今日消耗都按池内成员合并（失效成员自动清理）；保留「积分」「自动任务」「模型」三个面板、国内/国际双区切换与账号池。使用独立的 provider、路由、工具、桥端口与状态文件，也可单独使用。",
-    "en": "Third-party fork of aploses/dsh-go-workbuddy maintained by ZFT1145 for the dsh-go native UI. Removes the WB sign-in capsule above the composer (sign-in/accounts move into the credits panel) and rotates the status strip between WorkBuddy credits left and credits spent today. Today’s spend merges the local usage ledgers, and when the account pool is enabled the top remaining-credits figure, the status strip and today’s spend are all summed across pool members (stale members are pruned automatically). Keeps the Credits, Automation and Models panels, CN/Global regions and account pools. Can be installed alongside the original dsh-go-workbuddy (separate providers, routes, tools, bridge port and state files) or on its own."
+    "zh": "已停止维护：本分支修复的问题和新增的功能，最新版原版 dsh-go-workbuddy（2.1.0）同样拥有，建议直接安装原版 dsh-go-workbuddy。本条目仅保留给已在用的用户参考。原为 ZFT1145 维护的第三方分支，基于 aploses 的原版 dsh-go-workbuddy，可与原版同时安装。",
+    "en": "Discontinued: the fixes and features of this fork are also available in the latest original dsh-go-workbuddy (2.1.0); please install the original dsh-go-workbuddy instead. This entry is kept for reference only. Formerly a third-party fork of aploses/dsh-go-workbuddy maintained by ZFT1145 that could be installed alongside the original."
   },
   "category": "models",
   "tags": [
@@ -21,7 +21,9 @@
     "积分",
     "今日消耗",
     "号池合并",
-    "签到"
+    "签到",
+    "已停止维护",
+    "deprecated"
   ],
   "screenshots": [],
   "homepage": "https://www.npmjs.com/package/dsh-go-workbuddy-optimize"
