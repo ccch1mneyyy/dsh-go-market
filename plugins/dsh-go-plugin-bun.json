@@ -1,0 +1,29 @@
+{
+  "name": "dsh-go-plugin-bun",
+  "version": "0.1.1",
+  "title": {
+    "zh": "Bun 运行时",
+    "en": "Bun runtime"
+  },
+  "summary": {
+    "zh": "在 DSH Go 里检测、安装并使用 Bun 运行时：状态条实时显示 Bun 版本与运行状态，面板可一键把 Bun 装进 App 自带的 Ubuntu，并复制 bun run、bun install、bun test、bunx、bun build --compile、bun upgrade 等常用命令，还能复制 Termux 的安装命令或把安装任务交给助手执行。",
+    "en": "Detect, install and use the Bun runtime in DSH Go: a status strip shows the Bun version and state, and a panel installs Bun into the app's Ubuntu with one tap, copies common commands such as bun run, bun install, bun test, bunx, bun build --compile and bun upgrade, and can copy the Termux setup command or hand the install to the assistant."
+  },
+  "category": "tools",
+  "tags": [
+    "dev",
+    "android"
+  ],
+  "keywords": [
+    "bun",
+    "运行时",
+    "runtime",
+    "安装",
+    "install",
+    "javascript",
+    "typescript",
+    "bun install"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/wdwy045131451/dsh-go-plugin-bun"
+}
