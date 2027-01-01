@@ -1,0 +1,17 @@
+{
+  "name": "dsh-go-search",
+  "version": "0.2.0",
+  "title": {
+    "zh": "联网搜索（aploses 分支：dsh-free-search + dsh-go 原生适配）",
+    "en": "Web Search (aploses fork: dsh-free-search + dsh-go native adapter)"
+  },
+  "summary": {
+    "zh": "aploses 维护的 dsh-free-search 独立分支，合并了上游 1.8.6 完整源码并加入 dsh-go 原生状态条与联网搜索面板（提供方切换、首选引擎快速切换、抓取方式与冷却状态）。上游为暮迟 (DDDMUC) 的 dsh-free-search（MITNC-1.0），本包沿用相同许可并保留版权与第三方声明；自带搜索提供方与工具，不依赖单独安装 dsh-free-search，建议与 dsh-free-search 二选一安装以避免搜索提供方重复注册。",
+    "en": "Maintained by aploses as an independent fork of dsh-free-search, bundling the complete upstream 1.8.6 source plus a native dsh-go status strip and Web Search panel (provider switch, preferred engine quick switch, fetch provider and cooldown status). Upstream is dsh-free-search by DDDMUC (MITNC-1.0); this fork keeps the same license and third-party notices. It includes the search provider and tools with no separate dsh-free-search dependency; install either this package or dsh-free-search, not both, to avoid duplicate provider registration."
+  },
+  "category": "search",
+  "tags": ["web-search", "android"],
+  "keywords": ["联网搜索", "免费搜索", "dsh-free-search", "dsh-go", "引擎切换"],
+  "screenshots": [],
+  "homepage": "https://github.com/aploses/dsh-go-search"
+}
