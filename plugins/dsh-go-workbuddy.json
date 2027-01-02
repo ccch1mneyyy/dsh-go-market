@@ -1,13 +1,13 @@
 {
   "name": "dsh-go-workbuddy",
-  "version": "2.0.4",
+  "version": "2.1.3",
   "title": {
     "zh": "WorkBuddy",
     "en": "WorkBuddy"
   },
   "summary": {
-    "zh": "WorkBuddy 手机原生插件：积分胶囊、登录胶囊，以及「积分」「自动任务」「模型」三个面板，一个包自包含，网页设置卡与手机面板共用 regions.* 配置。支持国内/国际双区切换并记住选择，账号与账号池按区独立。本插件为原版，已收录各类衍生版的全部实用功能：状态条每 5 秒轮播「WorkBuddy 剩余 N 积分」与「今日消耗 N 积分」；账号池开启时顶部剩余积分、状态条与今日消耗均按池内成员合并，失效成员自动清理、空池自动补入本区账号；自动任务/模型面板切区自动刷新，模型与切号立即响应、后台写入；删除全部扁平镜像字段，修复网页设置卡保存失败与配置 revision 冲突，regions.* 成为唯一真相；与衍生版共用 workbuddy-vault 时带跨进程刷新锁；OpenCode / Claude Code 等第三方 agent 通过本地桥跟随面板切号与账号池轮换。",
-    "en": "WorkBuddy native plugin for dsh-go: credits pill, sign-in pill, and Credits / Automation / Models panels; one self-contained package with shared regions.* config. CN/Global switching is remembered with independent accounts and pools. This is the original package and includes every useful feature from community forks: rotating status strip (credits left / today spend), pool-wide totals with stale-member pruning and auto-fill, instant region/model/account switching, flat mirror fields removed and revision conflicts fixed, cross-process vault refresh lock, and local-bridge account sync for OpenCode / Claude Code and other agents."
+    "zh": "WorkBuddy 手机原生插件（原创正版，作者 aploses）：积分胶囊、登录胶囊，以及「积分」「自动任务」「模型」三个面板，一个包自包含，网页设置卡与手机面板共用 regions.* 配置。支持国内/国际双区切换并记住选择，账号与账号池按区独立。2.0.0 收录市面上各类改版的全部实用功能：状态条每 5 秒轮播「WorkBuddy 剩余 N 积分」与「今日消耗 N 积分」；账号池开启时顶部剩余积分、状态条与今日消耗均按池内成员合并，失效成员自动清理、空池自动补入本区账号；自动任务/模型面板切区自动刷新，模型与切号立即响应、后台写入；删除全部扁平镜像字段，修复网页设置卡保存失败与配置 revision 冲突，regions.* 成为唯一真相；与改版共用 workbuddy-vault 时带跨进程刷新锁。保留原版 WB 登录胶囊。认准包名 dsh-go-workbuddy。2.0.4 新增：OpenCode / Claude Code 等第三方 agent 通过本地桥跟随面板切号与账号池轮换，用量按实际账号记账。2.1.0 同步上游 5.43.12：账号池 6004 连锁限流保护与自动等待重试、每区域临期窗口设置、凭据来源隔离续期与并发刷新去重、积分只统计 credits 并排除资源点、国际版同名模型保留最便宜付费兜底。2.1.1 将 DSH 引擎版本范围放宽至与上游一致（>=0.1.7-rc.1 <0.5.0-0），可在 DSH 0.4.x 上安装。2.1.2 修复 5.43.12 引入的历史会话账号路由回归（403 account_unavailable 被界面误报为凭据/权限问题）。2.1.3 修复原生面板切号/开关模型响应超时与连续切换互相覆盖，模型选择器按服务商稳定分组排序。",
+    "en": "WorkBuddy native plugin for dsh-go — the original, official package by aploses: credits capsule, sign-in capsule, and Credits / Automation / Models panels; one self-contained package whose web card and phone panels share the same regions.* config. CN/Global switching is remembered with independent accounts and pools per region. 2.0.0 absorbs all features from community forks: the status strip rotates between WorkBuddy credits left and credits spent today; with the account pool on, the top credits, status strip and today spend all sum pool members, stale members are pruned and an empty pool is auto-filled; panels refresh after region switches, and model/account switches respond immediately with background writes; flat mirror fields are gone, web-card saves and settings revision conflicts are fixed, regions.* is the single source of truth; a cross-process refresh lock protects a shared workbuddy-vault. Keeps the original WB sign-in capsule. Look for package name dsh-go-workbuddy."
   },
   "category": "models",
   "tags": [
@@ -17,6 +17,8 @@
   ],
   "keywords": [
     "WorkBuddy",
+    "正版",
+    "原创",
     "今日消耗",
     "号池合并",
     "状态条轮播",
