@@ -1,6 +1,6 @@
 {
   "name": "@lingsmallcoder/yg-prompt-rewriter",
-  "version": "1.16.0",
+  "version": "1.16.1",
   "title": {
     "zh": "YG-提示词优化（lingsmallcoder 分支）",
     "en": "YG Prompt Optimizer (lingsmallcoder fork)"
@@ -10,8 +10,21 @@
     "en": "Third-party fork by lingsmallcoder of huaguoxingkong/dsh-prompt-rewriter 1.14.0; install instead of, not alongside, the original dsh-prompt-rewriter. Turns a rough composer draft into a clearer task statement: the web UI shows the original and the suggestion for review before applying, with undo; on mobile the suggestion is copied and the draft kept. Ships three rule sets plus custom rules and toggles for history, image and attachment context; it rewrites only and never sends or runs a task."
   },
   "category": "productivity",
-  "tags": ["preset", "desktop", "android"],
-  "keywords": ["YG", "提示词优化", "提示词增强", "提示词改写", "prompt enhance", "prompt rewrite", "lingsmallcoder", "fork"],
+  "tags": [
+    "preset",
+    "desktop",
+    "android"
+  ],
+  "keywords": [
+    "YG",
+    "提示词优化",
+    "提示词增强",
+    "提示词改写",
+    "prompt enhance",
+    "prompt rewrite",
+    "lingsmallcoder",
+    "fork"
+  ],
   "screenshots": [],
   "homepage": "https://www.npmjs.com/package/@lingsmallcoder/yg-prompt-rewriter"
 }
