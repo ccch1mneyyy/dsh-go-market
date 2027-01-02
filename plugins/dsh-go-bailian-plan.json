@@ -1,13 +1,13 @@
 {
   "name": "dsh-go-bailian-plan",
-  "version": "0.3.5",
+  "version": "0.3.7",
   "title": {
     "zh": "百炼 Token Plan",
-    "en": "Bailian Token Plan"
+    "en": "Bailian Plan"
   },
   "summary": {
-    "zh": "在输入框上方显示阿里云百炼个人版 Token Plan 已用百分比，点击打开弹层查看已用和总额度；通过 RAM AccessKey 查询，每 5 分钟或回合结束时刷新。",
-    "en": "Shows the Alibaba Cloud Bailian personal Token Plan usage percentage in a composer strip; tap for used and total Credits. Queries with a RAM AccessKey and refreshes every 5 minutes or at turn end."
+    "zh": "在输入框上方显示阿里云百炼个人版 Token Plan 已用百分比，点击打开面板查看已用/总额度与用量百分比，并在面板里配置 RAM AccessKey；每 5 分钟或回合结束时刷新。",
+    "en": "Shows the Alibaba Cloud Bailian personal Token Plan usage percentage in a composer strip; tap to view used and total Credits and the usage percentage, and configure a RAM AccessKey in the same panel. Refreshes every 5 minutes or at turn end."
   },
   "category": "usage",
   "tags": [
