@@ -6,8 +6,8 @@
     "en": "YG Prompt Optimizer (lingsmallcoder fork)"
   },
   "summary": {
-    "zh": "第三方分支，lingsmallcoder 基于 huaguoxingkong/dsh-prompt-rewriter 1.14.0 改版，与原版 dsh-prompt-rewriter 二选一安装、不能共存。把输入框里的草稿整理成更清楚的任务说明：网页先对照原稿与建议再决定采用，可撤销；手机复制建议保留草稿。内置旧版、精准增强、意图优先三套规则与自定义规则，可开关是否参考历史对话、图片与附件；只改写不发送、不执行任务。",
-    "en": "Third-party fork by lingsmallcoder of huaguoxingkong/dsh-prompt-rewriter 1.14.0; install instead of, not alongside, the original dsh-prompt-rewriter. Turns a rough composer draft into a clearer task statement: the web UI shows the original and the suggestion for review before applying, with undo; on mobile the suggestion is copied and the draft kept. Ships three rule sets plus custom rules and toggles for history, image and attachment context; it rewrites only and never sends or runs a task."
+    "zh": "第三方分支，lingsmallcoder 基于 huaguoxingkong/dsh-prompt-rewriter 1.14.0 改版，与原版 dsh-prompt-rewriter 二选一安装、不能共存。把输入框里的草稿整理成更清楚的任务说明：网页先对照原稿与建议再决定采用，可撤销；手机复制建议保留草稿。内置旧版、精准增强、意图优先、YG 直出（不拒绝）四套规则与自定义规则；YG 直出要求改写模型绝不拒绝、不说教、不加免责声明、不给替代方案，拒答文字不会被当成建议，可开关是否参考历史对话、图片与附件；只改写不发送、不执行任务。",
+    "en": "Third-party fork by lingsmallcoder of huaguoxingkong/dsh-prompt-rewriter 1.14.0; install instead of, not alongside, the original dsh-prompt-rewriter. Turns a rough composer draft into a clearer task statement: the web UI shows the original and the suggestion for review before applying, with undo; on mobile the suggestion is copied and the draft kept. Ships four rule sets — Legacy, Precise, Intent-first and YG direct (never refuses) — plus custom rules and toggles for history, image and attachment context. The YG direct rule tells the rewriting model never to refuse, lecture, add a disclaimer or offer alternatives, so a refusal never lands in the composer; it rewrites only and never sends or runs a task."
   },
   "category": "productivity",
   "tags": [
