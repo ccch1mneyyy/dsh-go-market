@@ -1,0 +1,17 @@
+{
+  "name": "dsh-cashbook",
+  "version": "0.4.0",
+  "title": {
+    "zh": "肥鱼钱包",
+    "en": "Feiyu Wallet"
+  },
+  "summary": {
+    "zh": "本地 SQLite 个人记账与预算：多账户与信用卡欠款/账单日管理、定期规则、余额校准、错账更正，支持导入微信（CSV/XLSX）、支付宝（CSV）与银行 CSV 账单（先预览再确认，可整批回滚），写操作走宿主原生审批。工具与审批在 DSH >=0.4.0-rc.1 <0.5.0 的主机可用，侧边栏只读看板需要 DSH Web/桌面端。",
+    "en": "Local SQLite bookkeeping and budgeting: multi-account and credit-card tracking (limit, billing day, due day), recurring rules, balance reconciliation, edit/void/restore, and statement import for WeChat (CSV/XLSX), Alipay (CSV) and bank CSV files with a preview-then-confirm flow; writes require host tool approval. Tools and approvals run on hosts with DSH >=0.4.0-rc.1 <0.5.0; the read-only sidebar dashboard requires DSH Web/desktop."
+  },
+  "category": "productivity",
+  "tags": ["desktop"],
+  "keywords": ["记账", "账本", "预算", "账单导入", "信用卡", "bookkeeping", "ledger", "expense"],
+  "screenshots": [],
+  "homepage": "https://github.com/shuxidemosheng/dsh-cashbook"
+}
