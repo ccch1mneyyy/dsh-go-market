@@ -1,0 +1,26 @@
+{
+  "name": "dsh-token-whisper",
+  "version": "1.1.0",
+  "title": {
+    "zh": "省流小管家",
+    "en": "Token Thrift Butler"
+  },
+  "summary": {
+    "zh": "在 DSH 主机运行：工具调用过多、输出偏大或反复失败时提醒，确认后休眠旧图片和大段旧工具文字，并自动折叠重复结果。DSH Go 插件详情的设置页与 DSH Web 设置卡都可调整三档模式、保留词和关注主题。",
+    "en": "Runs on the DSH host: nudges on heavy tool use, large outputs or repeated failures; after confirmation hibernates old images and large text results and folds duplicates. Tune image mode, protected words and topics in DSH Go plugin Settings or the DSH Web settings card."
+  },
+  "category": "memory",
+  "tags": [
+    "context",
+    "image"
+  ],
+  "keywords": [
+    "省流小管家",
+    "token saving",
+    "context",
+    "上下文管理",
+    "图片休眠",
+    "hibernate"
+  ],
+  "homepage": "https://github.com/Pycnonotidae/dsh-token-whisper"
+}
