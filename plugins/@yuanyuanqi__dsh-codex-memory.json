@@ -1,6 +1,6 @@
 {
   "name": "@yuanyuanqi/dsh-codex-memory",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "title": {
     "zh": "记忆 V2（yuanyuanqi 维护的 dsh-go 分支）",
     "en": "Memory V2 (dsh-go fork maintained by yuanyuanqi)"
