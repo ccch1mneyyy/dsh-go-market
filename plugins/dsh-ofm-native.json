@@ -1,13 +1,13 @@
 {
   "name": "dsh-ofm-native",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "title": {
     "zh": "免费模型原生面板（Our Free Model）",
     "en": "Our Free Model Native"
   },
   "summary": {
-    "zh": "为 Our Free Model 提供 dsh-go 原生面板、状态条和设置项：模型清单、用量日志、路由与性能、可见性、白名单模式、渠道网关、出口、省 Token 与 Headroom 开关，以及 11 个账号渠道的登录、签到和渠道管理（账号启停、移除、模型开关、余额）。",
-    "en": "Native dsh-go panels, a composer strip and settings rows for the Our Free Model plugin: catalog, usage log, routing and performance, visibility, allowlist mode, channel gateway, outlet, token saver and Headroom switches, plus sign-in, check-in and channel management (account on/off, removal, model switches, balances) for its 11 account channels."
+    "zh": "为 Our Free Model 提供 dsh-go 原生面板、状态条和设置项：模型清单、用量日志、路由与性能、可见性、白名单模式、渠道网关、出口、省 Token 与 Headroom 开关，以及 11 个账号渠道的一步登录、自动签到和渠道管理（账号启停、移除、模型开关、余额）。每个面板只推送自己用到的数据，登录链接一键打开或复制。",
+    "en": "Native dsh-go panels, a composer strip and settings rows for Our Free Model: catalog, usage log, routing and performance, visibility, allowlist mode, channel gateway, outlet, token saver and Headroom switches, plus one-tap sign-in, auto check-in and channel management (account on/off, removal, model switches, balances) for its 11 account channels. Each panel receives only the data its view binds."
   },
   "category": "models",
   "tags": [
