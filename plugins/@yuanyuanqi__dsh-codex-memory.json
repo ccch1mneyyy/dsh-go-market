@@ -1,0 +1,29 @@
+{
+  "name": "@yuanyuanqi/dsh-codex-memory",
+  "version": "1.2.1",
+  "title": {
+    "zh": "记忆 V2（yuanyuanqi 维护的 dsh-go 分支）",
+    "en": "Memory V2 (dsh-go fork maintained by yuanyuanqi)"
+  },
+  "summary": {
+    "zh": "基于 rocco623/dsh-codex-memory 的第三方分支，适配 DSH 0.3 并新增 dsh-go 原生状态面板与设置项；与上游 dsh-codex-memory 不能同时安装或启用。",
+    "en": "Third-party fork of rocco623/dsh-codex-memory for DSH 0.3, adding a native dsh-go status panel and settings; cannot be installed or enabled alongside the upstream dsh-codex-memory."
+  },
+  "category": "memory",
+  "tags": [
+    "long-memory",
+    "context",
+    "android",
+    "desktop"
+  ],
+  "keywords": [
+    "dsh-codex-memory",
+    "Codex 记忆",
+    "记忆V2",
+    "长期记忆",
+    "memory",
+    "dsh-go"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/YyuanyuanQi/dsh-codex-memory"
+}
