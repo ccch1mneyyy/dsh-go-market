@@ -6,8 +6,8 @@
     "en": "Our Free Model Native"
   },
   "summary": {
-    "zh": "为 Our Free Model 提供 dsh-go 原生面板、状态条和设置项：模型清单、用量、网关与省 Token 开关。",
-    "en": "Native dsh-go panels, a composer strip and settings rows for the Our Free Model plugin: catalog, usage, gateway and token saver."
+    "zh": "为 Our Free Model 提供 dsh-go 原生面板、状态条和设置项：模型清单、用量、网关、出口、省 Token 开关，以及 11 个账号渠道的登录入口与签到状态。",
+    "en": "Native dsh-go panels, a composer strip and settings rows for the Our Free Model plugin: catalog, usage, gateway, outlet, token saver, plus sign-in entry points and check-in state for its 11 account channels."
   },
   "category": "models",
   "tags": [
