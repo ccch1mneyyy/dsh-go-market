@@ -1,0 +1,15 @@
+{
+  "name": "dsh-attention-center",
+  "version": "0.1.2",
+  "title": { "zh": "注意力中心", "en": "Attention center" },
+  "summary": { "zh": "把定时提醒、会话待办与未读会话聚合到会话头部铃铛和可选侧边栏入口，支持预览浮层、批量标为已读与类型 / 工作区筛选。", "en": "Aggregates scheduled reminders, session todos and unread sessions into a session-header bell and an optional sidebar panel, with hover preview, bulk mark-read and type / workspace filters." },
+  "category": "productivity",
+  "tags": ["desktop"],
+  "keywords": ["attention", "reminders", "todos", "unread", "notifications", "session"],
+  "screenshots": [
+    "https://raw.githubusercontent.com/zuoyunlai/dsh-attention-center/main/assets/screenshot-1-panel.png",
+    "https://raw.githubusercontent.com/zuoyunlai/dsh-attention-center/main/assets/screenshot-2-settings.png",
+    "https://raw.githubusercontent.com/zuoyunlai/dsh-attention-center/main/assets/screenshot-3-bell-preview.png"
+  ],
+  "homepage": "https://github.com/zuoyunlai/dsh-attention-center"
+}
